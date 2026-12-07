@@ -243,6 +243,20 @@ out('fixtures/jung-ai/README.md',f"""# Jung AI · one project through the course
 
 The four fixture cards are intentionally small and textual. They are a teaching scaffold, not a validated 12-class benchmark. The course-only uncertainty state is not a claim that the original service emits that exact label.
 """)
+# Keep weekly slide names consistent in generated files and their references.
+WEEKLY_DECK_NAMES = {'12-delivery-professional-evidence.html': 'week-12-personal-branding-and-an-evidence-led-portfolio-neu.html', '08-midterm-defense.html': 'week-08-art-direction-comparison-and-midterm-critique-neu.html', '02-problem-design.html': 'week-02-brand-architecture-and-clear-choices-neu.html', '01-creative-engineer.html': 'week-01-audience-positioning-and-outcomes-neu.html', '00-start-here.html': 'week-00-design-starts-with-a-person-and-a-task-neu.html', '14-final-reviews-synthesis.html': 'week-14-final-critique-revision-tradeoffs-and-transfer-neu.html', '04-interaction-design.html': 'week-04-visual-hierarchy-layout-and-interaction-cues-neu.html', '03-identity-information-architecture.html': 'week-03-jungian-archetypes-as-a-design-lens-neu.html', '09-trust-human-intervention.html': 'week-09-designing-for-trust-without-borrowing-it-neu.html', '10-evaluation-usability.html': 'week-10-accessible-design-and-human-usability-checks-neu.html', '11-operational-constraints.html': 'week-11-copyright-awareness-and-asset-provenance-neu.html', '06-design-context.html': 'week-06-brand-voice-and-storytelling-neu.html', '07-agentic-systems.html': 'week-07-consistency-across-channels-neu.html', '05-design-systems.html': 'week-05-color-typography-and-a-reusable-identity-neu.html', '13-final-reviews-group-one.html': 'week-13-final-critique-review-the-experience-neu.html'}
+_DECK_PATH = re.compile(r'(lab-decks/|lectures/|lecture-appendices/)([0-9]{2}-[a-z0-9-]+[.]html)')
+def rename_weekly_deck_references(body):
+ return _DECK_PATH.sub(lambda m: m[1]+WEEKLY_DECK_NAMES.get(m[2],m[2]),body)
+for key,value in list(files.items()):
+ stem,sep,name=key.rpartition('/')
+ if stem in ('lectures','lab-decks','lecture-appendices') and name=='README.md':
+  for old,new in WEEKLY_DECK_NAMES.items():
+   value=value.replace('('+old+')','('+new+')')
+ newkey=stem+sep+WEEKLY_DECK_NAMES[name] if stem in ('lectures','lab-decks','lecture-appendices') and name in WEEKLY_DECK_NAMES else key
+ if newkey!=key: del files[key]
+ files[newkey]=rename_weekly_deck_references(value)
+
 z=io.BytesIO()
 with zipfile.ZipFile(z,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as archive:
  pack={**{k:v for k,v in files.items()},'fixtures/jung-ai/cases.json':(ROOT/'fixtures/jung-ai/cases.json').read_text(),
@@ -276,6 +290,6 @@ for path,body in files.items():
   assert ((ROOT/path).parent/html.unescape(dest.split('#')[0].split('?')[0])).exists(),(path,dest)
 assert sum(key.startswith('lecture-appendices/') and key.endswith('.html') for key in files)==15
 assert sum(key.startswith('lab-decks/') and key.endswith('.html') for key in files)==15
-assert all(files['lab-decks/'+slug(w)+'.html'].count('aria-roledescription="slide"')==7 for w in course)
+assert all(files['lab-decks/'+WEEKLY_DECK_NAMES[slug(w)+'.html']].count('aria-roledescription="slide"')==7 for w in course)
 assert all(any(q not in c['input'] for _,q,_ in c['signals'])==(c['id']=='planted') for c in cases)
 print('Verified 15 pending lecture slots, 15 lab decks (105 process slides), 15 lab run sheets, 14 graded assignments, one practice assignment, and package links.')

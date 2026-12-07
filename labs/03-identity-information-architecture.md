@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/03-identity-information-architecture.html)
+[Optional projection deck for the live lab](../lab-decks/week-03-jungian-archetypes-as-a-design-lens-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Decide what a brand editor should see first when repeated Jung AI readings disag
 
 The original Jung AI tool reports more than a lead label: it can show three readings and their spread. One saved example used the same public website text from IKEA, a furniture retailer. We are comparing two layouts for the same information, not evaluating what IKEA’s brand really is.
 
-**Connection to Nina’s lecture:** [Give your choice a reason](../lectures/03-identity-information-architecture.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Give your choice a reason](../lectures/week-03-jungian-archetypes-as-a-design-lens-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

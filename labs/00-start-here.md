@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/00-start-here.html)
+[Optional projection deck for the live lab](../lab-decks/week-00-design-starts-with-a-person-and-a-task-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Write the first sentence a brand editor sees after Jung AI reviews a draft. It s
 
 Jung AI reviews the apparent voice of a piece of brand copy. It compares the writing with twelve recurring brand styles, called archetypes. Here, Sage means language about evidence or method; Rebel means language that challenges rules. The original copy-test screen shows leading styles, scores and quotations. A reader can mistake a score for a probability or a label for a personal diagnosis. This lab adds a plain-language explanation before those details.
 
-**Connection to Nina’s lecture:** [An output is not a verdict](../lectures/00-start-here.html). No prior lab is required.
+**Connection to Nina’s lecture:** [An output is not a verdict](../lectures/week-00-design-starts-with-a-person-and-a-task-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

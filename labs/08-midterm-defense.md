@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/08-midterm-defense.html)
+[Optional projection deck for the live lab](../lab-decks/week-08-art-direction-comparison-and-midterm-critique-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Practice a short midterm defense with one result the tool can demonstrate and on
 
 The original project has a local copy-test prototype and saved runs. It reports which style led and whether repeated readings agreed, but the score values can still move. Its earlier evaluation found that only four of twelve texts kept both top style and category across three readings. This lab makes that limit part of the story.
 
-**Connection to Nina’s lecture:** [Defend a slice, not a roadmap](../lectures/08-midterm-defense.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Defend a slice, not a roadmap](../lectures/week-08-art-direction-comparison-and-midterm-critique-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/02-problem-design.html)
+[Optional projection deck for the live lab](../lab-decks/week-02-brand-architecture-and-clear-choices-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Choose which Jung AI audience to build for first. A clear audience tells us what
 
 The current Jung AI form separates personal copy from organization copy. Personal copy includes a portfolio biography; organization copy includes a website or advertisement. The existing project brief emphasizes a brand editor who needs to review copy before publishing. That is a starting rationale, not proof customers want it.
 
-**Connection to Nina’s lecture:** [Frame for one audience](../lectures/02-problem-design.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Frame for one audience](../lectures/week-02-brand-architecture-and-clear-choices-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

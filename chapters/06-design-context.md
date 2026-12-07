@@ -12,7 +12,7 @@
 The chapter’s two reading parts do not change the live class sequence: guest discussion, design lecture, then Madison AI lab.
 
 ## In-class lab · Nik Bear
-[Open the process slides](../lab-decks/06-design-context.html) · [Open the live demo run sheet](../labs/06-design-context.md). A context manifest that reduces irrelevant context for the inspection task without silently changing what Jung AI scores.
+[Open the process slides](../lab-decks/week-06-brand-voice-and-storytelling-neu.html) · [Open the live demo run sheet](../labs/06-design-context.md). A context manifest that reduces irrelevant context for the inspection task without silently changing what Jung AI scores.
 
 ## Student assignment
 [Open the full assignment](../assignments/06-design-context.md). Build and evaluate a context index. One week after the lab, with the date confirmed in Canvas.

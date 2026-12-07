@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/09-trust-human-intervention.html)
+[Optional projection deck for the live lab](../lab-decks/week-09-designing-for-trust-without-borrowing-it-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Design a review gate that makes clear who can authorize a Jung AI run. A passing
 
 The project has a data-only recipe for processing saved copy. Its original log contains an earlier owner-approval statement, not a newly collected signature. The recipe can pass its automated Gate 0 while other checks still flag issues. This lab makes current authorization visible and separate.
 
-**Connection to Nina’s lecture:** [Make approval an informed choice](../lectures/09-trust-human-intervention.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Make approval an informed choice](../lectures/week-09-designing-for-trust-without-borrowing-it-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

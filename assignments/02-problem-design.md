@@ -1,6 +1,6 @@
 # Week 2 assignment · Write the opportunity brief
 
-[Chapter](../chapters/02-problem-design.md) · [Nina’s lecture slot](../lectures/02-problem-design.html) · [Nik Bear’s worked lab](../labs/02-problem-design.md) · [Grading guide](README.md)
+[Chapter](../chapters/02-problem-design.md) · [Nina’s lecture slot](../lectures/week-02-brand-architecture-and-clear-choices-neu.html) · [Nik Bear’s worked lab](../labs/02-problem-design.md) · [Grading guide](README.md)
 
 **When:** One week after the corresponding lab; Canvas confirms the actual deadline. **Points:** 100 points (80 requirements + up to 20 relative quality).
 

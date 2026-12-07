@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/12-delivery-professional-evidence.html)
+[Optional projection deck for the live lab](../lab-decks/week-12-personal-branding-and-an-evidence-led-portfolio-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Write a Jung AI case-study claim a reviewer can check in about a minute. It shou
 
 An earlier Jung AI fact sheet describes a no-UI prototype; later repository files and runs show a local copy-test screen. The final packet lists hosted access, a public tool link, and other items as unfinished. Those are different states, and the case study should identify which one the evidence supports.
 
-**Connection to Nina’s lecture:** [Make a portfolio claim easy to check](../lectures/12-delivery-professional-evidence.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Make a portfolio claim easy to check](../lectures/week-12-personal-branding-and-an-evidence-led-portfolio-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

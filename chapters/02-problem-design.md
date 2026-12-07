@@ -12,7 +12,7 @@
 The chapter’s two reading parts do not change the live class sequence: guest discussion, design lecture, then Madison AI lab.
 
 ## In-class lab · Nik Bear
-[Open the process slides](../lab-decks/02-problem-design.html) · [Open the live demo run sheet](../labs/02-problem-design.md). A one-page choice grounded in the app's actual modes and concrete use, not a made-up product scope.
+[Open the process slides](../lab-decks/week-02-brand-architecture-and-clear-choices-neu.html) · [Open the live demo run sheet](../labs/02-problem-design.md). A one-page choice grounded in the app's actual modes and concrete use, not a made-up product scope.
 
 ## Student assignment
 [Open the full assignment](../assignments/02-problem-design.md). Write the opportunity brief. One week after the lab, with the date confirmed in Canvas.

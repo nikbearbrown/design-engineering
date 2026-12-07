@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/10-evaluation-usability.html)
+[Optional projection deck for the live lab](../lab-decks/week-10-accessible-design-and-human-usability-checks-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Show that a quote check can catch made-up evidence in a Jung AI result. Then sho
 
 The original pipeline independently checks the actual submitted text for cited phrases. Its built-in stand-in tests include an invented quote and stop before scoring; all 12 cases passed in the audit. Exact wording is a job a script can do. Whether those words support a style interpretation is a separate judgment.
 
-**Connection to Nina’s lecture:** [A test has to be able to disagree](../lectures/10-evaluation-usability.html). No prior lab is required.
+**Connection to Nina’s lecture:** [A test has to be able to disagree](../lectures/week-10-accessible-design-and-human-usability-checks-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

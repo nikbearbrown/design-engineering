@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/14-final-reviews-synthesis.html)
+[Optional projection deck for the live lab](../lab-decks/week-14-final-critique-revision-tradeoffs-and-transfer-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Decide what version of the Jung AI classroom demo you can put your name to. A re
 
 The original final deck distinguishes locally available artifacts from a hosted product, and the newer visual identity was a proposal rather than an adopted release. The local copy-test smoke and software checks do not establish deployment or broad scoring accuracy. This lab uses that separation for the final sign-off.
 
-**Connection to Nina’s lecture:** [Sign what you can stand behind](../lectures/14-final-reviews-synthesis.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Sign what you can stand behind](../lectures/week-14-final-critique-revision-tradeoffs-and-transfer-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

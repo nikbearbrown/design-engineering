@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/05-design-systems.html)
+[Optional projection deck for the live lab](../lab-decks/week-05-color-typography-and-a-reusable-identity-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Make it easy to tell which two brand styles lead in a Jung AI result, even in gr
 
 In the project palette, Deep Red and Ink Blue are visually distinct by hue, but their reported contrast against each other is only 1.05:1. The proposed Twelve Cells design adds explicit role labels and distinct marks. This lab turns that idea into a reusable rule that travels from the result to the review list.
 
-**Connection to Nina’s lecture:** [Repeat meaning, not only color](../lectures/05-design-systems.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Repeat meaning, not only color](../lectures/week-05-color-typography-and-a-reusable-identity-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

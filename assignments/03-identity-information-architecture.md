@@ -1,6 +1,6 @@
 # Week 3 assignment · Defend one design decision
 
-[Chapter](../chapters/03-identity-information-architecture.md) · [Nina’s lecture slot](../lectures/03-identity-information-architecture.html) · [Nik Bear’s worked lab](../labs/03-identity-information-architecture.md) · [Grading guide](README.md)
+[Chapter](../chapters/03-identity-information-architecture.md) · [Nina’s lecture slot](../lectures/week-03-jungian-archetypes-as-a-design-lens-neu.html) · [Nik Bear’s worked lab](../labs/03-identity-information-architecture.md) · [Grading guide](README.md)
 
 **When:** One week after the corresponding lab; Canvas confirms the actual deadline. **Points:** 100 points (80 requirements + up to 20 relative quality).
 

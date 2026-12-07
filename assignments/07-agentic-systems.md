@@ -1,6 +1,6 @@
 # Week 7 assignment · Conduct a bounded AI loop
 
-[Chapter](../chapters/07-agentic-systems.md) · [Nina’s lecture slot](../lectures/07-agentic-systems.html) · [Nik Bear’s worked lab](../labs/07-agentic-systems.md) · [Grading guide](README.md)
+[Chapter](../chapters/07-agentic-systems.md) · [Nina’s lecture slot](../lectures/week-07-consistency-across-channels-neu.html) · [Nik Bear’s worked lab](../labs/07-agentic-systems.md) · [Grading guide](README.md)
 
 **When:** One week after the corresponding lab; Canvas confirms the actual deadline. **Points:** 100 points (80 requirements + up to 20 relative quality).
 

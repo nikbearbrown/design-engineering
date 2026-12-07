@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/07-agentic-systems.html)
+[Optional projection deck for the live lab](../lab-decks/week-07-consistency-across-channels-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Build a stop point in the Jung AI workflow so a draft interpretation cannot adva
 
 The original pipeline extracts phrases, scores styles, and runs a coach when an intended style is supplied. Its own stand-in tests show that an invented quote can stop extraction. This lab adds a clearly named classroom checkpoint for human judgment after literal presence is checked.
 
-**Connection to Nina’s lecture:** [Put judgment in the loop](../lectures/07-agentic-systems.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Put judgment in the loop](../lectures/week-07-consistency-across-channels-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

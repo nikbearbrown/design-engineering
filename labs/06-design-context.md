@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/06-design-context.html)
+[Optional projection deck for the live lab](../lab-decks/week-06-brand-voice-and-storytelling-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Design a small set of instructions for checking a Jung AI quotation without drag
 
 Jung AI has separate roles: an extractor finds phrases, a scorer considers all twelve styles, and a coach gives feedback when a target style is supplied. Those jobs need different information. This lab narrows the context for checking a quote, not for scoring the whole draft.
 
-**Connection to Nina’s lecture:** [Context is a design choice](../lectures/06-design-context.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Context is a design choice](../lectures/week-06-brand-voice-and-storytelling-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

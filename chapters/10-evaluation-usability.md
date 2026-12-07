@@ -12,7 +12,7 @@
 The chapter’s two reading parts do not change the live class sequence: guest discussion, design lecture, then Madison AI lab.
 
 ## In-class lab · Nik Bear
-[Open the process slides](../lab-decks/10-evaluation-usability.html) · [Open the live demo run sheet](../labs/10-evaluation-usability.md). A regression test with a real negative and an explicit human criterion for claims the code cannot establish.
+[Open the process slides](../lab-decks/week-10-accessible-design-and-human-usability-checks-neu.html) · [Open the live demo run sheet](../labs/10-evaluation-usability.md). A regression test with a real negative and an explicit human criterion for claims the code cannot establish.
 
 ## Student assignment
 [Open the full assignment](../assignments/10-evaluation-usability.md). Write tests that can fail. One week after the lab, with the date confirmed in Canvas.

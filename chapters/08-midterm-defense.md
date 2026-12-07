@@ -12,7 +12,7 @@
 The chapter’s two reading parts do not change the live class sequence: guest discussion, design lecture, then Madison AI lab.
 
 ## In-class lab · Nik Bear
-[Open the process slides](../lab-decks/08-midterm-defense.html) · [Open the live demo run sheet](../labs/08-midterm-defense.md). A midterm defense that shows a real success, a real limit and exactly what the classifier numbers are evidence of.
+[Open the process slides](../lab-decks/week-08-art-direction-comparison-and-midterm-critique-neu.html) · [Open the live demo run sheet](../labs/08-midterm-defense.md). A midterm defense that shows a real success, a real limit and exactly what the classifier numbers are evidence of.
 
 ## Student assignment
 [Open the full assignment](../assignments/08-midterm-defense.md). Present and defend a working slice. One week after the lab, with the date confirmed in Canvas.

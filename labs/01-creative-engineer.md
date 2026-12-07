@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/01-creative-engineer.html)
+[Optional projection deck for the live lab](../lab-decks/week-01-audience-positioning-and-outcomes-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Turn a Jung AI result into a clear editing handoff. A brand editor should know w
 
 Jung AI’s original local copy test already lists quoted phrases. When the editor has not supplied a target voice, the tool does not compare the draft with one. This lab makes that distinction visible and gives the editor a useful next step.
 
-**Connection to Nina’s lecture:** [Design the handoff](../lectures/01-creative-engineer.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Design the handoff](../lectures/week-01-audience-positioning-and-outcomes-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/13-final-reviews-group-one.html)
+[Optional projection deck for the live lab](../lab-decks/week-13-final-critique-review-the-experience-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Compare two small Jung AI marks and ask whether a viewer can tell what they’re
 
 The original design log says the earlier twelve-spoke wheel looked like a loading spinner at 32 pixels. It proposed a twelve-cell grid because the project already uses a grid to show its twelve styles. The log explicitly says no person reviewed that revision. This lab turns the reported concern into a cold-viewing task.
 
-**Connection to Nina’s lecture:** [Critique the claim that matters](../lectures/13-final-reviews-group-one.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Critique the claim that matters](../lectures/week-13-final-critique-review-the-experience-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

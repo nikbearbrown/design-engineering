@@ -1,6 +1,6 @@
 # Week 9 assignment · Design an approval and recovery boundary
 
-[Chapter](../chapters/09-trust-human-intervention.md) · [Nina’s lecture slot](../lectures/09-trust-human-intervention.html) · [Nik Bear’s worked lab](../labs/09-trust-human-intervention.md) · [Grading guide](README.md)
+[Chapter](../chapters/09-trust-human-intervention.md) · [Nina’s lecture slot](../lectures/week-09-designing-for-trust-without-borrowing-it-neu.html) · [Nik Bear’s worked lab](../labs/09-trust-human-intervention.md) · [Grading guide](README.md)
 
 **When:** One week after the corresponding lab; Canvas confirms the actual deadline. **Points:** 100 points (80 requirements + up to 20 relative quality).
 

@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/11-operational-constraints.html)
+[Optional projection deck for the live lab](../lab-decks/week-11-copyright-awareness-and-asset-provenance-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Make Jung AI tell a writer what happened and what to do next without putting the
 
 The original local server records fields like status, run ID and elapsed time. The tested normal and rejected paths did not include the synthetic draft in that log. Jung AI can reject input before scoring, fail to finish scoring, or complete a run with no clear lead. These are different experiences.
 
-**Connection to Nina’s lecture:** [Show what happened without exposing private work](../lectures/11-operational-constraints.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Show what happened without exposing private work](../lectures/week-11-copyright-awareness-and-asset-provenance-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

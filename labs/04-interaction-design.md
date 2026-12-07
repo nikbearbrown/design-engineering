@@ -2,7 +2,7 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-[Optional projection deck for the live lab](../lab-decks/04-interaction-design.html)
+[Optional projection deck for the live lab](../lab-decks/week-04-visual-hierarchy-layout-and-interaction-cues-neu.html)
 
 ## 1. Executive summary
 
@@ -14,7 +14,7 @@ Design the next step when Jung AI refuses a very short draft. The writer should 
 
 The original copy-test form validates text before scoring it. It requires at least 20 words and caps inputs at 5,000 characters. The lab improves the recovery message and retry path, not the scoring threshold.
 
-**Connection to Nina’s lecture:** [Make failure navigable](../lectures/04-interaction-design.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Make failure navigable](../lectures/week-04-visual-hierarchy-layout-and-interaction-cues-neu.html). No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 

@@ -1,6 +1,6 @@
 # Week 1 assignment · Build the smallest useful handoff
 
-[Chapter](../chapters/01-creative-engineer.md) · [Nina’s lecture slot](../lectures/01-creative-engineer.html) · [Nik Bear’s worked lab](../labs/01-creative-engineer.md) · [Grading guide](README.md)
+[Chapter](../chapters/01-creative-engineer.md) · [Nina’s lecture slot](../lectures/week-01-audience-positioning-and-outcomes-neu.html) · [Nik Bear’s worked lab](../labs/01-creative-engineer.md) · [Grading guide](README.md)
 
 **When:** One week after the corresponding lab; Canvas confirms the actual deadline. **Points:** 100 points (80 requirements + up to 20 relative quality).
 
