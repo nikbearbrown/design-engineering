@@ -1,37 +1,50 @@
-# Lab 01 · Make the no-intent result actionable
+# Lab 01 · Give a brand editor one useful next action
 
-**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
+**In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-**Lecture connection:** [Design the handoff](../lectures/01-creative-engineer.html).
+## 1. Executive summary
 
-## Start with the original Jung AI evidence: Make the no-intent result actionable
+Turn a Jung AI result into a clear editing handoff. A brand editor should know whether to inspect a passage, revise a sentence, or ask for more information instead of getting stuck at a label.
 
-**What was checked:** BrewDog’s saved local web result has no intended archetype, so coach.match is not_checked. Its aggregate is Confused, with Rebel 45 and Jester 32, and four kept source phrases. The three readings do not agree on the top label or archetype.
+## 2. Introduction: what already exists
 
-- [assignments/06a-wrap-your-tool/runs/resp-02-real-brand-no-intent.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-02-real-brand-no-intent.json)
-- [assignments/06a-wrap-your-tool/app/index.html](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/app/index.html)
-- [assignments/06a-wrap-your-tool/screenshots/02-completed-run.png](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/screenshots/02-completed-run.png)
+**The project:** Jung AI is a local prototype for reviewing the apparent brand voice of a piece of writing. Madison is the AI toolkit we use to work on that project.
 
-Open the [source evidence panel](workbench/original-evidence.html?week=01) or replay the extracted result from the course root:
+Jung AI’s original local copy test already lists quoted phrases. When the editor has not supplied a target voice, the tool does not compare the draft with one. This lab makes that distinction visible and gives the editor a useful next step.
 
-```sh
-python3 labs/workbench/upstream.py 01
+**Connection to Nina’s lecture:** [Design the handoff](../lectures/01-creative-engineer.html). No prior lab is required.
+
+## 3. Methods: how we’ll do it
+
+**Starting data, supplied here:** A saved analysis of a brewery’s public homepage copy returned Confused, with Rebel 45 and Jester 32 and four exact phrases retained. Rebel means challenging conventions; Jester means playful language. Confused is Jung AI’s category for no clear lead, not a judgment about the writer. No target style was supplied: comparison was not checked, not failed. The brewery’s name and reputation are not needed.
+
+**Tools and access:** Use `Madison plan-a-page` in a supported assistant to draft or critique. Keep a scratch note or whiteboard for the comparison and final decision. [Open the optional browser demo](workbench/studio.html?week=01). No paid API credits, prior files, or clone are required for the in-page walkthrough. An actual Madison run needs an accessible host; if unavailable, work through the supplied example by hand and mark Madison **not run**.
+
+**Work it live:**
+
+1. Make a before card reading ‘Confused · 45 / 32’ and ending with ‘OK.’ Copy the saved result above or write it on the board.
+2. Ask Madison for a plain-language label and one next action. Revise the card to give the reader a way to inspect source evidence. For a paper demo, include this explicitly fictional practice line: ‘Break the usual rules.’ Do not present it as a quote from the saved homepage.
+3. Compare the cards with the task ‘Find the wording you would review next.’ A peer can point at the paper version; the optional course interface makes the action clickable.
+
+**What to record:** Keep a short row with input or case, where it came from (provided fictional example, saved Jung AI result, or new observation), what actually ran, and your decision. Do not collect personal details.
+
+**Copyable instruction for Madison** (include this lab’s starting data):
+
+```text
+Madison, plan a result card for a brand editor. The analysis has no clear lead and the editor supplied no target voice. Do not show a mismatch. Propose a primary action that goes directly to the source wording.
 ```
 
-The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
+## 4. Evaluation: how we’ll tell if it works
 
-## What to build or change with Madison
+- **Pass:** The revised card plainly distinguishes no clear lead from no target comparison. A reviewer can identify a next action without help.
+- **Fail or revise:** If the reader assumes the draft failed a target comparison or cannot locate the wording, the handoff fails.
+- **Worked outcome to compare against:** Display ‘No clear lead’ and ‘No target voice supplied’, then ‘Review wording in the draft’. The classroom sample is illustrative.
 
-Open the saved response and the original Paste/Analyzing/Result implementation. In Madison, propose a better next action for the no-intent branch: inspect a quoted phrase, rather than ‘fix your brand voice’. Wire that action to the course handoff and keep the source visible.
+**Next:** [Open the separate student assignment](../assignments/01-creative-engineer.md). Students use the same method on their own project. The output of this demonstration is not their submission.
 
-**Done when:** A result-card handoff grounded in an actual result, with ‘not checked’ kept separate from ‘does not match’.
+## Optional sources and verification
 
-**What the evidence does not establish:** This is one saved local result, not a statement about the whole BrewDog brand.
-
-## If you need a no-account teaching fallback
-
-[Optional teaching checkpoint](workbench/01-handoff.md) shows the proposed change on a small synthetic case. The [adapted interactive surface](workbench/studio.html?week=01) is available if you want to wire the change in class. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
-
-## Then give students their next step
-
-Open the [one-week assignment](../assignments/01-creative-engineer.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.
+- [Original Jung AI artifact](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-02-real-brand-no-intent.json)
+- [Recorded evidence and scope of verification](workbench/original-evidence.html?week=01)
+- [Instructor verification record](workbench/UPSTREAM.md)
+- **What the original work does not establish:** This is one saved local result, not a statement about the whole BrewDog brand.

@@ -1,37 +1,50 @@
-# Lab 08 · Defend the tool with both steady and unstable evidence
+# Lab 08 · Defend a working Jung AI slice without overclaiming
 
-**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
+**In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-**Lecture connection:** [Defend a slice, not a roadmap](../lectures/08-midterm-defense.html).
+## 1. Executive summary
 
-## Start with the original Jung AI evidence: Defend the tool with both steady and unstable evidence
+Practice a short midterm defense with one result the tool can demonstrate and one limitation you can explain. A reviewer should know what works now and what is still unproven.
 
-**What was checked:** The saved personal illustrative example had Sage lead all three times (88, 90, 88), was Single, and matched intended Sage; Caregiver still moved 24 points. Across the 12 texts × three readings in the saved analysis, only four kept both top archetype and label.
+## 2. Introduction: what already exists
 
-- [assignments/midterm-pitch-deck/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/midterm-pitch-deck/README.md)
-- [assignments/06a-wrap-your-tool/runs/resp-03-personal-illustrative-with-intent.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-03-personal-illustrative-with-intent.json)
-- [assignments/04-scale-and-intelligence/runs/analysis.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/runs/analysis.json)
+**The project:** Jung AI is a local prototype for reviewing the apparent brand voice of a piece of writing. Madison is the AI toolkit we use to work on that project.
 
-Open the [source evidence panel](workbench/original-evidence.html?week=08) or replay the extracted result from the course root:
+The original project has a local copy-test prototype and saved runs. It reports which style led and whether repeated readings agreed, but the score values can still move. Its earlier evaluation found that only four of twelve texts kept both top style and category across three readings. This lab makes that limit part of the story.
 
-```sh
-python3 labs/workbench/upstream.py 08
+**Connection to Nina’s lecture:** [Defend a slice, not a roadmap](../lectures/08-midterm-defense.html). No prior lab is required.
+
+## 3. Methods: how we’ll do it
+
+**Starting data, supplied here:** Saved illustrative case: evidence-oriented Sage led on all three runs with scores 88, 90 and 88, and the category stayed Single. The second style, Caregiver, still moved by 24 points. Contrast: the furniture-site example stayed Creator first but changed category from Confused to Single to Mixed. Both are saved results, not live classroom tests.
+
+**Tools and access:** Use `Madison defend-a-design` in a supported assistant to draft or critique. Keep a scratch note or whiteboard for the comparison and final decision. No paid API credits, prior files, or clone are required for the in-page walkthrough. An actual Madison run needs an accessible host; if unavailable, work through the supplied example by hand and mark Madison **not run**.
+
+**Work it live:**
+
+1. Draft a short demonstration: audience and task, steady example, unstable example, evidence and one design decision.
+2. Use Madison to generate two skeptical reviewer questions. Close it before answering. Point to the numbers supplied above and defend reporting all readings instead of only a synthesized label.
+3. Ask someone to repeat back one claim and one limit. If rehearsing alone, write that recap yourself and label it a rehearsal.
+
+**What to record:** Keep a short row with input or case, where it came from (provided fictional example, saved Jung AI result, or new observation), what actually ran, and your decision. Do not collect personal details. If a peer is available, write down their first response and whether you gave them a hint. Otherwise mark the human check **not run** or explicitly label a solo walkthrough.
+
+**Copyable instruction for Madison** (include this lab’s starting data):
+
+```text
+Madison, play the reviewer for this demo. Ask why repeated output does not prove accuracy, and what evidence supports the decision to show variation. Do not write the presenter’s answers.
 ```
 
-The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
+## 4. Evaluation: how we’ll tell if it works
 
-## What to build or change with Madison
+- **Pass:** You can distinguish steady top style from steady score and distinguish repeatability from accuracy without consulting AI.
+- **Fail or revise:** If you promise verified accuracy or broad reliability from these two examples, the defense fails.
+- **Worked outcome to compare against:** “One example names the same lead each time but the scores still vary. Another changes category. That is why the result shows the readings.”
 
-Open the source midterm deck's Result and Steadiness screens, then show the saved personal example against BrewDog or IKEA. Ask Madison for hard reviewer questions, close it, and defend why the app reports spread instead of saying it eliminated instability.
+**Next:** [Open the separate student assignment](../assignments/08-midterm-defense.md). Students use the same method on their own project. The output of this demonstration is not their submission.
 
-**Done when:** A midterm defense that shows a real success, a real limit and exactly what the classifier numbers are evidence of.
+## Optional sources and verification
 
-**What the evidence does not establish:** The reported 15/37 agreement is with one strategist’s brand-level labels, not accuracy or calibrated confidence.
-
-## If you need a no-account teaching fallback
-
-[Optional teaching checkpoint](workbench/08-midterm.md) shows the proposed change on a small synthetic case. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
-
-## Then give students their next step
-
-Open the [one-week assignment](../assignments/08-midterm-defense.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.
+- [Original Jung AI artifact](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/midterm-pitch-deck/README.md)
+- [Recorded evidence and scope of verification](workbench/original-evidence.html?week=08)
+- [Instructor verification record](workbench/UPSTREAM.md)
+- **What the original work does not establish:** The reported 15/37 agreement is with one strategist’s brand-level labels, not accuracy or calibrated confidence.

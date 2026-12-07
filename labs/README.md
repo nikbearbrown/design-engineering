@@ -2,7 +2,7 @@
 
 Use the simplified [Jung AI teaching build](../fixtures/jung-ai/README.md) live, fixing one concrete issue with Madison each week. The lab is not the graded assignment.
 
-[Original Jung AI evidence panel](workbench/original-evidence.html) · [What actually ran and how to reproduce it](workbench/UPSTREAM.md). Each lab starts from specific original code, saved runs, or documented design work. The course workbench is optional and separate.
+[Original Jung AI evidence panel](workbench/original-evidence.html) · [What actually ran and how to reproduce it](workbench/UPSTREAM.md). Each lab starts with a plain-language executive summary, then explains what already exists, provides the starting data and methods, and names what passes or fails. The case is explained in the lab; the original sources and course workbench are optional.
 
 | Week and lab | Nina’s lecture principle | Original Jung AI case |
 | --- | --- | --- |

@@ -1,0 +1,242 @@
+[
+  {
+    "n": 0,
+    "title": "Orient a writer to a Jung AI result",
+    "summary": "Write the first sentence a brand editor sees after Jung AI reviews a draft. It should help them tell the difference between a reading of their copy and a judgment about who they are.",
+    "intro": "Jung AI reviews the apparent voice of a piece of brand copy. It compares the writing with twelve recurring brand styles, called archetypes. Here, Sage means language about evidence or method; Rebel means language that challenges rules. The original copy-test screen shows leading styles, scores and quotations. A reader can mistake a score for a probability or a label for a personal diagnosis. This lab adds a plain-language explanation before those details.",
+    "input": "Fictional input: “Tear up the playbook, then check the evidence with us. Compare each draft against the same evidence and write down the method so the next editor can repeat the review.” A recorded single run returned Sage 85, Rebel 55, and the label Single. Single means one style leads under the tool’s current rule. These are scores on its own scale, not probabilities.",
+    "steps": [
+      "Save the input and recorded result in a local note. Keep the input unchanged throughout the demonstration.",
+      "Ask Madison for two one-line explanations. Choose or edit one so it describes this sample and points to words in it.",
+      "Find the words in the source by eye or with Find. Show the source beside the sentence you would display. If Madison is unavailable, compare the two candidate lines manually."
+    ],
+    "prompt": "Madison, check brand voice for the fictional copy above. Draft two short introductions for the recorded result. Treat the scores only as tool scores. In each, name the copy, cite a phrase I can locate, and avoid saying what the person is like.",
+    "pass": "The sentence names the sample and one exact supporting phrase. A reader can say what the result is and that no personal diagnosis was made.",
+    "fail": "A sentence that says ‘you are a Sage’, ‘85% confident’, or implies repeated agreement fails.",
+    "expected": "Example: “This draft leans toward an evidence-focused voice; one cue is ‘check the evidence with us.’”"
+  },
+  {
+    "n": 1,
+    "title": "Give a brand editor one useful next action",
+    "summary": "Turn a Jung AI result into a clear editing handoff. A brand editor should know whether to inspect a passage, revise a sentence, or ask for more information instead of getting stuck at a label.",
+    "intro": "Jung AI’s original local copy test already lists quoted phrases. When the editor has not supplied a target voice, the tool does not compare the draft with one. This lab makes that distinction visible and gives the editor a useful next step.",
+    "input": "A saved analysis of a brewery’s public homepage copy returned Confused, with Rebel 45 and Jester 32 and four exact phrases retained. Rebel means challenging conventions; Jester means playful language. Confused is Jung AI’s category for no clear lead, not a judgment about the writer. No target style was supplied: comparison was not checked, not failed. The brewery’s name and reputation are not needed.",
+    "steps": [
+      "Make a before card reading ‘Confused · 45 / 32’ and ending with ‘OK.’ Copy the saved result above or write it on the board.",
+      "Ask Madison for a plain-language label and one next action. Revise the card to give the reader a way to inspect source evidence. For a paper demo, include this explicitly fictional practice line: ‘Break the usual rules.’ Do not present it as a quote from the saved homepage.",
+      "Compare the cards with the task ‘Find the wording you would review next.’ A peer can point at the paper version; the optional course interface makes the action clickable."
+    ],
+    "prompt": "Madison, plan a result card for a brand editor. The analysis has no clear lead and the editor supplied no target voice. Do not show a mismatch. Propose a primary action that goes directly to the source wording.",
+    "pass": "The revised card plainly distinguishes no clear lead from no target comparison. A reviewer can identify a next action without help.",
+    "fail": "If the reader assumes the draft failed a target comparison or cannot locate the wording, the handoff fails.",
+    "expected": "Display ‘No clear lead’ and ‘No target voice supplied’, then ‘Review wording in the draft’. The classroom sample is illustrative."
+  },
+  {
+    "n": 2,
+    "title": "Pick the first audience for the copy review",
+    "summary": "Choose which Jung AI audience to build for first. A clear audience tells us what the first useful version should do and what can wait.",
+    "intro": "The current Jung AI form separates personal copy from organization copy. Personal copy includes a portfolio biography; organization copy includes a website or advertisement. The existing project brief emphasizes a brand editor who needs to review copy before publishing. That is a starting rationale, not proof customers want it.",
+    "input": "Candidate A: a brand editor is about to publish a caption and currently rereads a style guide by hand. Candidate B: a job seeker is revising a portfolio biography and currently asks a friend for feedback. These scenarios are fictional. The actual form supports personal and organization modes and refuses a copy type from the wrong mode.",
+    "steps": [
+      "Write a one-sentence brief for each candidate: role, situation, current workaround and observable outcome.",
+      "Give Madison the same problem constraints for both options: one short draft, one source quote, no profile storage or automatic posting. Compare which use case this small prototype can show convincingly.",
+      "Choose one route for this week, list two things you won’t build, and write down a result that would change your mind. If you collect feedback, record whether it came from a peer or an actual target user."
+    ],
+    "prompt": "Madison, write two comparable creative briefs for the two people above. Give each the same prototype scope. Separate what we can demonstrate now from assumptions about demand; do not invent customer interviews.",
+    "pass": "Both briefs name a concrete situation and testable outcome. The chosen audience follows from a stated constraint or evidence and includes a reversal condition.",
+    "fail": "‘Everyone who writes’ is not a first audience. A claim about market demand fails without observed evidence.",
+    "expected": "Example choice: prioritize the editor’s one-caption review now. Reconsider if editors can already locate problem lines easily but need consistency across many drafts."
+  },
+  {
+    "n": 3,
+    "title": "Choose whether the result should lead with a label or evidence",
+    "summary": "Decide what a brand editor should see first when repeated Jung AI readings disagree. The design choice matters because a single headline may hide uncertainty that should change whether the editor acts.",
+    "intro": "The original Jung AI tool reports more than a lead label: it can show three readings and their spread. One saved example used the same public website text from IKEA, a furniture retailer. We are comparing two layouts for the same information, not evaluating what IKEA’s brand really is.",
+    "input": "The archived excerpt itself is not needed for this layout comparison. All three readings put Creator first; that style emphasizes making or originality. Run 1: 58, Confused, lead of 13 points. Run 2: 74, Single, lead of 22. Run 3: 56, Mixed, lead of 10. Single means one style leads; Mixed means two are prominent; Confused means neither condition is clear. Those are current tool categories.",
+    "steps": [
+      "Draw two equal-size cards. Card A says ‘Creator led each time’ first; Card B shows the three readings first. Put the same numbers, labels and next action on both.",
+      "Ask Madison to make the strongest case for each order. Keep the decision yours; name a task criterion before looking for a preference.",
+      "Ask a viewer, ‘Did all three runs give the same category, and should the editor act on one of them?’ Record the first answer and card order. If no viewer is present, mark it as a plan, not a finding."
+    ],
+    "prompt": "Madison, defend a label-first and a readings-first layout for these same three replayed results. Tell me the strongest tradeoff and what observation would justify changing the order. Do not decide which a person finds easier.",
+    "pass": "The reader can report that Creator stayed first but the category changed. If they infer a stable category from the headline, that layout needs revision for this task.",
+    "fail": "Different content or different buttons between A and B prevent us from attributing any difference to hierarchy alone.",
+    "expected": "The worked choice is readings first for a first-time review. Keep label first as a candidate for repeat users if they still recognize the variation."
+  },
+  {
+    "n": 4,
+    "title": "Let a writer recover from a draft that is too short",
+    "summary": "Design the next step when Jung AI refuses a very short draft. The writer should know that nothing was scored and be able to try again without losing their place.",
+    "intro": "The original copy-test form validates text before scoring it. It requires at least 20 words and caps inputs at 5,000 characters. The lab improves the recovery message and retry path, not the scoring threshold.",
+    "input": "Short input: ‘Better brand copy today.’ That is four words. Jung AI’s original local app returned a rejected-input response and zero model calls for a four-word fixture. Try this longer fictional alternative: ‘Compare these two drafts before you publish. Show the evidence that supports your decision and explain how another editor can repeat the review.’",
+    "steps": [
+      "Use a paper form or open the included retry surface. Enter the four words and show the refusal state before replacing anything.",
+      "Ask Madison to draft a message that says why no score is available, what is needed, and which action is next. Keep the existing copy visible and return focus to it.",
+      "Replace the copy with the supplied longer sample. If the offline demo has no prepared quote for that text, record it as eligible but without a prepared result. Do not invent a score. To see a prepared result, use the workbench’s standard sample."
+    ],
+    "prompt": "Madison, critique this recovery: ‘Try again.’ The copy has four words; the app needs at least 20 and did not score it. Give me one short status, one actionable button label, and no claim about confidence.",
+    "pass": "With four words, the status says ‘not scored,’ the original text stays visible, and retry is reachable. Longer text clears the length check.",
+    "fail": "A score shown for the refused attempt, lost input, or an unexplained ‘Try again’ fails the recovery.",
+    "expected": "“We need at least 20 words to review this draft. Nothing was scored.” Action: “Add more copy.”"
+  },
+  {
+    "n": 5,
+    "title": "Make first and second place readable without color",
+    "summary": "Make it easy to tell which two brand styles lead in a Jung AI result, even in grayscale. The user should not have to guess which color means first place.",
+    "intro": "In the project palette, Deep Red and Ink Blue are visually distinct by hue, but their reported contrast against each other is only 1.05:1. The proposed Twelve Cells design adds explicit role labels and distinct marks. This lab turns that idea into a reusable rule that travels from the result to the review list.",
+    "input": "Example result: first, Sage (an evidence-oriented voice); second, Rebel (a voice that challenges conventions). Original pair: Deep Red #8C1D18 and Ink Blue #1F4E79. Example role marks: solid 1ST and patterned 2ND. They are part of a classroom design proposal.",
+    "steps": [
+      "Draw a result card and a review-list row. Put a two-color-only version on each, then make a shared labeled version. You can do this on paper, or in Figma. The optional evidence panel shows the two marks in monochrome.",
+      "Ask Madison to express one rule: the visible role name and distinct mark carry meaning; color is supplemental. Apply it in both places.",
+      "Cover or remove color, then ask a reader to identify first and second. Change the shared wording once and inspect both instances."
+    ],
+    "prompt": "Madison, build a tiny design-system rule for first and second in a brand-copy result. Require visible 1ST/2ND labels and different marks, not hue alone. Show how the same rule applies to a result card and review row.",
+    "pass": "In both views a reviewer can identify rank with color removed; a shared token update leaves matching text in both views.",
+    "fail": "If removing color erases the distinction, or the component has contradictory labels across views, the check fails.",
+    "expected": "Example shared rule: 1ST + filled mark; 2ND + dashed mark. This check does not replace a full accessibility audit."
+  },
+  {
+    "n": 6,
+    "title": "Give a quote checker only the context it needs",
+    "summary": "Design a small set of instructions for checking a Jung AI quotation without dragging in everything the product knows about brand voice. The goal is faster, clearer review without changing what the full scorer evaluates.",
+    "intro": "Jung AI has separate roles: an extractor finds phrases, a scorer considers all twelve styles, and a coach gives feedback when a target style is supplied. Those jobs need different information. This lab narrows the context for checking a quote, not for scoring the whole draft.",
+    "input": "Fictional draft: ‘Compare each draft against the same evidence before publishing.’ Candidate quote A: ‘against the same evidence’. Candidate quote B: ‘based on the same statistics’. Both sound plausible; only A is literal. Rule: a quote must appear in the supplied source. A separate relevance check asks whether it supports the interpretation.",
+    "steps": [
+      "Make a tiny index with three entries: draft, exact-quote rule, and optional style rubric. Write when each is needed. An exact-string check needs the first two, not the full archetype list.",
+      "Ask Madison to check both candidate phrases using only the draft and exact-quote rule. For a fair comparison, rerun the same question with broader notes if a host is available. Keep the draft and criterion unchanged.",
+      "Use Find on the original draft to verify the output. Record which references were used, and stop with ‘source unavailable’ if the draft is missing."
+    ],
+    "prompt": "Madison, use only the draft and the exact-quote rule above. For each proposed quote return present or absent and the matching words when present. If I give you no draft, stop rather than infer.",
+    "pass": "A is present; B is absent. Removing the draft returns unresolved or stops. The result does not claim whether A proves a style label.",
+    "fail": "If the quote checker treats a paraphrase as verbatim or changes the scorer from twelve styles to a subset, it fails the specified job.",
+    "expected": "Index entry: ‘For an exact quote check, open draft + exact-quote rule. For scoring, use the full twelve-style rubric.’"
+  },
+  {
+    "n": 7,
+    "title": "Put a real human decision inside the copy review",
+    "summary": "Build a stop point in the Jung AI workflow so a draft interpretation cannot advance on the strength of a fabricated quote. The person reviewing the draft should be able to decide what happens after seeing the evidence.",
+    "intro": "The original pipeline extracts phrases, scores styles, and runs a coach when an intended style is supplied. Its own stand-in tests show that an invented quote can stop extraction. This lab adds a clearly named classroom checkpoint for human judgment after literal presence is checked.",
+    "input": "Fictional approved input: ‘Tear up the playbook, then check the evidence with us. Compare each draft against the same evidence and write down the method so the next editor can repeat the review.’ Candidate A: ‘check the evidence with us’. Candidate B: ‘conquer every obstacle’. No target style is needed for this evidence gate.",
+    "steps": [
+      "Write the flow on paper: submitted copy → proposed quote and reading → exact phrase check → person reviews meaning → keep, revise, or stop. Set the output scope to a local draft; nothing posts.",
+      "Ask Madison to propose one literal phrase and a tentative reading. Reuse the two supplied candidates as deterministic controls. Check them against the draft, not against the model’s explanation.",
+      "For A, record who decides if the phrase actually supports the reading. For B, record the stop and do not advance. Keep the evidence and disposition together."
+    ],
+    "prompt": "Madison, propose one quote and one tentative style interpretation. Return the exact phrase, the reason, and whether it needs human review. Do not approve, send or publish anything.",
+    "pass": "The workflow records a named human review for A after the literal check. B stops at the source check and does not reach approval.",
+    "fail": "An absent quotation that reaches approval, or a model that signs off on its own work, fails the design.",
+    "expected": "Example record: quote present; exactness verified; relevance pending review by the editor. The invented quote is blocked."
+  },
+  {
+    "n": 8,
+    "title": "Defend a working Jung AI slice without overclaiming",
+    "summary": "Practice a short midterm defense with one result the tool can demonstrate and one limitation you can explain. A reviewer should know what works now and what is still unproven.",
+    "intro": "The original project has a local copy-test prototype and saved runs. It reports which style led and whether repeated readings agreed, but the score values can still move. Its earlier evaluation found that only four of twelve texts kept both top style and category across three readings. This lab makes that limit part of the story.",
+    "input": "Saved illustrative case: evidence-oriented Sage led on all three runs with scores 88, 90 and 88, and the category stayed Single. The second style, Caregiver, still moved by 24 points. Contrast: the furniture-site example stayed Creator first but changed category from Confused to Single to Mixed. Both are saved results, not live classroom tests.",
+    "steps": [
+      "Draft a short demonstration: audience and task, steady example, unstable example, evidence and one design decision.",
+      "Use Madison to generate two skeptical reviewer questions. Close it before answering. Point to the numbers supplied above and defend reporting all readings instead of only a synthesized label.",
+      "Ask someone to repeat back one claim and one limit. If rehearsing alone, write that recap yourself and label it a rehearsal."
+    ],
+    "prompt": "Madison, play the reviewer for this demo. Ask why repeated output does not prove accuracy, and what evidence supports the decision to show variation. Do not write the presenter’s answers.",
+    "pass": "You can distinguish steady top style from steady score and distinguish repeatability from accuracy without consulting AI.",
+    "fail": "If you promise verified accuracy or broad reliability from these two examples, the defense fails.",
+    "expected": "“One example names the same lead each time but the scores still vary. Another changes category. That is why the result shows the readings.”"
+  },
+  {
+    "n": 9,
+    "title": "Separate an automatic check from human approval",
+    "summary": "Design a review gate that makes clear who can authorize a Jung AI run. A passing budget or input check should not make it appear that a person approved the run.",
+    "intro": "The project has a data-only recipe for processing saved copy. Its original log contains an earlier owner-approval statement, not a newly collected signature. The recipe can pass its automated Gate 0 while other checks still flag issues. This lab makes current authorization visible and separate.",
+    "input": "An independent data-only replay processed 201 saved records: 179 kept, 22 rejected, zero model calls. Gate 0 passed automatically; gates 1 and 2 were flagged. The old Gate 0 text mentions a prior authorization. No current classroom approval is recorded in this example.",
+    "steps": [
+      "Put three columns on a sheet: automated checks, findings for review, named approval. Enter the supplied counts and mark approval ‘pending’. Do not run a full recipe during the demo.",
+      "Ask Madison to draft a receipt containing approver, version, input scope, call limit, action allowed and date. Write a scope limited to local review of the supplied records; external fetch, send and publish are excluded.",
+      "Walk through one unauthorized request and one permitted local draft with a clearly labeled simulated approver. Show which can receive a simulated receipt and which must stop."
+    ],
+    "prompt": "Madison, draft an approval receipt for a local data-only review. The automated gates have results but current human approval is pending. Keep the owner and date blank until an actual person signs.",
+    "pass": "Auto-passed and human-approved are visibly different. The unapproved path cannot proceed to scoring or external actions. A refusal leaves no approval receipt.",
+    "fail": "A reused historical approval, a default-approved receipt, or a green test that authorizes a new action fails.",
+    "expected": "Expected end state: local checks recorded, flags visible, actual approval pending. The offline run can be shown without running any model."
+  },
+  {
+    "n": 10,
+    "title": "Write a quote test that can disagree",
+    "summary": "Show that a quote check can catch made-up evidence in a Jung AI result. Then show what that test cannot tell us about the meaning of an accurate quote.",
+    "intro": "The original pipeline independently checks the actual submitted text for cited phrases. Its built-in stand-in tests include an invented quote and stop before scoring; all 12 cases passed in the audit. Exact wording is a job a script can do. Whether those words support a style interpretation is a separate judgment.",
+    "input": "Fictional text: ‘Before publishing, compare each draft against the same evidence and ask the next editor to repeat the review.’ Test A: ‘compare each draft against the same evidence’, present and relevant to an evidence-focused reading. Test B: ‘conquer every obstacle’, absent. Test C: ‘repeat the review’, present, but does not by itself support a heroic-style claim.",
+    "steps": [
+      "Write expectations before running anything: A present, B absent, C present but relevance not established. First apply the weak rule ‘not empty’ and note that B wrongly passes.",
+      "Use Find or the supplied classroom exact-check runner to check all three. Ask Madison for a separate reviewer question, not a new fact about the quote.",
+      "Give a human the claimed heroic reading for C. Ask them to explain the connection using the quoted text. Record whether they can justify it; do not count an AI answer as human observation."
+    ],
+    "prompt": "Madison, write a test card distinguishing literal presence from whether a phrase supports the proposed style. Include these three cases and one neutral question a person can answer. Don’t revise the expected results after seeing the outputs.",
+    "pass": "Weak rule incorrectly accepts B; exact matching passes A and C but blocks B. C is still pending human relevance review unless a real person checks it.",
+    "fail": "If the test cannot reject B, or a literal match is reported as proof of the style label, the test fails.",
+    "expected": "Contrast for the lecture: one deterministic no, one deterministic yes, and a separate, reasoned human decision."
+  },
+  {
+    "n": 11,
+    "title": "Explain a failure without exposing the draft",
+    "summary": "Make Jung AI tell a writer what happened and what to do next without putting their submitted copy in the event log. A reviewer should be able to tell refusal, service failure and inconclusive results apart.",
+    "intro": "The original local server records fields like status, run ID and elapsed time. The tested normal and rejected paths did not include the synthetic draft in that log. Jung AI can reject input before scoring, fail to finish scoring, or complete a run with no clear lead. These are different experiences.",
+    "input": "Three records for this exercise: A: input, too_short, no scoring; B: scoring, unavailable, no result; C: interpretation, unknown, a result exists but no clear lead. Use a fictional private-text sentinel, ‘CLASSROOM PRIVATE DRAFT’, to test that the log excludes it. B and C are teaching case descriptions, not claims of three verified server runs.",
+    "steps": [
+      "Write one redacted record for each case: case ID, stage, status, reason. Omit source text, person identity and model transcript.",
+      "Ask Madison to draft a reader-facing message using only those fields. Inspect whether each message describes the state accurately and gives an action appropriate to it.",
+      "Search the local trace for the sentinel; it should not appear. Ask a reviewer what happened in each case, or answer from the written cases in a solo walkthrough."
+    ],
+    "prompt": "Madison, turn these three minimum-field event records into three one-sentence statuses and next actions. Do not infer missing copy or say the system decided that a person is wrong.",
+    "pass": "The trace excludes the sentinel, all three statuses remain distinguishable, and a reader can explain what to do next.",
+    "fail": "Tentative ‘unknown’ rendered as a negative verdict, upstream failure confused with rejected input, or raw copy present in the trace fails.",
+    "expected": "Example C: ‘There’s no clear lead in this reading. Review the quoted wording before deciding.’ This is not a broad privacy audit."
+  },
+  {
+    "n": 12,
+    "title": "Give a portfolio reviewer a short proof path",
+    "summary": "Write a Jung AI case-study claim a reviewer can check in about a minute. It should show what was actually built, not ask someone to trust a polished screenshot.",
+    "intro": "An earlier Jung AI fact sheet describes a no-UI prototype; later repository files and runs show a local copy-test screen. The final packet lists hosted access, a public tool link, and other items as unfinished. Those are different states, and the case study should identify which one the evidence supports.",
+    "input": "Use these two verified observations: the original local form loaded and its short-copy endpoint rejected a four-word draft before any model calls. A recorded live one-reading smoke also completed. There is no evidence here of public deployment or calibrated classification accuracy.",
+    "steps": [
+      "Write two linked claim–proof–limit rows using the observations above. Add a short source label: local browser/HTTP re-run, recorded model reading, or original design file.",
+      "Ask Madison to flag any verb that overstates the work, such as ‘launched’ or ‘validated’. Rewrite it using the evidence available. Attribute the original team’s design, your classroom change, and any AI assistance separately.",
+      "Give a cold reviewer one claim and ask them to locate its proof. If nobody is available, time your own walkthrough and label it as such."
+    ],
+    "prompt": "Madison, check these two portfolio claims against the three facts provided. Mark which words are supported and replace overclaims with narrower language. Tell me which link or check should sit next to each claim.",
+    "pass": "Each claim has one directly relevant proof or reproducible check and one scope limit. A reader can find which work was yours.",
+    "fail": "‘Publicly deployed’, ‘accurately classifies brands’, or a claim with no inspectable proof fails.",
+    "expected": "Example: ‘The local copy test rejects undersized copy before scoring.’ Proof: local HTTP replay, four words, zero calls. Limit: local test only."
+  },
+  {
+    "n": 13,
+    "title": "Turn a branding critique into a 32-pixel test",
+    "summary": "Compare two small Jung AI marks and ask whether a viewer can tell what they’re looking at. The point is to turn ‘I like this’ into a critique the next designer can investigate.",
+    "intro": "The original design log says the earlier twelve-spoke wheel looked like a loading spinner at 32 pixels. It proposed a twelve-cell grid because the project already uses a grid to show its twelve styles. The log explicitly says no person reviewed that revision. This lab turns the reported concern into a cold-viewing task.",
+    "input": "Two designs: A, a circle of twelve short spokes; B, a four-by-three grid with one or two emphasized cells. The original before/after SVG is an optional reference. For an offline demo, draw both at equal size or use the sketches in the lab description. This is a planned comparison, not completed user testing.",
+    "steps": [
+      "Show A and B at the same 32-pixel size, with no brand name. If you are sketching on paper rather than rendering at 32 pixels, label the check a rehearsal and do not claim a measured small-size result. Ask Madison to draft one neutral question that avoids ‘Does this look like a spinner?’",
+      "Ask a viewer what each mark suggests before explaining what Jung AI is. Record first response and display order. If you only rehearse, mark human feedback pending.",
+      "Pick a next revision or retest condition. Whether or not one mark looks better to you, keep the team’s formal selection separate."
+    ],
+    "prompt": "Madison, turn the reported 32-pixel spinner concern into a neutral comparison task for two equally sized marks. Give me the exact question and a place to record order and first impression.",
+    "pass": "The task is identical for both marks and distinguishes a viewer’s own description from your interpretation. If A is read as a loading spinner and B is not, repeat with more viewers before broad claims.",
+    "fail": "Prompting the desired answer, changing size, or presenting the original design log as user feedback invalidates the comparison.",
+    "expected": "Neutral prompt: ‘What do you think this mark represents, and what would you expect it to do?’ Record adoption as pending."
+  },
+  {
+    "n": 14,
+    "title": "Sign off only on the Jung AI work you verified",
+    "summary": "Decide what version of the Jung AI classroom demo you can put your name to. A reviewer should know what passed, what remains unfinished, and who authorized the result.",
+    "intro": "The original final deck distinguishes locally available artifacts from a hosted product, and the newer visual identity was a proposal rather than an adopted release. The local copy-test smoke and software checks do not establish deployment or broad scoring accuracy. This lab uses that separation for the final sign-off.",
+    "input": "Release candidate: classroom demo only. Evidence available: short input refused with zero calls; planted quote stopped downstream work; a fictional live one-reading smoke completed. Still open: hosted deployment, broader accuracy evaluation, and approval for an identity change. No named instructor approval has been recorded in this example.",
+    "steps": [
+      "Make a release sheet with version, scope, checks, unresolved items, signer and date. Copy the supplied evidence as recorded and label its type: original local re-run, stand-in test, or live fictional smoke.",
+      "Ask Madison to check the sheet for claims that exceed the evidence. Recheck one boundary using the included runnable examples or the supplied expected result as an explicitly labeled replay.",
+      "Keep the sign-off blank for a real reviewer until they have checked the scope. If running alone, leave status pending instead of claiming approval."
+    ],
+    "prompt": "Madison, review this classroom release sheet for unsupported promises. Keep local verification, deployment, accuracy, identity approval and human sign-off separate. Do not mark anything approved.",
+    "pass": "A reader can see the precise classroom scope, the contrast checks, and the open items. Passing checks do not fill the signer field.",
+    "fail": "If a file says ‘ready for production’ or ‘AI approved’ without a named human and supporting evidence, it fails sign-off.",
+    "expected": "Expected package: classroom-only scope, links to observable checks, known limitations, and sign-off pending unless a person actually authorizes it."
+  }
+]

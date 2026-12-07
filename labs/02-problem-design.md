@@ -1,37 +1,50 @@
-# Lab 02 · Choose the first copy-test audience
+# Lab 02 · Pick the first audience for the copy review
 
-**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
+**In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-**Lecture connection:** [Frame for one audience](../lectures/02-problem-design.html).
+## 1. Executive summary
 
-## Start with the original Jung AI evidence: Choose the first copy-test audience
+Choose which Jung AI audience to build for first. A clear audience tells us what the first useful version should do and what can wait.
 
-**What was checked:** The original endpoint accepts Me and My organization with distinct copy-type lists. Portfolio bio is valid in Me; organization mode includes website and ad. The original server rejected its wrong-mode fixture with HTTP 422 and zero model calls.
+## 2. Introduction: what already exists
 
-- [assignments/05-conductor-brief/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/05-conductor-brief/README.md)
-- [assignments/06a-wrap-your-tool/runs/req-05-wrong-copy-type.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/req-05-wrong-copy-type.json)
-- [assignments/07-brand-strategy-and-naming/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/07-brand-strategy-and-naming/README.md)
+**The project:** Jung AI is a local prototype for reviewing the apparent brand voice of a piece of writing. Madison is the AI toolkit we use to work on that project.
 
-Open the [source evidence panel](workbench/original-evidence.html?week=02) or replay the extracted result from the course root:
+The current Jung AI form separates personal copy from organization copy. Personal copy includes a portfolio biography; organization copy includes a website or advertisement. The existing project brief emphasizes a brand editor who needs to review copy before publishing. That is a starting rationale, not proof customers want it.
 
-```sh
-python3 labs/workbench/upstream.py 02
+**Connection to Nina’s lecture:** [Frame for one audience](../lectures/02-problem-design.html). No prior lab is required.
+
+## 3. Methods: how we’ll do it
+
+**Starting data, supplied here:** Candidate A: a brand editor is about to publish a caption and currently rereads a style guide by hand. Candidate B: a job seeker is revising a portfolio biography and currently asks a friend for feedback. These scenarios are fictional. The actual form supports personal and organization modes and refuses a copy type from the wrong mode.
+
+**Tools and access:** Use `Madison write-a-brief` in a supported assistant to draft or critique. Keep a scratch note or whiteboard for the comparison and final decision. No paid API credits, prior files, or clone are required for the in-page walkthrough. An actual Madison run needs an accessible host; if unavailable, work through the supplied example by hand and mark Madison **not run**.
+
+**Work it live:**
+
+1. Write a one-sentence brief for each candidate: role, situation, current workaround and observable outcome.
+2. Give Madison the same problem constraints for both options: one short draft, one source quote, no profile storage or automatic posting. Compare which use case this small prototype can show convincingly.
+3. Choose one route for this week, list two things you won’t build, and write down a result that would change your mind. If you collect feedback, record whether it came from a peer or an actual target user.
+
+**What to record:** Keep a short row with input or case, where it came from (provided fictional example, saved Jung AI result, or new observation), what actually ran, and your decision. Do not collect personal details.
+
+**Copyable instruction for Madison** (include this lab’s starting data):
+
+```text
+Madison, write two comparable creative briefs for the two people above. Give each the same prototype scope. Separate what we can demonstrate now from assumptions about demand; do not invent customer interviews.
 ```
 
-The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
+## 4. Evaluation: how we’ll tell if it works
 
-## What to build or change with Madison
+- **Pass:** Both briefs name a concrete situation and testable outcome. The chosen audience follows from a stated constraint or evidence and includes a reversal condition.
+- **Fail or revise:** ‘Everyone who writes’ is not a first audience. A claim about market demand fails without observed evidence.
+- **Worked outcome to compare against:** Example choice: prioritize the editor’s one-caption review now. Reconsider if editors can already locate problem lines easily but need consistency across many drafts.
 
-Open the two actual selector lists and the Conductor Brief's brand-manager use case. Use Madison to draft a personal-bio brief and a team-editor website-caption brief. Pick the editor for the class build based on the demonstrated input-to-output path, then state what observation would make you switch.
+**Next:** [Open the separate student assignment](../assignments/02-problem-design.md). Students use the same method on their own project. The output of this demonstration is not their submission.
 
-**Done when:** A one-page choice grounded in the app's actual modes and concrete use, not a made-up product scope.
+## Optional sources and verification
 
-**What the evidence does not establish:** The competing briefs are design options; the repo does not validate customer demand for either mode.
-
-## If you need a no-account teaching fallback
-
-[Optional teaching checkpoint](workbench/02-scope.md) shows the proposed change on a small synthetic case. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
-
-## Then give students their next step
-
-Open the [one-week assignment](../assignments/02-problem-design.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.
+- [Original Jung AI artifact](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/05-conductor-brief/README.md)
+- [Recorded evidence and scope of verification](workbench/original-evidence.html?week=02)
+- [Instructor verification record](workbench/UPSTREAM.md)
+- **What the original work does not establish:** The competing briefs are design options; the repo does not validate customer demand for either mode.

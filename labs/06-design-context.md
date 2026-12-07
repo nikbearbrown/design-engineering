@@ -1,38 +1,50 @@
-# Lab 06 · Index the actual scorer and quote rules
+# Lab 06 · Give a quote checker only the context it needs
 
-**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
+**In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-**Lecture connection:** [Context is a design choice](../lectures/06-design-context.html).
+## 1. Executive summary
 
-## Start with the original Jung AI evidence: Index the actual scorer and quote rules
+Design a small set of instructions for checking a Jung AI quotation without dragging in everything the product knows about brand voice. The goal is faster, clearer review without changing what the full scorer evaluates.
 
-**What was checked:** The actual Python pipeline loads three roles: Pattern Extractor, Archetype Scorer and Voice Coach, with the archetype rubric shared. The scorer expects all 12 scores; shortening the anchor list would change the comparison set.
+## 2. Introduction: what already exists
 
-- [assignments/04-scale-and-intelligence/pipeline/prompts/_archetypes.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/pipeline/prompts/_archetypes.md)
-- [assignments/04-scale-and-intelligence/pipeline/prompts/extractor.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/pipeline/prompts/extractor.md)
-- [assignments/04-scale-and-intelligence/pipeline/prompts/scorer.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/pipeline/prompts/scorer.md)
-- [assignments/04-scale-and-intelligence/pipeline/prompts/coach.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/pipeline/prompts/coach.md)
+**The project:** Jung AI is a local prototype for reviewing the apparent brand voice of a piece of writing. Madison is the AI toolkit we use to work on that project.
 
-Open the [source evidence panel](workbench/original-evidence.html?week=06) or replay the extracted result from the course root:
+Jung AI has separate roles: an extractor finds phrases, a scorer considers all twelve styles, and a coach gives feedback when a target style is supplied. Those jobs need different information. This lab narrows the context for checking a quote, not for scoring the whole draft.
 
-```sh
-python3 labs/workbench/upstream.py 06
+**Connection to Nina’s lecture:** [Context is a design choice](../lectures/06-design-context.html). No prior lab is required.
+
+## 3. Methods: how we’ll do it
+
+**Starting data, supplied here:** Fictional draft: ‘Compare each draft against the same evidence before publishing.’ Candidate quote A: ‘against the same evidence’. Candidate quote B: ‘based on the same statistics’. Both sound plausible; only A is literal. Rule: a quote must appear in the supplied source. A separate relevance check asks whether it supports the interpretation.
+
+**Tools and access:** Use `Madison check-brand-voice` in a supported assistant to draft or critique. Keep a scratch note or whiteboard for the comparison and final decision. No paid API credits, prior files, or clone are required for the in-page walkthrough. An actual Madison run needs an accessible host; if unavailable, work through the supplied example by hand and mark Madison **not run**.
+
+**Work it live:**
+
+1. Make a tiny index with three entries: draft, exact-quote rule, and optional style rubric. Write when each is needed. An exact-string check needs the first two, not the full archetype list.
+2. Ask Madison to check both candidate phrases using only the draft and exact-quote rule. For a fair comparison, rerun the same question with broader notes if a host is available. Keep the draft and criterion unchanged.
+3. Use Find on the original draft to verify the output. Record which references were used, and stop with ‘source unavailable’ if the draft is missing.
+
+**What to record:** Keep a short row with input or case, where it came from (provided fictional example, saved Jung AI result, or new observation), what actually ran, and your decision. Do not collect personal details.
+
+**Copyable instruction for Madison** (include this lab’s starting data):
+
+```text
+Madison, use only the draft and the exact-quote rule above. For each proposed quote return present or absent and the matching words when present. If I give you no draft, stop rather than infer.
 ```
 
-The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
+## 4. Evaluation: how we’ll tell if it works
 
-## What to build or change with Madison
+- **Pass:** A is present; B is absent. Removing the draft returns unresolved or stops. The result does not claim whether A proves a style label.
+- **Fail or revise:** If the quote checker treats a paraphrase as verbatim or changes the scorer from twelve styles to a subset, it fails the specified job.
+- **Worked outcome to compare against:** Index entry: ‘For an exact quote check, open draft + exact-quote rule. For scoring, use the full twelve-style rubric.’
 
-Open the three original prompts. Ask Madison to draft a context index that routes an exact-quote question to extractor/source rules and a scoring question to scorer plus all 12 anchors. Compare one broad vs targeted prompt on checking an existing quote, not on replacing the 12-way scorer. Keep a missing-source stop.
+**Next:** [Open the separate student assignment](../assignments/06-design-context.md). Students use the same method on their own project. The output of this demonstration is not their submission.
 
-**Done when:** A context manifest that reduces irrelevant context for the inspection task without silently changing what Jung AI scores.
+## Optional sources and verification
 
-**What the evidence does not establish:** The course’s narrow context replay is a proposal for review tasks, not how the production scorer loads only two anchors.
-
-## If you need a no-account teaching fallback
-
-[Optional teaching checkpoint](workbench/06-context.md) shows the proposed change on a small synthetic case. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
-
-## Then give students their next step
-
-Open the [one-week assignment](../assignments/06-design-context.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.
+- [Original Jung AI artifact](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/pipeline/prompts/_archetypes.md)
+- [Recorded evidence and scope of verification](workbench/original-evidence.html?week=06)
+- [Instructor verification record](workbench/UPSTREAM.md)
+- **What the original work does not establish:** The course’s narrow context replay is a proposal for review tasks, not how the production scorer loads only two anchors.

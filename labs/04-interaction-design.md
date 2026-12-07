@@ -1,38 +1,52 @@
-# Lab 04 · Fix the short-copy recovery
+# Lab 04 · Let a writer recover from a draft that is too short
 
-**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
+**In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-**Lecture connection:** [Make failure navigable](../lectures/04-interaction-design.html).
+## 1. Executive summary
 
-## Start with the original Jung AI evidence: Fix the short-copy recovery
+Design the next step when Jung AI refuses a very short draft. The writer should know that nothing was scored and be able to try again without losing their place.
 
-**What was checked:** The original local HTTP app returned 422, too_short, four words, zero model calls. Its 5,279-character fixture and wrong-mode fixture also returned 422 with zero calls.
+## 2. Introduction: what already exists
 
-- [assignments/06a-wrap-your-tool/runs/resp-01-too-short.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-01-too-short.json)
-- [assignments/06a-wrap-your-tool/runs/req-01-too-short.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/req-01-too-short.json)
-- [assignments/06a-wrap-your-tool/runs/resp-04-too-long.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-04-too-long.json)
-- [assignments/06a-wrap-your-tool/app/index.html](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/app/index.html)
+**The project:** Jung AI is a local prototype for reviewing the apparent brand voice of a piece of writing. Madison is the AI toolkit we use to work on that project.
 
-Open the [source evidence panel](workbench/original-evidence.html?week=04) or replay the extracted result from the course root:
+The original copy-test form validates text before scoring it. It requires at least 20 words and caps inputs at 5,000 characters. The lab improves the recovery message and retry path, not the scoring threshold.
 
-```sh
-python3 labs/workbench/upstream.py 04
+**Connection to Nina’s lecture:** [Make failure navigable](../lectures/04-interaction-design.html). No prior lab is required.
+
+## 3. Methods: how we’ll do it
+
+**Starting data, supplied here:** Short input: ‘Better brand copy today.’ That is four words. Jung AI’s original local app returned a rejected-input response and zero model calls for a four-word fixture. Try this longer fictional alternative: ‘Compare these two drafts before you publish. Show the evidence that supports your decision and explain how another editor can repeat the review.’
+
+**Tools and access:** Use `Madison critique-a-design` in a supported assistant to draft or critique. Keep a scratch note or whiteboard for the comparison and final decision. [Open the optional browser demo](workbench/studio.html?week=04). No paid API credits, prior files, or clone are required for the in-page walkthrough. An actual Madison run needs an accessible host; if unavailable, work through the supplied example by hand and mark Madison **not run**.
+
+**Work it live:**
+
+1. Use a paper form or open the included retry surface. Enter the four words and show the refusal state before replacing anything.
+2. Ask Madison to draft a message that says why no score is available, what is needed, and which action is next. Keep the existing copy visible and return focus to it.
+3. Replace the copy with the supplied longer sample. If the offline demo has no prepared quote for that text, record it as eligible but without a prepared result. Do not invent a score. To see a prepared result, use the workbench’s standard sample.
+
+**What to record:** Keep a short row with input or case, where it came from (provided fictional example, saved Jung AI result, or new observation), what actually ran, and your decision. Do not collect personal details.
+
+**Copyable instruction for Madison** (include this lab’s starting data):
+
+```text
+Madison, critique this recovery: ‘Try again.’ The copy has four words; the app needs at least 20 and did not score it. Give me one short status, one actionable button label, and no claim about confidence.
 ```
 
-The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
+Optional local replay: `python3 labs/workbench/run.py 04` from the course folder. This is classroom code, not a fresh run of the original scorer.
 
-## What to build or change with Madison
+## 4. Evaluation: how we’ll tell if it works
 
-Start with the original request and message. Use Madison to offer two recovery messages, choose one that says why no reading exists, and rehearse the retry using the same input box and a longer approved sample. Contrast too_short with a genuine model failure instead of calling both ‘Confused’.
+- **Pass:** With four words, the status says ‘not scored,’ the original text stays visible, and retry is reachable. Longer text clears the length check.
+- **Fail or revise:** A score shown for the refused attempt, lost input, or an unexplained ‘Try again’ fails the recovery.
+- **Worked outcome to compare against:** “We need at least 20 words to review this draft. Nothing was scored.” Action: “Add more copy.”
 
-**Done when:** A reachable recovery design tied to the actual input contract, with evidence the short case never enters scoring.
+**Next:** [Open the separate student assignment](../assignments/04-interaction-design.md). Students use the same method on their own project. The output of this demonstration is not their submission.
 
-**What the evidence does not establish:** The course retry surface is a teaching adaptation; the original endpoint’s refusal was independently re-run.
+## Optional sources and verification
 
-## If you need a no-account teaching fallback
-
-[Optional teaching checkpoint](workbench/04-recovery.md) shows the proposed change on a small synthetic case. The [adapted interactive surface](workbench/studio.html?week=04) is available if you want to wire the change in class. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
-
-## Then give students their next step
-
-Open the [one-week assignment](../assignments/04-interaction-design.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.
+- [Original Jung AI artifact](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-01-too-short.json)
+- [Recorded evidence and scope of verification](workbench/original-evidence.html?week=04)
+- [Instructor verification record](workbench/UPSTREAM.md)
+- **What the original work does not establish:** The course retry surface is a teaching adaptation; the original endpoint’s refusal was independently re-run.

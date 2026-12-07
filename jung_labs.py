@@ -1,6 +1,7 @@
 """Render the progressive Jung AI live labs and self-contained workbench."""
 import json
-from jung_actual import PLANS as ACTUAL, block as original_block
+from jung_actual import PLANS as ACTUAL
+from jung_lab_briefs import standalone
 from html import escape
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
@@ -16,25 +17,8 @@ DYNAMIC=(1,3,4,5)
 def md(label,path): return f'[{label}]({path})'
 def stage_file(n): return f'{n:02}-{STAGES[n]["key"]}.md'
 def render_lab(w,lecture,assignment):
-    n=w['number']; plan=PLANS[n]; verified=ACTUAL[n]
-    fallback=md('Optional teaching checkpoint','workbench/'+stage_file(n))
-    ui=(f" The {md('adapted interactive surface','workbench/studio.html?week='+str(n).zfill(2))} is available if you want to wire the change in class." if n in DYNAMIC else '')
-    text=original_block(verified)
-    return f'''# Lab {n:02} · {verified["title"]}
-
-**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
-
-**Lecture connection:** {md(plan["principle"],"../"+lecture)}.
-
-{text}
-## If you need a no-account teaching fallback
-
-{fallback} shows the proposed change on a small synthetic case.{ui} It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
-
-## Then give students their next step
-
-Open the {md("one-week assignment","../"+assignment)}. Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.
-'''
+    n=w['number']
+    return standalone(w,lecture,assignment,PLANS[n],ACTUAL[n],CITE)
 def stage_docs():
     files={}
     for i,(s,p) in enumerate(zip(STAGES,PLANS)):

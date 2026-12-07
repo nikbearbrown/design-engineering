@@ -1,36 +1,50 @@
-# Lab 00 · Read a real input-to-result contract
+# Lab 00 · Orient a writer to a Jung AI result
 
-**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
+**In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
-**Lecture connection:** [An output is not a verdict](../lectures/00-start-here.html).
+## 1. Executive summary
 
-## Start with the original Jung AI evidence: Read a real input-to-result contract
+Write the first sentence a brand editor sees after Jung AI reviews a draft. It should help them tell the difference between a reading of their copy and a judgment about who they are.
 
-**What was checked:** Original /api/config returned 12 archetypes, a 20-word minimum, 5,000-character maximum, and three default readings. The separate live smoke used one reading and no intended archetype: Sage 85, Rebel 55, Single, with a passing contract check and literal source quotes.
+## 2. Introduction: what already exists
 
-- [assignments/06a-wrap-your-tool/app/engine.py](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/app/engine.py)
-- [assignments/06a-wrap-your-tool/app/index.html](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/app/index.html)
+**The project:** Jung AI is a local prototype for reviewing the apparent brand voice of a piece of writing. Madison is the AI toolkit we use to work on that project.
 
-Open the [source evidence panel](workbench/original-evidence.html?week=00) or replay the extracted result from the course root:
+Jung AI reviews the apparent voice of a piece of brand copy. It compares the writing with twelve recurring brand styles, called archetypes. Here, Sage means language about evidence or method; Rebel means language that challenges rules. The original copy-test screen shows leading styles, scores and quotations. A reader can mistake a score for a probability or a label for a personal diagnosis. This lab adds a plain-language explanation before those details.
 
-```sh
-python3 labs/workbench/upstream.py 00
+**Connection to Nina’s lecture:** [An output is not a verdict](../lectures/00-start-here.html). No prior lab is required.
+
+## 3. Methods: how we’ll do it
+
+**Starting data, supplied here:** Fictional input: “Tear up the playbook, then check the evidence with us. Compare each draft against the same evidence and write down the method so the next editor can repeat the review.” A recorded single run returned Sage 85, Rebel 55, and the label Single. Single means one style leads under the tool’s current rule. These are scores on its own scale, not probabilities.
+
+**Tools and access:** Use `Madison tutorial check-brand-voice` in a supported assistant to draft or critique. Keep a scratch note or whiteboard for the comparison and final decision. No paid API credits, prior files, or clone are required for the in-page walkthrough. An actual Madison run needs an accessible host; if unavailable, work through the supplied example by hand and mark Madison **not run**.
+
+**Work it live:**
+
+1. Save the input and recorded result in a local note. Keep the input unchanged throughout the demonstration.
+2. Ask Madison for two one-line explanations. Choose or edit one so it describes this sample and points to words in it.
+3. Find the words in the source by eye or with Find. Show the source beside the sentence you would display. If Madison is unavailable, compare the two candidate lines manually.
+
+**What to record:** Keep a short row with input or case, where it came from (provided fictional example, saved Jung AI result, or new observation), what actually ran, and your decision. Do not collect personal details.
+
+**Copyable instruction for Madison** (include this lab’s starting data):
+
+```text
+Madison, check brand voice for the fictional copy above. Draft two short introductions for the recorded result. Treat the scores only as tool scores. In each, name the copy, cite a phrase I can locate, and avoid saying what the person is like.
 ```
 
-The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
+## 4. Evaluation: how we’ll tell if it works
 
-## What to build or change with Madison
+- **Pass:** The sentence names the sample and one exact supporting phrase. A reader can say what the result is and that no personal diagnosis was made.
+- **Fail or revise:** A sentence that says ‘you are a Sage’, ‘85% confident’, or implies repeated agreement fails.
+- **Worked outcome to compare against:** Example: “This draft leans toward an evidence-focused voice; one cue is ‘check the evidence with us.’”
 
-Start on the original copy-test form/API, not the teaching card. In Madison, rewrite ‘Sage 85’ as a sentence about this copy sample, then compare it with the saved single-reading status. Show the 12-field result comes from Jung AI, not Madison.
+**Next:** [Open the separate student assignment](../assignments/00-start-here.md). Students use the same method on their own project. The output of this demonstration is not their submission.
 
-**Done when:** A truthful one-sentence introduction that distinguishes a reading, its evidence and its limits.
+## Optional sources and verification
 
-**What the evidence does not establish:** A single live result is not evidence of steadiness or classification accuracy.
-
-## If you need a no-account teaching fallback
-
-[Optional teaching checkpoint](workbench/00-setup.md) shows the proposed change on a small synthetic case. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
-
-## Then give students their next step
-
-Open the [one-week assignment](../assignments/00-start-here.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.
+- [Original Jung AI artifact](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/app/engine.py)
+- [Recorded evidence and scope of verification](workbench/original-evidence.html?week=00)
+- [Instructor verification record](workbench/UPSTREAM.md)
+- **What the original work does not establish:** A single live result is not evidence of steadiness or classification accuracy.
