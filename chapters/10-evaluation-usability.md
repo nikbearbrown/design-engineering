@@ -6,7 +6,7 @@
 [Design for Non-Designers: open Nina’s HTML deck](../lectures/10-evaluation-usability.html). Checking that a quote exists does not establish that it supports an interpretation.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/10-evaluation-usability.md). A regression suite with a deliberate failing weak check and a separate human evaluation boundary.
+[Open the live Jung AI demo run sheet](../labs/10-evaluation-usability.md). A regression test with a real negative and an explicit human criterion for claims the code cannot establish.
 
 ## Student assignment
 [Open the full assignment](../assignments/10-evaluation-usability.md). Write tests that can fail. One week after the lab, with the date confirmed in Canvas.

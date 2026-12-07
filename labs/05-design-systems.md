@@ -1,35 +1,37 @@
-# Lab 05 · Create a reusable result-status component
+# Lab 05 · Use real first/second cues, not color alone
 
-**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
+**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
 
-| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
-| --- | --- | --- |
-| [Repeat meaning, not only color](../lectures/05-design-systems.html) | Token-driven status component shared in two views | A named status component with reusable semantic names, labels and symbols in two views. |
+**Lecture connection:** [Repeat meaning, not only color](../lectures/05-design-systems.html).
 
-**Project reference:** [assignments/08-visual-identity-and-wireframes/style-guide/contrast-report.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/08-visual-identity-and-wireframes/style-guide/contrast-report.md). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
+## Start with the original Jung AI evidence: Use real first/second cues, not color alone
 
-## Get the screen ready
+**What was checked:** The source palette’s Deep Red #8C1D18 and Ink Blue #1F4E79 are only 1.05:1 against each other. The original contrast report says not to rely on hue alone. The proposed Twelve Cells revision uses a written 2ND and a dashed cap.
 
-Start from [Week 4 checkpoint](workbench/04-recovery.md). Open the [Week 5 starter → worked checkpoint](workbench/05-statuses.md). Open the [interactive Week 5 surface](workbench/studio.html?week=05) before class. Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
+- [assignments/08-visual-identity-and-wireframes/style-guide/contrast-report.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/08-visual-identity-and-wireframes/style-guide/contrast-report.md)
+- [assignments/11-make-it-yours/revised/result-card.svg](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/11-make-it-yours/revised/result-card.svg)
+- [assignments/11-make-it-yours/friction-log.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/11-make-it-yours/friction-log.md)
 
-## Work it live
-
-1. **Name the design problem (2 min).** Bring back Nina’s question: *How would a person identify the state with color removed?* Point to the specific part of the product you will change.
-2. **Make the change (8–12 min).** Use `Madison build-a-brand-guide` for a draft or critique, then make the edit yourself. Open the status demo with its Result and Review surfaces. Ask Madison to turn the product states into a semantic token table with readable labels and non-color cues. Change one label in the shared token definition, then show what updates in both surfaces. Use a Figma component only if you have an editable teaching copy.
-3. **Show the contrast (4–6 min).** Turn colors off using the Workbench control and still identify both statuses. Try Mixed and Unknown; verify they are distinct. Do not claim contrast conformance from a palette alone.
-
-### Replay the prepared check
-
-From the course repo or unzipped course packet root:
+Open the [source evidence panel](workbench/original-evidence.html?week=05) or replay the extracted result from the course root:
 
 ```sh
-python3 labs/workbench/run.py 05
+python3 labs/workbench/upstream.py 05
 ```
 
-This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
 
-**What this does not prove:** The toggle demonstrates non-color cues, not a full accessibility audit.
+## What to build or change with Madison
 
-## Give students their next step
+Open the original contrast report and the revised result-card SVG. Use Madison to express the rule as a reusable component: visible 1ST/2ND plus distinct form, with color supplemental. Switch monochrome on in the teaching surface and inspect the same two roles in result and review views.
 
-Open the [one-week assignment](../assignments/05-design-systems.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.
+**Done when:** A shared role cue that survives removal of color and is traceable to the actual design rationale.
+
+**What the evidence does not establish:** The pair ratio and monochrome check are specific evidence, not a claim of comprehensive accessibility compliance.
+
+## If you need a no-account teaching fallback
+
+[Optional teaching checkpoint](workbench/05-statuses.md) shows the proposed change on a small synthetic case. The [adapted interactive surface](workbench/studio.html?week=05) is available if you want to wire the change in class. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
+
+## Then give students their next step
+
+Open the [one-week assignment](../assignments/05-design-systems.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.

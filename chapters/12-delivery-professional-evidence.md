@@ -6,7 +6,7 @@
 [Design for Non-Designers: open Nina’s HTML deck](../lectures/12-delivery-professional-evidence.html). The portfolio maker, not the reviewer, is responsible for making the evidence easy to find.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/12-delivery-professional-evidence.md). A small case study a reviewer can navigate, with source, limits and contribution boundaries.
+[Open the live Jung AI demo run sheet](../labs/12-delivery-professional-evidence.md). A two-claim proof page distinguishing local implementation, future public deployment and unverified accuracy.
 
 ## Student assignment
 [Open the full assignment](../assignments/12-delivery-professional-evidence.md). Build a checkable portfolio case study. One week after the lab, with the date confirmed in Canvas.

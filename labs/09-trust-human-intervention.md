@@ -1,35 +1,37 @@
-# Lab 09 · Gate a report without actually publishing it
+# Lab 09 · Separate automatic passage from new human approval
 
-**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
+**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
 
-| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
-| --- | --- | --- |
-| [Make approval an informed choice](../lectures/09-trust-human-intervention.html) | Permission boundary and named review receipt | A local bounded approval flow, with refusal and scope enforced by the sample contract. |
+**Lecture connection:** [Make approval an informed choice](../lectures/09-trust-human-intervention.html).
 
-**Project reference:** [assignments/06b-build-the-recipe/brand_config.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06b-build-the-recipe/brand_config.json). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
+## Start with the original Jung AI evidence: Separate automatic passage from new human approval
 
-## Get the screen ready
+**What was checked:** The original data-only recipe reran on saved captures: 201 raw, 179 verified, 22 rejected, zero model calls. Gates 1 and 2 were flagged, and their human decisions were still needed. Gate 0 contains a prefilled historical owner-approval string; code does not obtain new authorization from a person.
 
-Start from [Week 8 checkpoint](workbench/08-midterm.md). Open the [Week 9 starter → worked checkpoint](workbench/09-approval.md). Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
+- [assignments/06b-build-the-recipe/pipeline/run_recipe.py](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06b-build-the-recipe/pipeline/run_recipe.py)
+- [assignments/06b-build-the-recipe/logs/run-log-data-only.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06b-build-the-recipe/logs/run-log-data-only.md)
+- [assignments/06b-build-the-recipe/brand_config.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06b-build-the-recipe/brand_config.json)
 
-## Work it live
-
-1. **Name the design problem (2 min).** Bring back Nina’s question: *Can the reviewer see exactly what they are authorizing?* Point to the specific part of the product you will change.
-2. **Make the change (8–12 min).** Use `Madison review-before-launch` for a draft or critique, then make the edit yourself. Ask Madison to draft a review-use permission scope. Open the Stage 09 approval demo and attempt a local internal-review export as an unauthorized role, as an authorized role choosing decline, then as an authorized role agreeing to the named draft. Compare responses and how many local receipts exist.
-3. **Show the contrast (4–6 min).** Check that a planted inaccurate quote cannot advance even if the role is authorized. Show scope alongside the receipt. Nothing is sent to Slack, a website or an email inbox.
-
-### Replay the prepared check
-
-From the course repo or unzipped course packet root:
+Open the [source evidence panel](workbench/original-evidence.html?week=09) or replay the extracted result from the course root:
 
 ```sh
-python3 labs/workbench/run.py 09
+python3 labs/workbench/upstream.py 09
 ```
 
-This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
 
-**What this does not prove:** The simulation demonstrates the boundary; it is not production access control or proof of external delivery.
+## What to build or change with Madison
 
-## Give students their next step
+Open the actual Gate 0 checks and the data-only log. Use Madison to draft a new reviewer receipt with source scope, call budget and named owner. Replay only --data-only in a disposable checkout; compare automatic pass, flags and the receipt still pending before any scoring runs.
 
-Open the [one-week assignment](../assignments/09-trust-human-intervention.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.
+**Done when:** A verifiable plan for fresh authorization that does not treat a saved narrative or passing check as current approval.
+
+**What the evidence does not establish:** The course review gate is proposed; the original recipe does not enforce a freshly signed approval.
+
+## If you need a no-account teaching fallback
+
+[Optional teaching checkpoint](workbench/09-approval.md) shows the proposed change on a small synthetic case. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
+
+## Then give students their next step
+
+Open the [one-week assignment](../assignments/09-trust-human-intervention.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.

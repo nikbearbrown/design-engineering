@@ -1,35 +1,37 @@
-# Lab 02 · Choose the first buyer and first job
+# Lab 02 · Choose the first copy-test audience
 
-**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
+**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
 
-| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
-| --- | --- | --- |
-| [Frame for one audience](../lectures/02-problem-design.html) | Launch-scope brief and audience comparison | A one-page scope decision: audience, task, success criterion, excluded features and reversal condition. |
+**Lecture connection:** [Frame for one audience](../lectures/02-problem-design.html).
 
-**Project reference:** [assignments/05-conductor-brief/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/05-conductor-brief/README.md). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
+## Start with the original Jung AI evidence: Choose the first copy-test audience
 
-## Get the screen ready
+**What was checked:** The original endpoint accepts Me and My organization with distinct copy-type lists. Portfolio bio is valid in Me; organization mode includes website and ad. The original server rejected its wrong-mode fixture with HTTP 422 and zero model calls.
 
-Start from [Week 1 checkpoint](workbench/01-handoff.md). Open the [Week 2 starter → worked checkpoint](workbench/02-scope.md). Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
+- [assignments/05-conductor-brief/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/05-conductor-brief/README.md)
+- [assignments/06a-wrap-your-tool/runs/req-05-wrong-copy-type.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/req-05-wrong-copy-type.json)
+- [assignments/07-brand-strategy-and-naming/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/07-brand-strategy-and-naming/README.md)
 
-## Work it live
-
-1. **Name the design problem (2 min).** Bring back Nina’s question: *Which promise could a small copy tool support? What evidence is still missing?* Point to the specific part of the product you will change.
-2. **Make the change (8–12 min).** Use `Madison write-a-brief` for a draft or critique, then make the edit yourself. Give Madison the two starter audiences: brand-team editor about to release one caption, and job seeker revising a portfolio bio. Have it write two one-sentence briefs with a workaround and success criterion each. On-screen choose one to lead the first release, reject personality typing and cut batch collection from the scope.
-3. **Show the contrast (4–6 min).** Compare the two options with the same evidence card. Ask which task can be demonstrated this term and why. Tag the rationale as a scope judgment, not market evidence.
-
-### Replay the prepared check
-
-From the course repo or unzipped course packet root:
+Open the [source evidence panel](workbench/original-evidence.html?week=02) or replay the extracted result from the course root:
 
 ```sh
-python3 labs/workbench/run.py 02
+python3 labs/workbench/upstream.py 02
 ```
 
-This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
 
-**What this does not prove:** Neither fictional audience scenario is customer research. A market claim needs external evidence.
+## What to build or change with Madison
 
-## Give students their next step
+Open the two actual selector lists and the Conductor Brief's brand-manager use case. Use Madison to draft a personal-bio brief and a team-editor website-caption brief. Pick the editor for the class build based on the demonstrated input-to-output path, then state what observation would make you switch.
 
-Open the [one-week assignment](../assignments/02-problem-design.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.
+**Done when:** A one-page choice grounded in the app's actual modes and concrete use, not a made-up product scope.
+
+**What the evidence does not establish:** The competing briefs are design options; the repo does not validate customer demand for either mode.
+
+## If you need a no-account teaching fallback
+
+[Optional teaching checkpoint](workbench/02-scope.md) shows the proposed change on a small synthetic case. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
+
+## Then give students their next step
+
+Open the [one-week assignment](../assignments/02-problem-design.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.

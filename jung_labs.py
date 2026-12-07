@@ -1,5 +1,6 @@
 """Render the progressive Jung AI live labs and self-contained workbench."""
 import json
+from jung_actual import PLANS as ACTUAL, block as original_block
 from html import escape
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
@@ -15,49 +16,25 @@ DYNAMIC=(1,3,4,5)
 def md(label,path): return f'[{label}]({path})'
 def stage_file(n): return f'{n:02}-{STAGES[n]["key"]}.md'
 def render_lab(w,lecture,assignment):
-    n=w['number']; plan=PLANS[n]
-    ui=(f"Open the {md('interactive Week '+str(n)+' surface','workbench/studio.html?week='+str(n).zfill(2))} before class. " if n in DYNAMIC else '')
-    dependency=md('Week '+str(n-1)+' checkpoint','workbench/'+stage_file(n-1)) if n else 'no prior course artifact'
-    commands=[f'python3 labs/workbench/run.py {n:02}']
-    if n==10: commands+=['python3 labs/workbench/run.py --check weak  # expected: one failed test','python3 labs/workbench/run.py --check scoped  # expected: all three tests pass']
-    if n==14: commands+=['python3 labs/workbench/run.py --check all']
-    contextual=' For the missing-reference variant, use the [local context files](workbench/context/README.md).' if n==6 else ''
-    return f"""# Lab {n:02} · {plan['title']}
+    n=w['number']; plan=PLANS[n]; verified=ACTUAL[n]
+    fallback=md('Optional teaching checkpoint','workbench/'+stage_file(n))
+    ui=(f" The {md('adapted interactive surface','workbench/studio.html?week='+str(n).zfill(2))} is available if you want to wire the change in class." if n in DYNAMIC else '')
+    text=original_block(verified)
+    return f'''# Lab {n:02} · {verified["title"]}
 
-**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
+**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
 
-| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
-| --- | --- | --- |
-| {md(plan['principle'],'../'+lecture)} | {plan['artifact'].capitalize()} | {plan['outcome']} |
+**Lecture connection:** {md(plan["principle"],"../"+lecture)}.
 
-**Project reference:** {md(plan['source'],CITE+plan['source'])}. The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
+{text}
+## If you need a no-account teaching fallback
 
-## Get the screen ready
+{fallback} shows the proposed change on a small synthetic case.{ui} It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
 
-Start from {dependency}. Open the {md('Week '+str(n)+' starter → worked checkpoint','workbench/'+stage_file(n))}. {ui}Load {md('Madison',MADISON)} using an approved assistant. The local workbench does not call any model or external service.{contextual}
+## Then give students their next step
 
-## Work it live
-
-1. **Name the design problem (2 min).** Bring back Nina’s question: *{w['question']}* Point to the specific part of the product you will change.
-2. **Make the change (8–12 min).** Use `Madison {plan['command']}` for a draft or critique, then make the edit yourself. {plan['live']}
-3. **Show the contrast (4–6 min).** {plan['check']}
-
-### Replay the prepared check
-
-From the course repo or unzipped course packet root:
-
-```sh
-{chr(10).join(commands)}
-```
-
-This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
-
-**What this does not prove:** {plan['limit']}
-
-## Give students their next step
-
-Open the {md('one-week assignment','../'+assignment)}. Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.
-"""
+Open the {md("one-week assignment","../"+assignment)}. Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.
+'''
 def stage_docs():
     files={}
     for i,(s,p) in enumerate(zip(STAGES,PLANS)):

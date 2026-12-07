@@ -1,35 +1,37 @@
-# Lab 07 · Wire extract → interpret → human review
+# Lab 07 · Trace Extractor → Scorer → optional Coach
 
-**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
+**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
 
-| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
-| --- | --- | --- |
-| [Put judgment in the loop](../lectures/07-agentic-systems.html) | Bounded quote-evidence handoff | A small workflow with an explicit trust boundary and visible next step after a failed evidence check. |
+**Lecture connection:** [Put judgment in the loop](../lectures/07-agentic-systems.html).
 
-**Project reference:** [assignments/06b-build-the-recipe/recipe_jung-ai.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06b-build-the-recipe/recipe_jung-ai.md). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
+## Start with the original Jung AI evidence: Trace Extractor → Scorer → optional Coach
 
-## Get the screen ready
+**What was checked:** The repo’s no-intent test re-ran the original pipeline with exactly two stand-in calls (extractor and scorer). With intent, the original local web fixture returned three good readings and the Coach comparison. A planted fabricated phrase stopped at extraction after one stand-in call.
 
-Start from [Week 6 checkpoint](workbench/06-context.md). Open the [Week 7 starter → worked checkpoint](workbench/07-handoff-loop.md). Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
+- [assignments/04-scale-and-intelligence/pipeline/jung.py](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/pipeline/jung.py)
+- [assignments/06a-wrap-your-tool/runs/resp-06-browser-sample.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-06-browser-sample.json)
+- [assignments/06b-build-the-recipe/recipe_jung-ai.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06b-build-the-recipe/recipe_jung-ai.md)
 
-## Work it live
-
-1. **Name the design problem (2 min).** Bring back Nina’s question: *Who can change the public claim? Who should be able to stop it?* Point to the specific part of the product you will change.
-2. **Make the change (8–12 min).** Use `Madison plan-a-demo` for a draft or critique, then make the edit yourself. Give Madison a valid classroom input and request one proposed interpretation with exact source spans. Save the limited result as a handoff, not an authorization. Replay a known-good handoff and an absent-quote fixture through the local loop. Show that the first reaches human review and the second stops before that stage.
-3. **Show the contrast (4–6 min).** Inspect the returned phrase yourself and choose revise, accept for review, or stop. A real Madison output, a saved response, and a planted fixture must be labeled separately when you show the trace.
-
-### Replay the prepared check
-
-From the course repo or unzipped course packet root:
+Open the [source evidence panel](workbench/original-evidence.html?week=07) or replay the extracted result from the course root:
 
 ```sh
-python3 labs/workbench/run.py 07
+python3 labs/workbench/upstream.py 07
 ```
 
-This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
 
-**What this does not prove:** This teaches orchestration; it does not call n8n, Claude, Slack or any external endpoint automatically.
+## What to build or change with Madison
 
-## Give students their next step
+Draw the actual two paths from the source. In Madison, draft a handoff contract saying which downstream step must not run without exact evidence or intent. Replay the original fixtures and have a human decide whether a literally present quote supports the proposed reading.
 
-Open the [one-week assignment](../assignments/07-agentic-systems.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.
+**Done when:** A real workflow trace and a human review checkpoint proposed for the course, not an invented native release gate.
+
+**What the evidence does not establish:** The stand-in proves control flow; live one-reading output proves the scorer ran, not that the interpretation was accurate.
+
+## If you need a no-account teaching fallback
+
+[Optional teaching checkpoint](workbench/07-handoff-loop.md) shows the proposed change on a small synthetic case. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
+
+## Then give students their next step
+
+Open the [one-week assignment](../assignments/07-agentic-systems.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.

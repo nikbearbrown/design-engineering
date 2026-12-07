@@ -1,35 +1,37 @@
-# Lab 03 · Choose the result hierarchy
+# Lab 03 · Choose a result hierarchy for unstable readings
 
-**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
+**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
 
-| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
-| --- | --- | --- |
-| [Give your choice a reason](../lectures/03-identity-information-architecture.html) | Controlled score-first/evidence-first comparison | A two-frame controlled comparison and a signed, provisional result-hierarchy decision. |
+**Lecture connection:** [Give your choice a reason](../lectures/03-identity-information-architecture.html).
 
-**Project reference:** [assignments/08-visual-identity-and-wireframes/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/08-visual-identity-and-wireframes/README.md). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
+## Start with the original Jung AI evidence: Choose a result hierarchy for unstable readings
 
-## Get the screen ready
+**What was checked:** For one IKEA text, Creator led in all three recorded runs (58, 74, 56), but labels were Confused, Single, Mixed. The leads over the second score were 13, 22 and 10. The BrewDog web result additionally changed top archetype.
 
-Start from [Week 2 checkpoint](workbench/02-scope.md). Open the [Week 3 starter → worked checkpoint](workbench/03-hierarchy.md). Open the [interactive Week 3 surface](workbench/studio.html?week=03) before class. Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
+- [assignments/04-scale-and-intelligence/runs/analysis.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/runs/analysis.json)
+- [assignments/06a-wrap-your-tool/runs/resp-02-real-brand-no-intent.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-02-real-brand-no-intent.json)
+- [assignments/11-make-it-yours/revised/result-card.svg](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/11-make-it-yours/revised/result-card.svg)
 
-## Work it live
-
-1. **Name the design problem (2 min).** Bring back Nina’s question: *Which layout helps a writer revise a line? What result might change your mind?* Point to the specific part of the product you will change.
-2. **Make the change (8–12 min).** Use `Madison defend-a-design` for a draft or critique, then make the edit yourself. Open both Workbench layouts with the same Sage-inspired sample. Use the same task: ‘Point to the wording that justifies the suggested edit.’ Ask Madison to formulate the strongest case for each, then hold the sample and actions fixed and change only information order. In Figma this is the equivalent of two frames on a teaching copy of the Result screen.
-3. **Show the contrast (4–6 min).** Have a viewer attempt the task on both, note first action and order, then record a choice with a reversal condition. If you only walk through the example, leave the observation field empty.
-
-### Replay the prepared check
-
-From the course repo or unzipped course packet root:
+Open the [source evidence panel](workbench/original-evidence.html?week=03) or replay the extracted result from the course root:
 
 ```sh
-python3 labs/workbench/run.py 03
+python3 labs/workbench/upstream.py 03
 ```
 
-This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
 
-**What this does not prove:** A single walkthrough or user does not establish general usability, and the illustrative number is not calibrated confidence.
+## What to build or change with Madison
 
-## Give students their next step
+Put the same recorded IKEA rows into two layouts: label first versus three readings and evidence first. Keep the task fixed: ‘Should an editor act on one label?’ Use Madison to steelman each order, then show why a headline that hides variance is a choice you must defend.
 
-Open the [one-week assignment](../assignments/03-identity-information-architecture.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.
+**Done when:** A paired comparison that exposes real run variation and gives a reversal condition for returning editors.
+
+**What the evidence does not establish:** Historical replay is not a new model run and does not itself establish which layout is easier to use.
+
+## If you need a no-account teaching fallback
+
+[Optional teaching checkpoint](workbench/03-hierarchy.md) shows the proposed change on a small synthetic case. The [adapted interactive surface](workbench/studio.html?week=03) is available if you want to wire the change in class. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
+
+## Then give students their next step
+
+Open the [one-week assignment](../assignments/03-identity-information-architecture.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.

@@ -1,37 +1,37 @@
-# Lab 10 · Test the quote checker against the wrong cases
+# Lab 10 · Break the real quote contract
 
-**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
+**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
 
-| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
-| --- | --- | --- |
-| [A test has to be able to disagree](../lectures/10-evaluation-usability.html) | Control/negative/irrelevance test suite | A regression suite with a deliberate failing weak check and a separate human evaluation boundary. |
+**Lecture connection:** [A test has to be able to disagree](../lectures/10-evaluation-usability.html).
 
-**Project reference:** [assignments/04-scale-and-intelligence/pipeline/check_handoff.py](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/pipeline/check_handoff.py). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
+## Start with the original Jung AI evidence: Break the real quote contract
 
-## Get the screen ready
+**What was checked:** All 12 upstream error tests passed with the built-in stand-in. The invented-phrase example stopped at the extractor after one call; no scorer followed. The independent check_handoff.py also checks quote presence word for word.
 
-Start from [Week 9 checkpoint](workbench/09-approval.md). Open the [Week 10 starter → worked checkpoint](workbench/10-falsifiability.md). Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
+- [assignments/04-scale-and-intelligence/tests/run_error_tests.py](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/tests/run_error_tests.py)
+- [assignments/04-scale-and-intelligence/pipeline/check_handoff.py](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/pipeline/check_handoff.py)
+- [assignments/04-scale-and-intelligence/tests/error-tests-output.txt](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/tests/error-tests-output.txt)
 
-## Work it live
-
-1. **Name the design problem (2 min).** Bring back Nina’s question: *What does the script check that a human does not need to? What still needs a human?* Point to the specific part of the product you will change.
-2. **Make the change (8–12 min).** Use `Madison check-claims` for a draft or critique, then make the edit yourself. Ask Madison to propose what a quote check can prove, then run the prepared weak and scoped checks separately. The weak checker accepts nonempty quotes; it should fail on the planted absent-quote case. The scoped checker verifies text presence and still passes a real but irrelevant quote. Add an explicit human task about whether the quote supports the label.
-3. **Show the contrast (4–6 min).** Run the checks and inspect the exact expected failure. In a peer check, ask for the argument connecting the quote to the label, not simply a thumbs-up. Keep that judgment out of the deterministic validity claim.
-
-### Replay the prepared check
-
-From the course repo or unzipped course packet root:
+Open the [source evidence panel](workbench/original-evidence.html?week=10) or replay the extracted result from the course root:
 
 ```sh
-python3 labs/workbench/run.py 10
-python3 labs/workbench/run.py --check weak  # expected: one failed test
-python3 labs/workbench/run.py --check scoped  # expected: all three tests pass
+python3 labs/workbench/upstream.py 10
 ```
 
-This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
 
-**What this does not prove:** Literal quote presence is useful, but it is not proof of archetype accuracy, validity, or usefulness.
+## What to build or change with Madison
 
-## Give students their next step
+Pin the repo and rerun the supplied suite. In Madison, write one new qualitative criterion for whether an exact quote actually supports an interpretation, then contrast that with the independent code checker’s literal test. Run the teaching weak checker as an expected failure, not as an upstream result.
 
-Open the [one-week assignment](../assignments/10-evaluation-usability.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.
+**Done when:** A regression test with a real negative and an explicit human criterion for claims the code cannot establish.
+
+**What the evidence does not establish:** The upstream stand-in suite tests behavior around the model. It does not validate the semantic accuracy of the model.
+
+## If you need a no-account teaching fallback
+
+[Optional teaching checkpoint](workbench/10-falsifiability.md) shows the proposed change on a small synthetic case. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
+
+## Then give students their next step
+
+Open the [one-week assignment](../assignments/10-evaluation-usability.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.

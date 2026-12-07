@@ -1,0 +1,485 @@
+{
+  "source": {
+    "repository": "https://github.com/nikbearbrown/jung-ai",
+    "commit": "cf8cce2680730daed5ee540b20b320ee32a4e286",
+    "audit_date_utc": "2026-12-07"
+  },
+  "saved_source_evidence": {
+    "config": {
+      "archetypes": 12,
+      "default_reads": 3,
+      "min_words": 20,
+      "max_chars": 5000,
+      "lead_floor": 50,
+      "gap": 15
+    },
+    "brew": {
+      "run_id": "http-02-brewdog-home-page",
+      "kind": "result",
+      "status": "ok",
+      "label": "Confused",
+      "top_two": [
+        {
+          "archetype": "Rebel",
+          "score": 45,
+          "confidence": "low"
+        },
+        {
+          "archetype": "Jester",
+          "score": 32,
+          "confidence": "low"
+        }
+      ],
+      "coach_comparison": "not_checked",
+      "quote_count": 4,
+      "quotes_present": true,
+      "readings": [
+        {
+          "top": "Rebel",
+          "top_score": 45,
+          "second": "Jester",
+          "second_score": 32,
+          "label": "Confused"
+        },
+        {
+          "top": "Rebel",
+          "top_score": 50,
+          "second": "Hero",
+          "second_score": 25,
+          "label": "Single"
+        },
+        {
+          "top": "Jester",
+          "top_score": 33,
+          "second": "Rebel",
+          "second_score": 30,
+          "label": "Confused"
+        }
+      ],
+      "stability": "unsteady",
+      "largest_swing": 20,
+      "swing_archetype": "Rebel"
+    },
+    "copy_modes": {
+      "copy_types": {
+        "me": [
+          "linkedin_about",
+          "linkedin_headline",
+          "resume_summary",
+          "portfolio_bio",
+          "cover_letter",
+          "social_post"
+        ],
+        "organization": [
+          "website",
+          "ad",
+          "social_post",
+          "mission_statement",
+          "email"
+        ]
+      },
+      "wrong_mode_saved_case": {
+        "run_id": "http-05-wrong-copy-type",
+        "kind": "bad_field",
+        "status": "error",
+        "model_calls": 0,
+        "word_count": 86
+      }
+    },
+    "ikea": {
+      "brand": "IKEA",
+      "top_by_run": [
+        "Creator",
+        "Creator",
+        "Creator"
+      ],
+      "top_score_by_run": [
+        58,
+        74,
+        56
+      ],
+      "label_by_run": [
+        "Confused",
+        "Single",
+        "Mixed"
+      ],
+      "lead_over_second_by_run": [
+        13,
+        22,
+        10
+      ]
+    },
+    "http_refusals": {
+      "saved_cases": [
+        {
+          "run_id": "http-01-too-short",
+          "kind": "too_short",
+          "status": "too_short",
+          "model_calls": 0,
+          "word_count": 4
+        },
+        {
+          "run_id": "http-04-too-long",
+          "kind": "too_long",
+          "status": "error",
+          "model_calls": 0,
+          "word_count": 990
+        },
+        {
+          "run_id": "http-05-wrong-copy-type",
+          "kind": "bad_field",
+          "status": "error",
+          "model_calls": 0,
+          "word_count": 86
+        }
+      ],
+      "too_long_char_count": 5279
+    },
+    "contrast": {
+      "source_pair": "| Deep Red `#8C1D18` | Ink Blue `#1F4E79` | 1.05 : 1 | Same lightness: they differ by hue only. Never let color alone tell them apart | Top and second archetype marks next to each other |",
+      "redesign": "assignments/11-make-it-yours/revised/result-card.svg"
+    },
+    "prompt_context": {
+      "anchor_file": "assignments/04-scale-and-intelligence/pipeline/prompts/_archetypes.md",
+      "role_prompts": [
+        "assignments/04-scale-and-intelligence/pipeline/prompts/extractor.md",
+        "assignments/04-scale-and-intelligence/pipeline/prompts/scorer.md",
+        "assignments/04-scale-and-intelligence/pipeline/prompts/coach.md"
+      ],
+      "score_count": 12
+    },
+    "upstream_chain": {
+      "saved_with_intent": {
+        "run_id": "ui-1796097028957",
+        "kind": "result",
+        "status": "ok",
+        "label": "Single",
+        "top_two": [
+          {
+            "archetype": "Sage",
+            "score": 78,
+            "confidence": "medium"
+          },
+          {
+            "archetype": "Rebel",
+            "score": 58,
+            "confidence": "medium"
+          }
+        ],
+        "coach_comparison": "match",
+        "quote_count": 6,
+        "quotes_present": true,
+        "readings": [
+          {
+            "top": "Sage",
+            "top_score": 78,
+            "second": "Rebel",
+            "second_score": 62,
+            "label": "Single"
+          },
+          {
+            "top": "Sage",
+            "top_score": 78,
+            "second": "Rebel",
+            "second_score": 45,
+            "label": "Single"
+          },
+          {
+            "top": "Sage",
+            "top_score": 74,
+            "second": "Rebel",
+            "second_score": 58,
+            "label": "Single"
+          }
+        ],
+        "stability": "steady",
+        "largest_swing": 31,
+        "swing_archetype": "Ruler"
+      },
+      "stand_in_no_intent_calls": 2,
+      "stand_in_invented_phrase_calls": 1
+    },
+    "steadiness": {
+      "personal_saved_case": {
+        "run_id": "http-03-personal-illustrative",
+        "kind": "result",
+        "status": "ok",
+        "label": "Single",
+        "top_two": [
+          {
+            "archetype": "Sage",
+            "score": 88,
+            "confidence": "high"
+          },
+          {
+            "archetype": "Caregiver",
+            "score": 45,
+            "confidence": "low"
+          }
+        ],
+        "coach_comparison": "match",
+        "quote_count": 6,
+        "quotes_present": true,
+        "readings": [
+          {
+            "top": "Sage",
+            "top_score": 88,
+            "second": "Caregiver",
+            "second_score": 56,
+            "label": "Single"
+          },
+          {
+            "top": "Sage",
+            "top_score": 90,
+            "second": "Caregiver",
+            "second_score": 32,
+            "label": "Single"
+          },
+          {
+            "top": "Sage",
+            "top_score": 88,
+            "second": "Caregiver",
+            "second_score": 45,
+            "label": "Single"
+          }
+        ],
+        "stability": "steady",
+        "largest_swing": 24,
+        "swing_archetype": "Caregiver"
+      },
+      "analysis_counts": {
+        "texts": 12,
+        "runs_each": 3,
+        "same_top_and_label_all_3": 4,
+        "same_top_archetype_all_3": 8,
+        "same_label_all_3": 5,
+        "median_largest_score_swing": 22.5,
+        "max_largest_score_swing": 42
+      },
+      "comparison_not_accuracy": {
+        "matched": 15,
+        "brands": 37
+      }
+    },
+    "recipe": {
+      "saved_counts": {
+        "raw": 201,
+        "verified": 179,
+        "rejected": 22
+      },
+      "saved_end": "stopped on request after gate 2 (--data-only)",
+      "saved_model_calls": 0
+    },
+    "test_suite": {
+      "original_suite": "12 of 12 passed",
+      "invented_quote": "stopped after first stand-in extraction call"
+    },
+    "logs": {
+      "refusal_kinds": [
+        "too_short",
+        "too_long",
+        "bad_field"
+      ],
+      "successful_ambiguity_example": "Confused"
+    },
+    "portfolio": {
+      "documented_local": "site, copy-test and screenshots",
+      "not_done": [
+        "public tool link",
+        "hosted site",
+        "recorded presentation",
+        "published posts"
+      ]
+    },
+    "critique": {
+      "reported_visual_issue": "At 32 px, the earlier wheel read as a spinner",
+      "cell_redesign": "proposed",
+      "human_feedback": "none recorded"
+    },
+    "release": {
+      "original_deck": "Assignment 8 identity",
+      "new_identity": "recommendation",
+      "public_deployment_verified": false
+    }
+  },
+  "independent_checks": {
+    "original_http": {
+      "01-too-short": {
+        "http": 422,
+        "kind": "too_short",
+        "model_calls": 0,
+        "run_id": "http-01-too-short",
+        "word_count": 4
+      },
+      "04-too-long": {
+        "http": 422,
+        "kind": "too_long",
+        "model_calls": 0,
+        "run_id": "http-04-too-long",
+        "word_count": 990
+      },
+      "05-wrong-copy-type": {
+        "http": 422,
+        "kind": "bad_field",
+        "model_calls": 0,
+        "run_id": "http-05-wrong-copy-type",
+        "word_count": 86
+      },
+      "accepted_with_stand_in": {
+        "comparison": "partial",
+        "contract_passed": true,
+        "http": 200,
+        "label": "Mixed",
+        "readings_ok": 3,
+        "stand_in_calls": 7
+      },
+      "config": {
+        "copy_types": {
+          "me": [
+            {
+              "label": "LinkedIn About section",
+              "value": "linkedin_about"
+            },
+            {
+              "label": "LinkedIn headline",
+              "value": "linkedin_headline"
+            },
+            {
+              "label": "Résumé summary",
+              "value": "resume_summary"
+            },
+            {
+              "label": "Portfolio bio",
+              "value": "portfolio_bio"
+            },
+            {
+              "label": "Cover letter",
+              "value": "cover_letter"
+            },
+            {
+              "label": "Social media post",
+              "value": "social_post"
+            }
+          ],
+          "organization": [
+            {
+              "label": "Website",
+              "value": "website"
+            },
+            {
+              "label": "Ad",
+              "value": "ad"
+            },
+            {
+              "label": "Social media post",
+              "value": "social_post"
+            },
+            {
+              "label": "Mission statement",
+              "value": "mission_statement"
+            },
+            {
+              "label": "Email",
+              "value": "email"
+            }
+          ]
+        },
+        "gap": 15,
+        "lead_floor": 50,
+        "max_chars": 5000,
+        "min_words": 20,
+        "readings": 3
+      },
+      "log_check": {
+        "keys": [
+          "http",
+          "kind",
+          "path",
+          "readings_ok",
+          "run_id",
+          "seconds",
+          "status",
+          "ts"
+        ],
+        "request_copy_not_in_server_log": true
+      }
+    },
+    "original_stand_in": {
+      "suite": "12 of 12 expected outcomes",
+      "network_model_calls": 0,
+      "fabricated_phrase_path": "stopped before scorer after one stand-in call",
+      "no_intent_path": "two stand-in calls, no coach"
+    },
+    "live_one_reading": {
+      "status": "ok",
+      "kind": "result",
+      "calls": [
+        {
+          "agent": "extractor",
+          "outcome": "ok",
+          "model": [
+            "claude-haiku-4-5-20251001",
+            "claude-haiku-5-5"
+          ]
+        },
+        {
+          "agent": "scorer",
+          "outcome": "ok",
+          "model": [
+            "claude-haiku-4-5-20251001",
+            "claude-haiku-5-5"
+          ]
+        }
+      ],
+      "readings_ok": 1,
+      "stability": "one_reading",
+      "contract_passed": true,
+      "label": "Single",
+      "top_two": [
+        {
+          "archetype": "Sage",
+          "score": 85,
+          "confidence": "high"
+        },
+        {
+          "archetype": "Rebel",
+          "score": 55,
+          "confidence": "medium"
+        }
+      ],
+      "exact_source_quotes": true,
+      "input": "Tear up the playbook, then check the evidence with us. Compare each draft against the same evidence and write down the method so the next editor can repeat the review.",
+      "model_call_cap": 2,
+      "scope": "fictional copy; one reading; intended archetype omitted"
+    },
+    "original_data_only": {
+      "gates": [
+        {
+          "gate": 0,
+          "outcome": "passed",
+          "name": "Pipeline approval before the run",
+          "human_decision": "given before the run: the project owner asked for this run, on the saved data, inside a shared budget of 60 model calls"
+        },
+        {
+          "gate": 1,
+          "outcome": "flagged",
+          "name": "Ingest: did we get what we expected?",
+          "human_decision": "not given: needs a person"
+        },
+        {
+          "gate": 2,
+          "outcome": "flagged",
+          "name": "GIGO gate: does the data meet the quality standard?",
+          "human_decision": "not given: needs a person"
+        }
+      ],
+      "counts": {
+        "raw": 201,
+        "verified": 179,
+        "rejected": 22
+      },
+      "model_calls": 0,
+      "end": "stopped on request after gate 2 (--data-only)"
+    }
+  }
+}

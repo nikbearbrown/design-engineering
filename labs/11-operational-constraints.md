@@ -1,35 +1,37 @@
-# Lab 11 · Make a refusal trace safe and understandable
+# Lab 11 · Explain actual server events without logging the copy
 
-**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
+**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
 
-| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
-| --- | --- | --- |
-| [Show what happened without exposing private work](../lectures/11-operational-constraints.html) | Minimal event trace and status from same fields | A redacted trace plus a human-readable result, with three distinguishable states. |
+**Lecture connection:** [Show what happened without exposing private work](../lectures/11-operational-constraints.html).
 
-**Project reference:** [assignments/06a-wrap-your-tool/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/README.md). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
+## Start with the original Jung AI evidence: Explain actual server events without logging the copy
 
-## Get the screen ready
+**What was checked:** The re-run original HTTP path recorded status, kind, run ID, timing and HTTP result; the synthetic draft did not appear in the server log. A pre-score 422 is not the same as a model failure, and a successful Confused output is not an exception.
 
-Start from [Week 10 checkpoint](workbench/10-falsifiability.md). Open the [Week 11 starter → worked checkpoint](workbench/11-trace.md). Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
+- [assignments/06a-wrap-your-tool/app/server.py](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/app/server.py)
+- [assignments/06a-wrap-your-tool/runs/server-log.jsonl](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/server-log.jsonl)
+- [assignments/06a-wrap-your-tool/app/engine.py](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/app/engine.py)
 
-## Work it live
-
-1. **Name the design problem (2 min).** Bring back Nina’s question: *What can a reviewer understand from the trace without seeing private copy?* Point to the specific part of the product you will change.
-2. **Make the change (8–12 min).** Use `Madison write-a-results-report` for a draft or critique, then make the edit yourself. Replay an invalid input, an actual processing failure fixture, and an eligible input with insufficient interpretive evidence. Ask Madison for plain-language statuses using only the safe fields. Compare the human messages to the matching machine record. Check the raw-copy sentinel does not appear in the trace.
-3. **Show the contrast (4–6 min).** Explain the difference between ‘not scored’, ‘scoring unavailable’ and ‘no clear lead’. Copy a trace using the local script and inspect it before storing it; no draft text or identities in the trace.
-
-### Replay the prepared check
-
-From the course repo or unzipped course packet root:
+Open the [source evidence panel](workbench/original-evidence.html?week=11) or replay the extracted result from the course root:
 
 ```sh
-python3 labs/workbench/run.py 11
+python3 labs/workbench/upstream.py 11
 ```
 
-This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
 
-**What this does not prove:** This verifies the teaching trace; broader privacy or security claims need separate checks.
+## What to build or change with Madison
 
-## Give students their next step
+Open the field allowlist from the test and the matching saved responses. Ask Madison to write user-facing messages for refused input, unavailable scoring and genuine ambiguity; map each to the corresponding status/kind. Show which data was not captured on tested paths.
 
-Open the [one-week assignment](../assignments/11-operational-constraints.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.
+**Done when:** A pair of views: structured event fields and plain-language state, connected without exposing the draft.
+
+**What the evidence does not establish:** Absence of raw copy in this tested server log does not prove privacy across crash paths, providers or all logs.
+
+## If you need a no-account teaching fallback
+
+[Optional teaching checkpoint](workbench/11-trace.md) shows the proposed change on a small synthetic case. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
+
+## Then give students their next step
+
+Open the [one-week assignment](../assignments/11-operational-constraints.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.

@@ -1,35 +1,38 @@
-# Lab 04 · Reject too-short copy and get back to Paste
+# Lab 04 · Fix the short-copy recovery
 
-**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
+**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
 
-| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
-| --- | --- | --- |
-| [Make failure navigable](../lectures/04-interaction-design.html) | Input validation and recovery | A working refusal and retry path, separate from a long-enough sample whose evidence remains uncertain. |
+**Lecture connection:** [Make failure navigable](../lectures/04-interaction-design.html).
 
-**Project reference:** [assignments/06a-wrap-your-tool/runs/resp-01-too-short.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-01-too-short.json). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
+## Start with the original Jung AI evidence: Fix the short-copy recovery
 
-## Get the screen ready
+**What was checked:** The original local HTTP app returned 422, too_short, four words, zero model calls. Its 5,279-character fixture and wrong-mode fixture also returned 422 with zero calls.
 
-Start from [Week 3 checkpoint](workbench/03-hierarchy.md). Open the [Week 4 starter → worked checkpoint](workbench/04-recovery.md). Open the [interactive Week 4 surface](workbench/studio.html?week=04) before class. Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
+- [assignments/06a-wrap-your-tool/runs/resp-01-too-short.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-01-too-short.json)
+- [assignments/06a-wrap-your-tool/runs/req-01-too-short.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/req-01-too-short.json)
+- [assignments/06a-wrap-your-tool/runs/resp-04-too-long.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-04-too-long.json)
+- [assignments/06a-wrap-your-tool/app/index.html](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/app/index.html)
 
-## Work it live
-
-1. **Name the design problem (2 min).** Bring back Nina’s question: *Where would a first-time writer go after the ambiguous result?* Point to the specific part of the product you will change.
-2. **Make the change (8–12 min).** Use `Madison critique-a-design` for a draft or critique, then make the edit yourself. Try the four-word sample in the Workbench. Show the input rejection before any scorer step, with the course-adapted upstream minimum of 20 words and maximum of 5,000 characters. Give Madison the old error text, then use it to draft a clearer message that says what happened and what to do next. Preserve the text on recovery and paste the longer sample.
-3. **Show the contrast (4–6 min).** Run the two contrasting inputs and show the local check that the rejected input calls no scorer. If a real peer tries it, distinguish their action from your explanation.
-
-### Replay the prepared check
-
-From the course repo or unzipped course packet root:
+Open the [source evidence panel](workbench/original-evidence.html?week=04) or replay the extracted result from the course root:
 
 ```sh
-python3 labs/workbench/run.py 04
+python3 labs/workbench/upstream.py 04
 ```
 
-This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
 
-**What this does not prove:** Input length controls workflow eligibility, not model confidence or archetype validity.
+## What to build or change with Madison
 
-## Give students their next step
+Start with the original request and message. Use Madison to offer two recovery messages, choose one that says why no reading exists, and rehearse the retry using the same input box and a longer approved sample. Contrast too_short with a genuine model failure instead of calling both ‘Confused’.
 
-Open the [one-week assignment](../assignments/04-interaction-design.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.
+**Done when:** A reachable recovery design tied to the actual input contract, with evidence the short case never enters scoring.
+
+**What the evidence does not establish:** The course retry surface is a teaching adaptation; the original endpoint’s refusal was independently re-run.
+
+## If you need a no-account teaching fallback
+
+[Optional teaching checkpoint](workbench/04-recovery.md) shows the proposed change on a small synthetic case. The [adapted interactive surface](workbench/studio.html?week=04) is available if you want to wire the change in class. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
+
+## Then give students their next step
+
+Open the [one-week assignment](../assignments/04-interaction-design.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.

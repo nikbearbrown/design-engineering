@@ -1,0 +1,213 @@
+[
+  {
+    "n": 0,
+    "title": "Read a real input-to-result contract",
+    "source": "assignments/06a-wrap-your-tool/app/engine.py",
+    "key": "config",
+    "checked": "Original /api/config returned 12 archetypes, a 20-word minimum, 5,000-character maximum, and three default readings. The separate live smoke used one reading and no intended archetype: Sage 85, Rebel 55, Single, with a passing contract check and literal source quotes.",
+    "live": "Start on the original copy-test form/API, not the teaching card. In Madison, rewrite ‘Sage 85’ as a sentence about this copy sample, then compare it with the saved single-reading status. Show the 12-field result comes from Jung AI, not Madison.",
+    "outcome": "A truthful one-sentence introduction that distinguishes a reading, its evidence and its limits.",
+    "limit": "A single live result is not evidence of steadiness or classification accuracy.",
+    "extras": [
+      "assignments/06a-wrap-your-tool/app/index.html"
+    ]
+  },
+  {
+    "n": 1,
+    "title": "Make the no-intent result actionable",
+    "source": "assignments/06a-wrap-your-tool/runs/resp-02-real-brand-no-intent.json",
+    "key": "brew",
+    "checked": "BrewDog’s saved local web result has no intended archetype, so coach.match is not_checked. Its aggregate is Confused, with Rebel 45 and Jester 32, and four kept source phrases. The three readings do not agree on the top label or archetype.",
+    "live": "Open the saved response and the original Paste/Analyzing/Result implementation. In Madison, propose a better next action for the no-intent branch: inspect a quoted phrase, rather than ‘fix your brand voice’. Wire that action to the course handoff and keep the source visible.",
+    "outcome": "A result-card handoff grounded in an actual result, with ‘not checked’ kept separate from ‘does not match’.",
+    "limit": "This is one saved local result, not a statement about the whole BrewDog brand.",
+    "extras": [
+      "assignments/06a-wrap-your-tool/app/index.html",
+      "assignments/06a-wrap-your-tool/screenshots/02-completed-run.png"
+    ]
+  },
+  {
+    "n": 2,
+    "title": "Choose the first copy-test audience",
+    "source": "assignments/05-conductor-brief/README.md",
+    "key": "copy_modes",
+    "checked": "The original endpoint accepts Me and My organization with distinct copy-type lists. Portfolio bio is valid in Me; organization mode includes website and ad. The original server rejected its wrong-mode fixture with HTTP 422 and zero model calls.",
+    "live": "Open the two actual selector lists and the Conductor Brief's brand-manager use case. Use Madison to draft a personal-bio brief and a team-editor website-caption brief. Pick the editor for the class build based on the demonstrated input-to-output path, then state what observation would make you switch.",
+    "outcome": "A one-page choice grounded in the app's actual modes and concrete use, not a made-up product scope.",
+    "limit": "The competing briefs are design options; the repo does not validate customer demand for either mode.",
+    "extras": [
+      "assignments/06a-wrap-your-tool/runs/req-05-wrong-copy-type.json",
+      "assignments/07-brand-strategy-and-naming/README.md"
+    ]
+  },
+  {
+    "n": 3,
+    "title": "Choose a result hierarchy for unstable readings",
+    "source": "assignments/04-scale-and-intelligence/runs/analysis.json",
+    "key": "ikea",
+    "checked": "For one IKEA text, Creator led in all three recorded runs (58, 74, 56), but labels were Confused, Single, Mixed. The leads over the second score were 13, 22 and 10. The BrewDog web result additionally changed top archetype.",
+    "live": "Put the same recorded IKEA rows into two layouts: label first versus three readings and evidence first. Keep the task fixed: ‘Should an editor act on one label?’ Use Madison to steelman each order, then show why a headline that hides variance is a choice you must defend.",
+    "outcome": "A paired comparison that exposes real run variation and gives a reversal condition for returning editors.",
+    "limit": "Historical replay is not a new model run and does not itself establish which layout is easier to use.",
+    "extras": [
+      "assignments/06a-wrap-your-tool/runs/resp-02-real-brand-no-intent.json",
+      "assignments/11-make-it-yours/revised/result-card.svg"
+    ]
+  },
+  {
+    "n": 4,
+    "title": "Fix the short-copy recovery",
+    "source": "assignments/06a-wrap-your-tool/runs/resp-01-too-short.json",
+    "key": "http_refusals",
+    "checked": "The original local HTTP app returned 422, too_short, four words, zero model calls. Its 5,279-character fixture and wrong-mode fixture also returned 422 with zero calls.",
+    "live": "Start with the original request and message. Use Madison to offer two recovery messages, choose one that says why no reading exists, and rehearse the retry using the same input box and a longer approved sample. Contrast too_short with a genuine model failure instead of calling both ‘Confused’.",
+    "outcome": "A reachable recovery design tied to the actual input contract, with evidence the short case never enters scoring.",
+    "limit": "The course retry surface is a teaching adaptation; the original endpoint’s refusal was independently re-run.",
+    "extras": [
+      "assignments/06a-wrap-your-tool/runs/req-01-too-short.json",
+      "assignments/06a-wrap-your-tool/runs/resp-04-too-long.json",
+      "assignments/06a-wrap-your-tool/app/index.html"
+    ]
+  },
+  {
+    "n": 5,
+    "title": "Use real first/second cues, not color alone",
+    "source": "assignments/08-visual-identity-and-wireframes/style-guide/contrast-report.md",
+    "key": "contrast",
+    "checked": "The source palette’s Deep Red #8C1D18 and Ink Blue #1F4E79 are only 1.05:1 against each other. The original contrast report says not to rely on hue alone. The proposed Twelve Cells revision uses a written 2ND and a dashed cap.",
+    "live": "Open the original contrast report and the revised result-card SVG. Use Madison to express the rule as a reusable component: visible 1ST/2ND plus distinct form, with color supplemental. Switch monochrome on in the teaching surface and inspect the same two roles in result and review views.",
+    "outcome": "A shared role cue that survives removal of color and is traceable to the actual design rationale.",
+    "limit": "The pair ratio and monochrome check are specific evidence, not a claim of comprehensive accessibility compliance.",
+    "extras": [
+      "assignments/11-make-it-yours/revised/result-card.svg",
+      "assignments/11-make-it-yours/friction-log.md"
+    ]
+  },
+  {
+    "n": 6,
+    "title": "Index the actual scorer and quote rules",
+    "source": "assignments/04-scale-and-intelligence/pipeline/prompts/_archetypes.md",
+    "key": "prompt_context",
+    "checked": "The actual Python pipeline loads three roles: Pattern Extractor, Archetype Scorer and Voice Coach, with the archetype rubric shared. The scorer expects all 12 scores; shortening the anchor list would change the comparison set.",
+    "live": "Open the three original prompts. Ask Madison to draft a context index that routes an exact-quote question to extractor/source rules and a scoring question to scorer plus all 12 anchors. Compare one broad vs targeted prompt on checking an existing quote, not on replacing the 12-way scorer. Keep a missing-source stop.",
+    "outcome": "A context manifest that reduces irrelevant context for the inspection task without silently changing what Jung AI scores.",
+    "limit": "The course’s narrow context replay is a proposal for review tasks, not how the production scorer loads only two anchors.",
+    "extras": [
+      "assignments/04-scale-and-intelligence/pipeline/prompts/extractor.md",
+      "assignments/04-scale-and-intelligence/pipeline/prompts/scorer.md",
+      "assignments/04-scale-and-intelligence/pipeline/prompts/coach.md"
+    ]
+  },
+  {
+    "n": 7,
+    "title": "Trace Extractor → Scorer → optional Coach",
+    "source": "assignments/04-scale-and-intelligence/pipeline/jung.py",
+    "key": "upstream_chain",
+    "checked": "The repo’s no-intent test re-ran the original pipeline with exactly two stand-in calls (extractor and scorer). With intent, the original local web fixture returned three good readings and the Coach comparison. A planted fabricated phrase stopped at extraction after one stand-in call.",
+    "live": "Draw the actual two paths from the source. In Madison, draft a handoff contract saying which downstream step must not run without exact evidence or intent. Replay the original fixtures and have a human decide whether a literally present quote supports the proposed reading.",
+    "outcome": "A real workflow trace and a human review checkpoint proposed for the course, not an invented native release gate.",
+    "limit": "The stand-in proves control flow; live one-reading output proves the scorer ran, not that the interpretation was accurate.",
+    "extras": [
+      "assignments/06a-wrap-your-tool/runs/resp-06-browser-sample.json",
+      "assignments/06b-build-the-recipe/recipe_jung-ai.md"
+    ]
+  },
+  {
+    "n": 8,
+    "title": "Defend the tool with both steady and unstable evidence",
+    "source": "assignments/midterm-pitch-deck/README.md",
+    "key": "steadiness",
+    "checked": "The saved personal illustrative example had Sage lead all three times (88, 90, 88), was Single, and matched intended Sage; Caregiver still moved 24 points. Across the 12 texts × three readings in the saved analysis, only four kept both top archetype and label.",
+    "live": "Open the source midterm deck's Result and Steadiness screens, then show the saved personal example against BrewDog or IKEA. Ask Madison for hard reviewer questions, close it, and defend why the app reports spread instead of saying it eliminated instability.",
+    "outcome": "A midterm defense that shows a real success, a real limit and exactly what the classifier numbers are evidence of.",
+    "limit": "The reported 15/37 agreement is with one strategist’s brand-level labels, not accuracy or calibrated confidence.",
+    "extras": [
+      "assignments/06a-wrap-your-tool/runs/resp-03-personal-illustrative-with-intent.json",
+      "assignments/04-scale-and-intelligence/runs/analysis.json"
+    ]
+  },
+  {
+    "n": 9,
+    "title": "Separate automatic passage from new human approval",
+    "source": "assignments/06b-build-the-recipe/pipeline/run_recipe.py",
+    "key": "recipe",
+    "checked": "The original data-only recipe reran on saved captures: 201 raw, 179 verified, 22 rejected, zero model calls. Gates 1 and 2 were flagged, and their human decisions were still needed. Gate 0 contains a prefilled historical owner-approval string; code does not obtain new authorization from a person.",
+    "live": "Open the actual Gate 0 checks and the data-only log. Use Madison to draft a new reviewer receipt with source scope, call budget and named owner. Replay only --data-only in a disposable checkout; compare automatic pass, flags and the receipt still pending before any scoring runs.",
+    "outcome": "A verifiable plan for fresh authorization that does not treat a saved narrative or passing check as current approval.",
+    "limit": "The course review gate is proposed; the original recipe does not enforce a freshly signed approval.",
+    "extras": [
+      "assignments/06b-build-the-recipe/logs/run-log-data-only.md",
+      "assignments/06b-build-the-recipe/brand_config.json"
+    ]
+  },
+  {
+    "n": 10,
+    "title": "Break the real quote contract",
+    "source": "assignments/04-scale-and-intelligence/tests/run_error_tests.py",
+    "key": "test_suite",
+    "checked": "All 12 upstream error tests passed with the built-in stand-in. The invented-phrase example stopped at the extractor after one call; no scorer followed. The independent check_handoff.py also checks quote presence word for word.",
+    "live": "Pin the repo and rerun the supplied suite. In Madison, write one new qualitative criterion for whether an exact quote actually supports an interpretation, then contrast that with the independent code checker’s literal test. Run the teaching weak checker as an expected failure, not as an upstream result.",
+    "outcome": "A regression test with a real negative and an explicit human criterion for claims the code cannot establish.",
+    "limit": "The upstream stand-in suite tests behavior around the model. It does not validate the semantic accuracy of the model.",
+    "extras": [
+      "assignments/04-scale-and-intelligence/pipeline/check_handoff.py",
+      "assignments/04-scale-and-intelligence/tests/error-tests-output.txt"
+    ]
+  },
+  {
+    "n": 11,
+    "title": "Explain actual server events without logging the copy",
+    "source": "assignments/06a-wrap-your-tool/app/server.py",
+    "key": "logs",
+    "checked": "The re-run original HTTP path recorded status, kind, run ID, timing and HTTP result; the synthetic draft did not appear in the server log. A pre-score 422 is not the same as a model failure, and a successful Confused output is not an exception.",
+    "live": "Open the field allowlist from the test and the matching saved responses. Ask Madison to write user-facing messages for refused input, unavailable scoring and genuine ambiguity; map each to the corresponding status/kind. Show which data was not captured on tested paths.",
+    "outcome": "A pair of views: structured event fields and plain-language state, connected without exposing the draft.",
+    "limit": "Absence of raw copy in this tested server log does not prove privacy across crash paths, providers or all logs.",
+    "extras": [
+      "assignments/06a-wrap-your-tool/runs/server-log.jsonl",
+      "assignments/06a-wrap-your-tool/app/engine.py"
+    ]
+  },
+  {
+    "n": 12,
+    "title": "Write a portfolio claim from the actual results",
+    "source": "assignments/final-portfolio-presentation/README.md",
+    "key": "portfolio",
+    "checked": "The source final packet includes local site and copy-test runs plus saved screenshots. It explicitly marks hosted URL, recording, public posts and identity approval not done. The older fact sheet still says no UI, while the later source local wrapper exists and ran in this audit.",
+    "live": "Ask Madison to reconcile the older fact sheet and later local evidence. Replace ‘public, accuracy-validated classifier’ with two checkable claims: local copy-test prototype and reproducible early refusal. Open an original saved response and the corresponding re-run check; name Nina’s and the classroom adapter’s contributions separately.",
+    "outcome": "A two-claim proof page distinguishing local implementation, future public deployment and unverified accuracy.",
+    "limit": "The case study must not turn older or newer docs into proof that a public tool was deployed.",
+    "extras": [
+      "assignments/09-digital-presence/fact-sheet/jung-ai-fact-sheet.md",
+      "assignments/06a-wrap-your-tool/README.md"
+    ]
+  },
+  {
+    "n": 13,
+    "title": "Turn the wheel-to-cells critique into a test",
+    "source": "assignments/11-make-it-yours/friction-log.md",
+    "key": "critique",
+    "checked": "The source friction log reports that the earlier wheel looked like a spinner at 32 px and that the team had not tested the Twelve Cells redesign with a person. The before/after and three directions SVGs are in the repo; adoption is pending.",
+    "live": "Open the actual before/after SVG. Use Madison to write a 32 px identification task for wheel versus cells, with order and task held constant. Record the original visual concern as a source observation, run a cold check only if a person is present, and keep adoption pending unless an authorized person signs.",
+    "outcome": "A real critique from the repo turned into a falsifiable usability prompt, with the distinction between proposed and measured feedback preserved.",
+    "limit": "The log explicitly says no person reviewed this revision. Do not claim class feedback that has not happened.",
+    "extras": [
+      "assignments/11-make-it-yours/revised/before-and-after.svg",
+      "assignments/11-make-it-yours/directions/contrast.md"
+    ]
+  },
+  {
+    "n": 14,
+    "title": "Release only what the proofs support",
+    "source": "assignments/final-portfolio-presentation/slides.html",
+    "key": "release",
+    "checked": "The final source deck still uses the A8 identity and marks Twelve Cells as proposed. The final README does not claim a hosted site or public tool, and the audit separately verified the original local app plus one live one-reading smoke.",
+    "live": "Open the original final deck and its ‘not done’ list. Use Madison to assemble a release sheet separating local implementation, saved output, future public items and human authorization. Replay input rejection, the quote negative and stand-in flow before signing only a classroom version.",
+    "outcome": "A versioned classroom proof packet with a named approval still pending, plus a list of evidence required before public release.",
+    "limit": "No deployment, pricing or population-wide accuracy claim is warranted by these tests.",
+    "extras": [
+      "assignments/final-portfolio-presentation/README.md",
+      "assignments/09-digital-presence/site/not-built-yet.html"
+    ]
+  }
+]

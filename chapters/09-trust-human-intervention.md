@@ -6,7 +6,7 @@
 [Design for Non-Designers: open Nina’s HTML deck](../lectures/09-trust-human-intervention.html). Approval is only meaningful when the reviewer sees what would happen and can decline.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/09-trust-human-intervention.md). A local bounded approval flow, with refusal and scope enforced by the sample contract.
+[Open the live Jung AI demo run sheet](../labs/09-trust-human-intervention.md). A verifiable plan for fresh authorization that does not treat a saved narrative or passing check as current approval.
 
 ## Student assignment
 [Open the full assignment](../assignments/09-trust-human-intervention.md). Design an approval and recovery boundary. One week after the lab, with the date confirmed in Canvas.

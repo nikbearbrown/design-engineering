@@ -6,7 +6,7 @@
 [Design for Non-Designers: open Nina’s HTML deck](../lectures/06-design-context.html). A short entry point plus precise source links can outperform handing over everything.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/06-design-context.md). A small context entry point, a reference-load trace, and an explicit missing-source response.
+[Open the live Jung AI demo run sheet](../labs/06-design-context.md). A context manifest that reduces irrelevant context for the inspection task without silently changing what Jung AI scores.
 
 ## Student assignment
 [Open the full assignment](../assignments/06-design-context.md). Build and evaluate a context index. One week after the lab, with the date confirmed in Canvas.

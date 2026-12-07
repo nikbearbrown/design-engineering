@@ -1,35 +1,37 @@
-# Lab 08 · Defend the single-caption slice
+# Lab 08 · Defend the tool with both steady and unstable evidence
 
-**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
+**Nik Bear · live Jung AI lab using Madison.** This is the worked class example, not the student hand-in.
 
-| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
-| --- | --- | --- |
-| [Defend a slice, not a roadmap](../lectures/08-midterm-defense.html) | Midterm demo evidence sheet, ordinary and boundary case | A midterm defense packet with two replayable cases, an owned decision, and a clear limit. |
+**Lecture connection:** [Defend a slice, not a roadmap](../lectures/08-midterm-defense.html).
 
-**Project reference:** [assignments/06a-wrap-your-tool/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/README.md). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
+## Start with the original Jung AI evidence: Defend the tool with both steady and unstable evidence
 
-## Get the screen ready
+**What was checked:** The saved personal illustrative example had Sage lead all three times (88, 90, 88), was Single, and matched intended Sage; Caregiver still moved 24 points. Across the 12 texts × three readings in the saved analysis, only four kept both top archetype and label.
 
-Start from [Week 7 checkpoint](workbench/07-handoff-loop.md). Open the [Week 8 starter → worked checkpoint](workbench/08-midterm.md). Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
+- [assignments/midterm-pitch-deck/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/midterm-pitch-deck/README.md)
+- [assignments/06a-wrap-your-tool/runs/resp-03-personal-illustrative-with-intent.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-03-personal-illustrative-with-intent.json)
+- [assignments/04-scale-and-intelligence/runs/analysis.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/runs/analysis.json)
 
-## Work it live
-
-1. **Name the design problem (2 min).** Bring back Nina’s question: *What does this demo show, and what does it not show?* Point to the specific part of the product you will change.
-2. **Make the change (8–12 min).** Use `Madison defend-a-design` for a draft or critique, then make the edit yourself. Use Madison to generate two tough reviewer questions from the scope brief, then close the chat. Demonstrate the single-caption flow and the short-input stop. Point to the Week 03 information-order decision and say why you chose it without asking AI to answer.
-3. **Show the contrast (4–6 min).** Use the evidence sheet to distinguish the saved reference project's reported history, the classroom runner, and any live Madison run you just performed. Have a reviewer ask for one proof file and open it.
-
-### Replay the prepared check
-
-From the course repo or unzipped course packet root:
+Open the [source evidence panel](workbench/original-evidence.html?week=08) or replay the extracted result from the course root:
 
 ```sh
-python3 labs/workbench/run.py 08
+python3 labs/workbench/upstream.py 08
 ```
 
-This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+The replay reads a saved snapshot. It does not call the model. The panel separates saved results, code or design inspection, stand-in integration tests, and the one bounded live run.
 
-**What this does not prove:** A demo of the fixture path does not substantiate the reference project’s reported accuracy or production status.
+## What to build or change with Madison
 
-## Give students their next step
+Open the source midterm deck's Result and Steadiness screens, then show the saved personal example against BrewDog or IKEA. Ask Madison for hard reviewer questions, close it, and defend why the app reports spread instead of saying it eliminated instability.
 
-Open the [one-week assignment](../assignments/08-midterm-defense.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.
+**Done when:** A midterm defense that shows a real success, a real limit and exactly what the classifier numbers are evidence of.
+
+**What the evidence does not establish:** The reported 15/37 agreement is with one strategist’s brand-level labels, not accuracy or calibrated confidence.
+
+## If you need a no-account teaching fallback
+
+[Optional teaching checkpoint](workbench/08-midterm.md) shows the proposed change on a small synthetic case. It is optional and is not evidence of upstream behavior. Mark any live model or student check **not run** if it did not actually happen.
+
+## Then give students their next step
+
+Open the [one-week assignment](../assignments/08-midterm-defense.md). Apply the same verification or design move to their own project. The instructor’s case and output are not the hand-in.
