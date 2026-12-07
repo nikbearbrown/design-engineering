@@ -27,3 +27,17 @@ Faculty review draft · Course adapted from *The Creative Engineer* and Branding
 | [12 · Build a checkable portfolio](chapters/12-delivery-professional-evidence.md) | Build a portfolio case study that shows what you did, what AI did, why you made your choices, and how someone can check your claims. | [Nina’s lecture slot](lectures/12-delivery-professional-evidence.html) | [Application bridge](lecture-appendices/12-delivery-professional-evidence.html) | [Process slides](lab-decks/12-delivery-professional-evidence.html) · [Run sheet](labs/12-delivery-professional-evidence.md) | [Week 12 assignment](assignments/12-delivery-professional-evidence.md) |
 | [13 · Final reviews: Group 1](chapters/13-final-reviews-group-one.md) | Group 1 demos working projects and failure cases; everyone gives evidence-based feedback and identifies a revision. | [Nina’s lecture slot](lectures/13-final-reviews-group-one.html) | [Application bridge](lecture-appendices/13-final-reviews-group-one.html) | [Process slides](lab-decks/13-final-reviews-group-one.html) · [Run sheet](labs/13-final-reviews-group-one.md) | [Week 13 assignment](assignments/13-final-reviews-group-one.md) |
 | [14 · Final reviews: Group 2 and synthesis](chapters/14-final-reviews-synthesis.md) | Group 2 demos with the same criteria; both groups submit revised work, evidence, and a record of human sign-off. | [Nina’s lecture slot](lectures/14-final-reviews-synthesis.html) | [Application bridge](lecture-appendices/14-final-reviews-synthesis.html) | [Process slides](lab-decks/14-final-reviews-synthesis.html) · [Run sheet](labs/14-final-reviews-synthesis.md) | [Week 14 assignment](assignments/14-final-reviews-synthesis.md) |
+
+## Related skills
+
+These are optional companion tools, not installed automatically. Live Figma actions need a supported client, the relevant tool access, and permission on the file.
+
+- [Figma Web Designer](https://github.com/nikbearbrown/figma-webdesigner): Audit and wireframe a website, then hand approved designs to a coding assistant.
+- [Figma App Designer](https://github.com/nikbearbrown/figma-appdesigner): Design mobile or app screens and map task, error, empty, and recovery states.
+- [Figma Data Visualization](https://github.com/nikbearbrown/figma-data-visualization): Build editable charts and dashboards with checked metrics and denominators.
+- [Figma to Infographics](https://github.com/nikbearbrown/figma-to-infographics): Turn sourced evidence into an editable visual explanation.
+- [Figma Slides](https://github.com/nikbearbrown/figma-slides): Build native, editable presentation decks with a presentation-rule check.
+- [Figma to Flowchart](https://github.com/nikbearbrown/figma-to-flowchart): Map workflows, schemas, and agent relationships in FigJam or Mermaid.
+- [Figma to Godot](https://github.com/nikbearbrown/figma-to-godot): Hand Figma frames and variables to Godot as UI scenes and themes; check what carries over.
+
+Use [Madison](https://github.com/nikbearbrown/madison) for branding and marketing across the course. The [Figma workshops](https://github.com/nikbearbrown/figma-workshops) offer shorter guided practice.

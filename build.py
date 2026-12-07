@@ -212,7 +212,7 @@ for path,body in stage_docs().items():
 out('labs/workbench/studio.html',render_studio(css))
 out('labs/workbench/original-evidence.html',original_board(css))
 out('labs/workbench/UPSTREAM.md',original_docs())
-out('README.md',intro+'\n## Course map\n'+'\n'.join(table))
+out('README.md',intro+'\n## Course map\n'+'\n'.join(table)+'\n\n'+(ROOT/'related-skills.md').read_text())
 for k,lines in indexes.items():
  if k=='labs':
   lines = lines[:4]+['[Original Jung AI evidence panel](workbench/original-evidence.html) · [What actually ran and how to reproduce it](workbench/UPSTREAM.md). Each lab starts with a plain-language executive summary, then explains what already exists, provides the starting data and methods, and names what passes or fails. The case is explained in the lab; the original sources and course workbench are optional.','','| Week and live run sheet | Process slides | Lecture connection |','| --- | --- | --- |']+[f"| {link(paths(w)[2].split('/')[1],str(w['number']).zfill(2)+' · '+v['title'])} | {link('../lab-decks/'+slug(w)+'.html','Open deck')} | {p['principle']} |" for w,p,v in zip(course,PLANS,ACTUAL)]
