@@ -14,7 +14,7 @@ Give a peer a real task and stay silent. Compare an observation such as “click
 
 Ask Madison to turn a claim into a test card. Use the included simple checker with a good and bad fixture, then run a human task on the interface. Show which test fails and which question only a person can answer.
 
-- [Executable checker and fixture commands](source/examples/chapter-10/README.md)
+- From the course repo root: `python3 chapters/source/examples/chapter-10/checkers.py --weak` (expect one assertion failure), then `python3 chapters/source/examples/chapter-10/checkers.py` (expect all checks to pass). See the [test card](source/examples/chapter-10/test-card.md).
 
 ## Student Lab Assignment
 
