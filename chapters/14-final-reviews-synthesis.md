@@ -5,6 +5,9 @@
 ## Lecture · Nina Harris
 [Design for Non-Designers lecture slot](../lectures/14-final-reviews-synthesis.html). Nina’s source materials are pending.
 
+## Application appendix
+[Open the post-lecture application bridge](../lecture-appendices/14-final-reviews-synthesis.html). Connect Nina’s design concepts to The Creative Engineer, Design Engineering, and Madison.
+
 ## In-class lab · Nik Bear
 [Open the process slides](../lab-decks/14-final-reviews-synthesis.html) · [Open the live demo run sheet](../labs/14-final-reviews-synthesis.md). A versioned classroom proof packet with a named approval still pending, plus a list of evidence required before public release.
 

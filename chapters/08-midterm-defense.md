@@ -5,6 +5,9 @@
 ## Lecture · Nina Harris
 [Design for Non-Designers lecture slot](../lectures/08-midterm-defense.html). Nina’s source materials are pending.
 
+## Application appendix
+[Open the post-lecture application bridge](../lecture-appendices/08-midterm-defense.html). Connect Nina’s design concepts to The Creative Engineer, Design Engineering, and Madison.
+
 ## In-class lab · Nik Bear
 [Open the process slides](../lab-decks/08-midterm-defense.html) · [Open the live demo run sheet](../labs/08-midterm-defense.md). A midterm defense that shows a real success, a real limit and exactly what the classifier numbers are evidence of.
 

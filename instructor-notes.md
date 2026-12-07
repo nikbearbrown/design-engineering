@@ -2,13 +2,13 @@
 
 ## Keep the lecture and lab separate
 
-- **Nina Harris, Design for Non-Designers:** the lecture slots are placeholders until Nina’s materials arrive. Use those materials as the source for the design principles, examples and teaching sequence. The earlier process-oriented decks are archived as working drafts, not Nina’s lectures.
+- **Nina Harris, Design for Non-Designers:** the lecture slots are placeholders until Nina’s materials arrive. Use those materials as the source for the design principles, examples and teaching sequence. The earlier process-oriented decks are now the **application appendix**. Use it after her lecture to connect the design concept to The Creative Engineer (a defensible human decision), Design Engineering (the workflow and its proof), and Madison (the bounded AI help). The appendix is not Nina’s lecture.
 - **Nik Bear, in-class lab:** use the animated HTML process deck to introduce the question, show the concrete Jung AI input and set up the check. Switch out of the deck to work live with Madison. Return for the pass/fail comparison and the student handoff. Prepared data never counts as a live model result.
 - **Student assignment:** students apply the method to their own project or an approved variant over the following week. It is not a copy of the instructor’s demo. Four core criteria total 80; the separate 20-point relative score recognizes judgment and craft. Chapter 0 is practice.
 
 ## When Nina’s materials arrive
 
-Keep the lecture slot URL stable. Map her actual lecture headings, design terminology, visuals and critique tasks to the course weeks. Preserve permissions and credit. Where the course needs a bridge to the lab, put it in the final handoff, not in place of her design content.
+Keep the lecture slot URL stable. Map her actual lecture headings, design terminology, visuals and critique tasks to the course weeks. Preserve permissions and credit. Reconcile the provisional application appendix with her actual design concepts and terminology after the source lecture is in place. Do not put the appendix in place of her design content.
 
 ## Source models inspected
 

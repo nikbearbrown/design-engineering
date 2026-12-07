@@ -5,6 +5,9 @@
 ## Lecture · Nina Harris
 [Design for Non-Designers lecture slot](../lectures/12-delivery-professional-evidence.html). Nina’s source materials are pending.
 
+## Application appendix
+[Open the post-lecture application bridge](../lecture-appendices/12-delivery-professional-evidence.html). Connect Nina’s design concepts to The Creative Engineer, Design Engineering, and Madison.
+
 ## In-class lab · Nik Bear
 [Open the process slides](../lab-decks/12-delivery-professional-evidence.html) · [Open the live demo run sheet](../labs/12-delivery-professional-evidence.md). A two-claim proof page distinguishing local implementation, future public deployment and unverified accuracy.
 

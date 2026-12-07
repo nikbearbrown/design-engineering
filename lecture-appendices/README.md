@@ -1,6 +1,6 @@
-# Archived process-oriented draft decks
+# Application appendices · after Nina’s design lecture
 
-Preserved for reference only. These are not Nina Harris’s lecture materials. Use the separate [lab process decks](../lab-decks/README.md) for the live demonstrations.
+These decks turn lecture concepts into practice through The Creative Engineer, Design Engineering, and Madison. They are not Nina’s design lectures. Update the bridges against her source materials once they arrive. Use the separate [lab process decks](../lab-decks/README.md) for the live demonstrations.
 
 - [00 · Start here: Use Madison](00-start-here.html)
 - [01 · The Creative Engineer](01-creative-engineer.html)

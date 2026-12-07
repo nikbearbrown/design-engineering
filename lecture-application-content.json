@@ -1,0 +1,77 @@
+[
+  [
+    "Distinguish making a draft from deciding what it really says.",
+    "Write one acceptance criterion a reviewer can apply to the actual source.",
+    "Draft two voice descriptions; check the exact words and save your own edit."
+  ],
+  [
+    "Translate a technical result into the next action a person needs.",
+    "Make the handoff visible and test whether the action is findable.",
+    "Propose result-card wording; keep the difference between ‘not checked’ and ‘mismatch’."
+  ],
+  [
+    "Decide who owns the need before deciding what to build.",
+    "Specify audience, workaround, first task, and an observable outcome.",
+    "Draft comparable briefs; choose a scope and name what would change it."
+  ],
+  [
+    "Own the tradeoff between a fast label and inspectable evidence.",
+    "Keep task and data fixed; observe whether each order exposes variation.",
+    "Make both arguments strong; sign the choice yourself and name a reversal condition."
+  ],
+  [
+    "Treat a failure state as part of the experience, not an exception to design.",
+    "Verify that no scoring occurs on refused input and that the retry path preserves text.",
+    "Draft an accurate status and useful retry action; check it on short and longer cases."
+  ],
+  [
+    "Make meaning portable across screens and review surfaces.",
+    "Use a shared state rule with visible words and symbols, then test without color.",
+    "Draft a component rule; inspect both instances after a single source change."
+  ],
+  [
+    "Choose the knowledge needed for the question, not all the knowledge available.",
+    "Record which sources a task loads; stop if the necessary source is unavailable.",
+    "Draft a context index for quote review without shrinking the full scoring rubric."
+  ],
+  [
+    "Decide what the person should inspect before the agent moves on.",
+    "Make the literal check and human relevance decision separate gates.",
+    "Draft a bounded handoff; reject an invented source phrase before advancing."
+  ],
+  [
+    "Defend a design choice in your own words, not by reciting an AI output.",
+    "Make working behavior and limits visible, including changing results.",
+    "Generate reviewer questions, close the assistant, then answer using evidence."
+  ],
+  [
+    "A named person owns the consequences of approval.",
+    "Separate automated results, flags, and fresh authorization.",
+    "Draft the receipt; leave scope, signer, and decision for the human to confirm."
+  ],
+  [
+    "Ask what finding would overturn your claim.",
+    "Use contrasting cases to separate an exact match from meaningful interpretation.",
+    "Draft a test card; inspect the failure and ask a person about relevance."
+  ],
+  [
+    "Choose what a reviewer needs to know and what must remain private.",
+    "Tie a redacted record to an accurate user-facing status.",
+    "Translate a minimal trace; verify that the description says no more than the evidence."
+  ],
+  [
+    "Own your contributions and make the reasons behind them visible.",
+    "Give each important claim a quick path to original proof, with scope limits.",
+    "Check portfolio verbs against artifacts; revise unsupported claims."
+  ],
+  [
+    "Turn a design impression into a concrete question someone else can evaluate.",
+    "Hold the task and scale fixed, record first responses, and distinguish proposal from adoption.",
+    "Remove hints from a critique prompt; choose what finding would justify revision."
+  ],
+  [
+    "Submission is a human decision about the scope you can defend.",
+    "Recheck the case, record open work, and keep sign-off separate from passing tests.",
+    "Review evidence and limits; never let Madison authorize the release."
+  ]
+]

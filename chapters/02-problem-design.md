@@ -5,6 +5,9 @@
 ## Lecture · Nina Harris
 [Design for Non-Designers lecture slot](../lectures/02-problem-design.html). Nina’s source materials are pending.
 
+## Application appendix
+[Open the post-lecture application bridge](../lecture-appendices/02-problem-design.html). Connect Nina’s design concepts to The Creative Engineer, Design Engineering, and Madison.
+
 ## In-class lab · Nik Bear
 [Open the process slides](../lab-decks/02-problem-design.html) · [Open the live demo run sheet](../labs/02-problem-design.md). A one-page choice grounded in the app's actual modes and concrete use, not a made-up product scope.
 

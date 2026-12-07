@@ -5,6 +5,9 @@
 ## Lecture · Nina Harris
 [Design for Non-Designers lecture slot](../lectures/05-design-systems.html). Nina’s source materials are pending.
 
+## Application appendix
+[Open the post-lecture application bridge](../lecture-appendices/05-design-systems.html). Connect Nina’s design concepts to The Creative Engineer, Design Engineering, and Madison.
+
 ## In-class lab · Nik Bear
 [Open the process slides](../lab-decks/05-design-systems.html) · [Open the live demo run sheet](../labs/05-design-systems.md). A shared role cue that survives removal of color and is traceable to the actual design rationale.
 

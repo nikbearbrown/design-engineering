@@ -5,6 +5,9 @@
 ## Lecture · Nina Harris
 [Design for Non-Designers lecture slot](../lectures/04-interaction-design.html). Nina’s source materials are pending.
 
+## Application appendix
+[Open the post-lecture application bridge](../lecture-appendices/04-interaction-design.html). Connect Nina’s design concepts to The Creative Engineer, Design Engineering, and Madison.
+
 ## In-class lab · Nik Bear
 [Open the process slides](../lab-decks/04-interaction-design.html) · [Open the live demo run sheet](../labs/04-interaction-design.md). A reachable recovery design tied to the actual input contract, with evidence the short case never enters scoring.
 

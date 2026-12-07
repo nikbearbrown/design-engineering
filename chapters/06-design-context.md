@@ -5,6 +5,9 @@
 ## Lecture · Nina Harris
 [Design for Non-Designers lecture slot](../lectures/06-design-context.html). Nina’s source materials are pending.
 
+## Application appendix
+[Open the post-lecture application bridge](../lecture-appendices/06-design-context.html). Connect Nina’s design concepts to The Creative Engineer, Design Engineering, and Madison.
+
 ## In-class lab · Nik Bear
 [Open the process slides](../lab-decks/06-design-context.html) · [Open the live demo run sheet](../labs/06-design-context.md). A context manifest that reduces irrelevant context for the inspection task without silently changing what Jung AI scores.
 

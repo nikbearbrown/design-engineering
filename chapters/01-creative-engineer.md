@@ -5,6 +5,9 @@
 ## Lecture · Nina Harris
 [Design for Non-Designers lecture slot](../lectures/01-creative-engineer.html). Nina’s source materials are pending.
 
+## Application appendix
+[Open the post-lecture application bridge](../lecture-appendices/01-creative-engineer.html). Connect Nina’s design concepts to The Creative Engineer, Design Engineering, and Madison.
+
 ## In-class lab · Nik Bear
 [Open the process slides](../lab-decks/01-creative-engineer.html) · [Open the live demo run sheet](../labs/01-creative-engineer.md). A result-card handoff grounded in an actual result, with ‘not checked’ kept separate from ‘does not match’.
 

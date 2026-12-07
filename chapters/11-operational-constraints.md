@@ -5,6 +5,9 @@
 ## Lecture · Nina Harris
 [Design for Non-Designers lecture slot](../lectures/11-operational-constraints.html). Nina’s source materials are pending.
 
+## Application appendix
+[Open the post-lecture application bridge](../lecture-appendices/11-operational-constraints.html). Connect Nina’s design concepts to The Creative Engineer, Design Engineering, and Madison.
+
 ## In-class lab · Nik Bear
 [Open the process slides](../lab-decks/11-operational-constraints.html) · [Open the live demo run sheet](../labs/11-operational-constraints.md). A pair of views: structured event fields and plain-language state, connected without exposing the draft.
 

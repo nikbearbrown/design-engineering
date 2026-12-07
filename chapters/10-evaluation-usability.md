@@ -5,6 +5,9 @@
 ## Lecture · Nina Harris
 [Design for Non-Designers lecture slot](../lectures/10-evaluation-usability.html). Nina’s source materials are pending.
 
+## Application appendix
+[Open the post-lecture application bridge](../lecture-appendices/10-evaluation-usability.html). Connect Nina’s design concepts to The Creative Engineer, Design Engineering, and Madison.
+
 ## In-class lab · Nik Bear
 [Open the process slides](../lab-decks/10-evaluation-usability.html) · [Open the live demo run sheet](../labs/10-evaluation-usability.md). A regression test with a real negative and an explicit human criterion for claims the code cannot establish.
 

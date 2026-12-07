@@ -1,6 +1,6 @@
 # Lectures · Nina Harris
 
-The links below are Nina’s lecture slots. Her materials have not yet been incorporated. The earlier [process-oriented drafts](../lecture-drafts/README.md) are archived, not her lectures. The separate [lab process decks](../lab-decks/README.md) are ready for review.
+The links below are Nina’s lecture slots. Her materials have not yet been incorporated. Use the [application appendices](../lecture-appendices/README.md) after Nina’s lecture, as a bridge into the separate [lab process decks](../lab-decks/README.md). Finalize the bridges when her actual lecture materials arrive.
 
 - [00 · Start here: Use Madison](00-start-here.html)
 - [01 · The Creative Engineer](01-creative-engineer.html)
