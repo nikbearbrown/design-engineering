@@ -1,0 +1,219 @@
+{
+  "weeks": [
+    [
+      0,
+      "Start here: Use Madison",
+      "",
+      "Show a generic landing-page headline next to a specific one. Ask what a first-time visitor would do next.",
+      "Download Madison. Run the prepared `Madison tutorial write-a-brief` in a supported assistant. Try `Madison tutorial plan-a-page figma` only if you have an editable Figma destination.",
+      "Turn the sample brief into a page sketch.",
+      "Translate the sketch into a small clickable path.",
+      "Run the workflow with fixture input and record what tools were actually used.",
+      "One before/after draft, one human decision and a note on tool access. No project or API key required."
+    ],
+    [
+      1,
+      "The Creative Engineer",
+      "01-creative-engineer.md",
+      "Compare a rough interface that clearly invites an action with a polished interface that obscures it.",
+      "Name one recurring task in which your technical or creative work previously needed a handoff.",
+      "Sketch the missing interface or communication.",
+      "Wire a small interface to representative data.",
+      "Draw the service behavior and expose one end-user state.",
+      "One sketch, one responsibility split and one limitation."
+    ],
+    [
+      2,
+      "Frame the problem",
+      "02-problem-design.md",
+      "Separate audience, need and positioning from the proposed deliverable. Rewrite a tool-first pitch as a user problem.",
+      "Use `Madison write-a-brief` to compare two problem framings, then check one source and name an assumption that could change the brief.",
+      "Write an audience and positioning brief.",
+      "Storyboard the critical task and smallest functional slice.",
+      "Map an input and output to an actual user need.",
+      "A1: brief, alternatives, evidence and decision."
+    ],
+    [
+      3,
+      "Defensible Decisions",
+      "03-identity-information-architecture.md",
+      "Compare two valid brand and navigation choices. Label what is personal taste and what is supported by evidence.",
+      "Generate two structures for the same content. Choose one, name the tradeoff and show the source or judgment behind it.",
+      "Prototype two navigation or visual directions.",
+      "Build one path and annotate the rejected alternative.",
+      "Specify the output hierarchy and compare two ways a client could consume it.",
+      "A signed decision receipt: alternatives, rationale and what would change your mind."
+    ],
+    [
+      4,
+      "Design the interaction",
+      "04-interaction-design.md",
+      "Give a classmate a task before you tell them where to click. Watch where the design misleads them.",
+      "Design the ordinary path plus empty, confusing and recovery states. Test what works and have a human use it.",
+      "Build a clickable journey and observe a peer using it.",
+      "Implement the critical path and run click checks plus a human walkthrough.",
+      "Build or simulate distinct service states and connect them to a reviewer-facing task path.",
+      "A2: two concepts, critical journey, failure state and your rationale."
+    ],
+    [
+      5,
+      "Design systems you can inspect",
+      "05-design-systems.md",
+      "Show how a component and a writing rule make two screens recognizably part of one brand.",
+      "Give a human a concise explanation and an agent a structured record of the same change. Link both back to source.",
+      "Make named components, visual rules and a before/after.",
+      "Map Figma components or design tokens to implementation.",
+      "Define versioned states and write one trace a human can read.",
+      "A small reusable system, one versioned change and its provenance."
+    ],
+    [
+      6,
+      "Context Engineering",
+      "06-design-context.md",
+      "Show what happens when an agent gets a whole brand guide versus one approved page and its design rules.",
+      "Keep a small entry file. Link task-specific rules and verified sources. Compare one run with and without curated context.",
+      "Curate a brand kit and exercise one Figma-based or manual handoff.",
+      "Test a Figma MCP handoff where access permits, with a documented alternative.",
+      "Build a small context manifest with source scope and missing-source behavior.",
+      "A context index and a paired run showing what improved or did not."
+    ],
+    [
+      7,
+      "Agentic loops and bounded work",
+      "07-agentic-systems.md",
+      "Reframe ‘build me a site’ as a brief, two options, a draft and a named human decision.",
+      "Diagram observe → decide → act → check, with a stop rule. Run one real, bounded AI step and show who can approve the next action.",
+      "Run an AI-assisted copy or critique step inside an approved workflow.",
+      "Connect one bounded AI step to a prototype with a review state.",
+      "Run an agent against fixtures with an explicit tool allowlist and stop rule.",
+      "A workflow diagram, one observable run and a recorded human checkpoint."
+    ],
+    [
+      8,
+      "Midterm defense",
+      "08-midterm-defense.md",
+      "Run a critique on clarity, fit and the most consequential design decision, not polish alone.",
+      "Demonstrate one working slice and defend a rejected alternative without asking AI to answer for you.",
+      "Demo the journey and real assisted step.",
+      "Demo behavior and the design-to-build connection.",
+      "Demo the runner, trace and user-visible outcome.",
+      "A3: design source, working slice, agent evidence and midterm defense."
+    ],
+    [
+      9,
+      "Trust and intervention",
+      "09-trust-human-intervention.md",
+      "Rewrite an error screen so the reader knows what happened, what is uncertain and what to do next.",
+      "Show a normal run and a case that should stop, ask permission or hand off. Record what the human checked.",
+      "Design the approval and recovery states and walk through them.",
+      "Implement a confirmation and recovery path.",
+      "Enforce permission and handoff in a fixture run; expose the result to the user.",
+      "A4: role boundary, blocked path, recovery and one approval receipt."
+    ],
+    [
+      10,
+      "Test what can fail",
+      "10-evaluation-usability.md",
+      "Ask a peer to act without hints. Separate what you observed from why you think it happened.",
+      "Write one deterministic check that can fail and one qualitative test with a meaningful failure condition. Record who checked each.",
+      "Use a scripted check for a measurable property and run a peer usability task.",
+      "Use an automated behavior check plus peer observation.",
+      "Test success and refusal/unknown fixtures and check whether a reviewer understands the output.",
+      "A test card, a contrasting case and observed human feedback."
+    ],
+    [
+      11,
+      "Privacy, security, observability and interpretability",
+      "11-operational-constraints.md",
+      "Turn a long trace into a short, readable status with a link to the evidence underneath.",
+      "Name what must not be collected, what you need to log and what a reviewer sees. Show one evidence-driven revision.",
+      "Review an oversharing risk and rewrite the user-facing status.",
+      "Inspect a redacted trace and show how UI distinguishes blocked, failed and unknown.",
+      "Replay a safe failure fixture and explain the trace without exposing private data.",
+      "A5: evaluation and redesign dossier, redacted evidence, constraints and remaining risks."
+    ],
+    [
+      12,
+      "Build a checkable portfolio",
+      "12-delivery-professional-evidence.md",
+      "Replace a vague portfolio claim with a specific decision, a before/after and evidence a reviewer can open.",
+      "Map each important claim to checkable evidence and distinguish human, AI and teammate contributions. Link independent corroboration when relevant.",
+      "Create a brand or experience case study with editable source and observed feedback.",
+      "Show source-to-build evidence with reproducible behavior.",
+      "Provide a runnable slice, a minimal check and a human-readable explanation.",
+      "A portfolio draft with a one-minute review path and a private submission option."
+    ],
+    [
+      13,
+      "Final reviews: Group 1",
+      "13-final-reviews-group-one.md",
+      "Lead a critique based on audience fit, hierarchy and whether the promised value shows up in the demo.",
+      "Group 1 demonstrates the critical journey, one failure and one consequential decision. Group 2 reviews with the same rubric.",
+      "Present the journey and design evidence.",
+      "Present working behavior and a revision.",
+      "Present the run, checks and visible outcome.",
+      "A6 rehearsal or presentation; every student records a review finding."
+    ],
+    [
+      14,
+      "Final reviews: Group 2 and synthesis",
+      "14-final-reviews-synthesis.md",
+      "Name one practice you would reuse and one design assumption you would retire.",
+      "Group 2 uses the identical review standard. Both groups submit their revisions by the same deadline.",
+      "Show how feedback changed the experience.",
+      "Show how evidence changed the implementation.",
+      "Show how a test or review changed the agent behavior or limits.",
+      "A6: final experience, inspectable portfolio and response to feedback."
+    ]
+  ],
+  "assignments": [
+    [
+      "A1",
+      10,
+      "Opportunity and experience brief",
+      "2",
+      "Define an audience, their task and why it matters. Bring forward the Branding & AI strategy work as audience, positioning and evidence rather than a separate report.",
+      "Two credible alternatives, a sourced observation, the uncertainty that matters most, and why your selected framing is worth pursuing."
+    ],
+    [
+      "A2",
+      15,
+      "Experience concepts and design rationale",
+      "4",
+      "Use the visual identity and brand voice exercises inside two distinct concepts for the same experience. Show the critical journey and a recovery state.",
+      "Two comparable concepts, a defensible reason for choosing one, and a quick observation of someone attempting the task before you explain it."
+    ],
+    [
+      "A3",
+      20,
+      "Design system, working slice and midterm defense",
+      "8",
+      "Adapt the Conductor Brief to specify what the human decides, what AI may do, and how a reviewer can inspect the result.",
+      "Inspectable design source, one bounded AI step actually run, a checkpoint with evidence, and a short defense without AI speaking for you."
+    ],
+    [
+      "A4",
+      15,
+      "Orchestration and recovery design",
+      "9",
+      "Reuse site or campaign handoff work to specify who can act, when the system stops, and what language helps a user recover.",
+      "One ordinary run and one real blocked, unknown, or error path; a tool/data boundary; and an approval receipt or verified refusal."
+    ],
+    [
+      "A5",
+      15,
+      "Evaluation and redesign dossier",
+      "11",
+      "Compare two revisions with meaningful checks. Keep usability evidence separate from automation results and generated critique.",
+      "A test that can fail, an observed human task, a before/after revision, privacy and operating assumptions, and what remains unverified."
+    ],
+    [
+      "A6",
+      25,
+      "Final experience and checkable portfolio",
+      "13–14",
+      "Bring the website, narrative, Make It Yours and live pitch exercises together in a portfolio case study and demo.",
+      "Working journey, real bounded AI behavior, failure example, contribution statement, links or reproducible checks, and human rationale. The final audience may be instructor-only."
+    ]
+  ]
+}
