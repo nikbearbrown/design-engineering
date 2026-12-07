@@ -1,29 +1,15 @@
 # 00 · Start here: Use Madison
 
-[All chapters](README.md) · [Next](01-creative-engineer.md)
-
 **TL;DR:** Set up Madison, run a prepared brief, and revise one AI suggestion before starting your own project.
 
-## Nina: Design for Non-Designers
+## Lecture · Nina Harris
+[Design for Non-Designers: open Nina’s HTML deck](../lectures/00-start-here.html). The audience needs a useful revision, not a mysterious label.
 
-**Make an ordinary task legible**
+## In-class lab · Nik Bear
+[Open the live Jung AI demo run sheet](../labs/00-start-here.md). A local evidence card with an exact phrase and a narrower interpretation.
 
-Compare “Empowering AI innovation” with “Find AI tools you can use for class.” Ask a new viewer what they expect to do on each page. Show how changing a label can change who feels invited.
+## Student assignment
+[Open the full assignment](../assignments/00-start-here.md). Run your first evidence check. Practice before Week 1.
 
-## Nik Bear: Madison AI Lab
-
-**Live demo, not slides.** Start with `Madison tutorial write-a-brief`.
-
-Run the supplied North Meadow example aloud. Underline the audience and task in the result, reject a vague promise, and revise it in chat. Then open the sample plan-a-page tutorial and show how a draft differs from an approved design. If Figma write access is available, try the Figma suffix and open the returned artifact; otherwise show the local example.
-
-
-
-## Student Lab Assignment
-
-Set up Madison and run the prepared brief tutorial. Make one human edit; show where it changes the meaning. This is a practice assignment before Week 1.
-
-[Open the full assignment and rubric](../assignments/00-start-here.md).
-
-## Supporting reading
-
-[Madison downloads and tutorials](https://github.com/nikbearbrown/madison). The course lab and assignment take precedence over any old submission instructions in the reading.
+## Reading
+[Madison setup and download](https://github.com/nikbearbrown/madison). The companion reading is preserved separately; follow the course assignment below the lecture and lab, not any old submission instructions in the reading.

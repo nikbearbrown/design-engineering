@@ -4,346 +4,931 @@
       "number": 0,
       "title": "Start here: Use Madison",
       "source": "",
-      "principle": "Make an ordinary task legible",
-      "design": "Compare “Empowering AI innovation” with “Find AI tools you can use for class.” Ask a new viewer what they expect to do on each page. Show how changing a label can change who feels invited.",
-      "command": "tutorial write-a-brief",
-      "demo": "Run the supplied North Meadow example aloud. Underline the audience and task in the result, reject a vague promise, and revise it in chat. Then open the sample plan-a-page tutorial and show how a draft differs from an approved design. If Figma write access is available, try the Figma suffix and open the returned artifact; otherwise show the local example.",
-      "task": "Set up Madison and run the prepared brief tutorial. Make one human edit; show where it changes the meaning. This is a practice assignment before Week 1.",
+      "summary": "Set up Madison, run a prepared brief, and revise one AI suggestion before starting your own project.",
       "routes": [
         "Turn the sample brief into a page sketch.",
         "Translate the sketch into a small clickable path.",
         "Run the workflow with fixture input and record what tools were actually used."
       ],
       "requirements": [
-        "Link or paste a short run excerpt",
-        "Identify the task and audience",
-        "Show one before/after edit with your reasoning",
-        "Record what actually worked, including tool access"
+        "Open Madison and record the supported host or what blocked access.",
+        "Compare a cited phrase with the exact input and identify any mismatch.",
+        "Show a marked before/after and explain the human change.",
+        "Distinguish actual output, prepared example and host permissions."
       ],
-      "quality": "A precise change makes the intended action easier to predict.",
-      "summary": "Set up Madison, run a prepared brief, and revise one AI suggestion before starting your own project."
+      "focus": "An output is not a verdict",
+      "lecture_point": "The audience needs a useful revision, not a mysterious label.",
+      "contrast": [
+        "“You are a Sage.”",
+        "“This line sounds explanatory because it gives a method.”"
+      ],
+      "flow": [
+        "Audience",
+        "Task",
+        "Evidence"
+      ],
+      "question": "Which card helps a writer revise? Which claim should neither card make?",
+      "command": "check-brand-voice",
+      "lab_demo": "Open the two labeled teaching cards and paste the Sage sample. Ask Madison to identify one signal and one limitation. Compare its quote with the input, fix an overclaim and save the edited card.",
+      "demo_output": "A local evidence card with an exact phrase and a narrower interpretation.",
+      "assignment_title": "Run your first evidence check",
+      "work": [
+        "Choose a short piece of fictional or authorized copy; save it before opening Madison.",
+        "Run a voice check and ask for one specific phrase, its interpretation and a limitation.",
+        "Check the quote letter for letter and rewrite one unsupported sentence.",
+        "Submit a one-page before/after note, a brief run excerpt and your explanation of what changed."
+      ],
+      "criteria": [
+        "Checkable setup",
+        "Correct source quote",
+        "Human edit",
+        "Tool and access record"
+      ],
+      "quality": "A narrower, more useful interpretation, not simply nicer wording.",
+      "worked": [
+        "Claim: “You are a Sage” → “The sample uses a method-oriented voice.”",
+        "Exact phrase: “compare each draft against the same evidence.” This is an interpretation of the sample, not the writer."
+      ],
+      "specimens": [
+        [
+          "Score: 0.92",
+          "You are a Sage",
+          "No source shown"
+        ],
+        [
+          "Source: “compare each draft”",
+          "Interpretation: method-oriented",
+          "Action: retain or revise the line"
+        ]
+      ]
     },
     {
       "number": 1,
       "title": "The Creative Engineer",
       "source": "01-creative-engineer.md",
-      "principle": "Make the handoff visible",
-      "design": "Show a working lookup with a confusing front end, then show the same information in a task-first screen. Cover the title on each version and ask which action is still obvious.",
-      "command": "plan-a-page",
-      "demo": "Give Madison a course-resource list and one task: find a suitable education tool. Ask for the smallest useful page. Replace a generic category with a label a first-time user understands. Try the screen from start to next action; point out what is only a mock and what actually responds.",
-      "task": "Prototype the missing side of a handoff in your own project: a screen for a dataset, or a lightweight data step to support a design.",
+      "summary": "Turn a useful capability into something people can try, and show where human and AI work meet.",
       "routes": [
         "Sketch the missing interface or communication.",
         "Wire a small interface to representative data.",
         "Draw the service behavior and expose one end-user state."
       ],
       "requirements": [
-        "State the audience and one action",
-        "Show the original and revised interface or data flow",
-        "Identify what the person and AI each did",
-        "Show a peer walkthrough or repeatable first-step check"
+        "Name one intended audience, their task and first visible action.",
+        "Use comparable before and after states that make the handoff inspectable.",
+        "Record a repeatable first-step test or what a peer actually did.",
+        "Identify human/AI work and show the resulting change or a justified deferral."
       ],
-      "quality": "The revision changes something the audience can actually do, rather than just making it look more finished.",
-      "summary": "Turn a useful capability into something people can try, and show where human and AI work meet."
+      "focus": "Design the handoff",
+      "lecture_point": "The smallest useful interface tells somebody what to do, what happened and what to do next.",
+      "contrast": [
+        "“Sage / 0.81”",
+        "“Why it sounds like Sage → Read the phrase → Revise”"
+      ],
+      "flow": [
+        "Paste",
+        "Inspect",
+        "Revise"
+      ],
+      "question": "If you hid the score, what useful task could still be done?",
+      "command": "plan-a-page",
+      "lab_demo": "Open the fixture with an evidence-only result. Ask Madison for a paste-to-revision path. Sketch it live, replace the score-led headline and run it as a writer. Mark which buttons are mock links and which actions really work.",
+      "demo_output": "A three-state wireframe and one successful first task.",
+      "assignment_title": "Build the smallest useful handoff",
+      "work": [
+        "Choose one useful capability from your project and give it one audience and action.",
+        "Show its current output as the before state. Build an after state that exposes one action and one piece of evidence.",
+        "Ask a peer to attempt the action without a walkthrough. Save what happened and change one thing if necessary.",
+        "Submit two states with arrows, a short walkthrough or runnable link, and a record of what you did versus what AI did."
+      ],
+      "criteria": [
+        "Audience and action",
+        "Before/after handoff",
+        "Peer or first-step check",
+        "Contribution and revision record"
+      ],
+      "quality": "The new handoff genuinely helps the audience act.",
+      "worked": [
+        "Before: Sage / 0.81. After: paste copy → view the phrase and explanation → choose a revision.",
+        "The first screen exposes the evidence link; the handoff to edit is a proposed design, not a shipped feature."
+      ],
+      "specimens": [
+        [
+          "Sparse numeric output",
+          "Sage / 0.81",
+          ""
+        ],
+        [
+          "Draft review",
+          "Source phrase → why it matters",
+          "Review suggested edit"
+        ]
+      ]
     },
     {
       "number": 2,
       "title": "Frame the problem",
       "source": "02-problem-design.md",
-      "principle": "Position for a real audience",
-      "design": "Compare the same resource described to a first-year student and an instructor. Show how the audience changes the promise, proof and next action.",
-      "command": "write-a-brief",
-      "demo": "Feed Madison a short observation and two possible audiences. Ask for two contrasting briefs. Check whether the observation really supports either one, choose the initial audience, and show which claim was downgraded to an assumption.",
-      "task": "Write an opportunity and experience brief with two plausible framings; choose one and explain what could make you change it.",
+      "summary": "Compare two ways to frame a real audience need, then choose one based on evidence rather than a tool you want to build.",
       "routes": [
         "Write an audience and positioning brief.",
         "Storyboard the critical task and smallest functional slice.",
         "Map an input and output to an actual user need."
       ],
       "requirements": [
-        "Name the audience, task and stakes",
-        "Compare two coherent framings",
-        "Link the evidence behind one important assertion and label assumptions",
-        "Record your decision and disconfirming evidence"
+        "State a concrete audience, situation and current alternative.",
+        "Compare two credible scopes with distinct small outcomes.",
+        "Link an observation or source and label assumptions and limits.",
+        "Select a scope and name an observation that would reverse your decision."
       ],
-      "quality": "The chosen positioning is distinctive and grounded, not just a persona or a slogan.",
-      "summary": "Compare two ways to frame a real audience need, then choose one based on evidence rather than a tool you want to build."
+      "focus": "Frame for one audience",
+      "lecture_point": "Audience and task change the promise, not just the greeting.",
+      "contrast": [
+        "“Know your true personality”",
+        "“Help a brand editor see where copy drifts from the brief”"
+      ],
+      "flow": [
+        "Audience",
+        "Moment of need",
+        "Observable outcome"
+      ],
+      "question": "Which promise could a small copy tool support? What evidence is still missing?",
+      "command": "write-a-brief",
+      "lab_demo": "Use the same sample to pitch a team editor versus a portfolio writer. Create two briefs, identify an assumption in each and choose one audience for the first prototype. Cross out the personality claim.",
+      "demo_output": "An evidence-backed one-page brief and a clearly labeled assumption.",
+      "assignment_title": "Write the opportunity brief",
+      "work": [
+        "Interview or observe a consenting peer, or analyze an authorized example; record only what is necessary.",
+        "Draft two scopes for the same problem. For each, name the audience, alternative available today, benefit and smallest useful result.",
+        "Choose one scope after checking the evidence. Write a reversal condition and a short out-of-scope list.",
+        "Submit a one-page brief plus evidence and the rejected alternative. A hypothetical observation must be labeled hypothetical."
+      ],
+      "criteria": [
+        "Audience and problem",
+        "Two plausible scopes",
+        "Evidence and limitations",
+        "Decision and reversal condition"
+      ],
+      "quality": "The positioning is distinctive because it addresses a specific observed need.",
+      "worked": [
+        "First audience: brand editor about to publish a team caption. Alternative: a student polishing a portfolio bio.",
+        "Initial promise: locate copy that drifts from a brief. Reject the promise to identify the person’s personality. Revisit the choice if editors need multi-post analysis before a line review helps."
+      ],
+      "specimens": [
+        [
+          "Anyone looking for insight",
+          "Discover your real personality",
+          "Take a quiz"
+        ],
+        [
+          "Brand editor before publishing",
+          "See which phrases drift from your brief",
+          "Paste a draft caption"
+        ]
+      ]
     },
     {
       "number": 3,
       "title": "Defensible Decisions",
       "source": "03-identity-information-architecture.md",
-      "principle": "Make a choice you can defend",
-      "design": "Put an audience-first navigation next to a tool-first navigation. Ask students to predict where an instructor will click. Separate taste from a usability observation and from an accessibility requirement.",
-      "command": "defend-a-design",
-      "demo": "Open both COE resource layouts. Ask Madison for the strongest case for each, then trace one user path and point to one observed or sourced finding. State your choice in your own words and name the result that would reverse it.",
-      "task": "Develop two credible design directions for one task and submit a decision receipt for your choice.",
+      "summary": "Compare two design directions and explain which you chose, what supports it, and what would change your mind.",
       "routes": [
         "Prototype two navigation or visual directions.",
         "Build one path and annotate the rejected alternative.",
         "Specify the output hierarchy and compare two ways a client could consume it."
       ],
       "requirements": [
-        "Show two comparable versions of the same task",
-        "Label reasons as taste, observation, constraint or evidence",
-        "Name and justify the human choice",
-        "Link the versions and one check or reversal condition"
+        "Show both versions for the same task, audience and input.",
+        "Declare at least two criteria, labeling taste, constraint or supporting evidence.",
+        "Record a peer attempt on both versions and label order and limitations.",
+        "Link the decision, rejected option, evidence and reversal condition."
       ],
-      "quality": "The rationale admits a real tradeoff and defends why it serves this audience.",
-      "summary": "Compare two design directions and explain which you chose, what supports it, and what would change your mind."
+      "focus": "Give your choice a reason",
+      "lecture_point": "Taste is a valid reason when named. Observations and constraints need inspectable support.",
+      "contrast": [
+        "Score first",
+        "Evidence first"
+      ],
+      "flow": [
+        "Compare",
+        "Choose",
+        "Record why"
+      ],
+      "question": "Which layout helps a writer revise a line? What result might change your mind?",
+      "command": "defend-a-design",
+      "lab_demo": "Open both result-card variants in the fixture. Run the same sample through each. Have a viewer identify the evidence without instruction. Ask Madison for the strongest argument for each, then write your own signed choice and reversal condition.",
+      "demo_output": "Two comparable cards, a recorded observation and a defensible choice.",
+      "assignment_title": "Defend one design decision",
+      "work": [
+        "Make two credible alternatives for the same audience, copy and task. Vary the decision you want to compare, not everything at once.",
+        "Set two criteria before comparing; separate taste from external evidence or observed behavior.",
+        "Run the same brief peer task on both alternatives. Note which version went first and do not infer more than the observation supports.",
+        "Submit both versions, a decision receipt with the rejected option, the evidence link and what would change your choice."
+      ],
+      "criteria": [
+        "Comparable alternatives",
+        "Stated criteria",
+        "Observed comparison",
+        "Defensible human decision"
+      ],
+      "quality": "Your rationale names a real tradeoff and earns agreement even from someone who prefers the other version.",
+      "worked": [
+        "Choose evidence first for the first-time writer; retain label first as a candidate for returning editors.",
+        "Use the same Sage text in both cards. Ask the reviewer to point to a phrase before naming the archetype. The choice is provisional until a real viewer tries the task."
+      ],
+      "specimens": [
+        [
+          "SAGE · 0.81 (illustrative)",
+          "Why? View details",
+          "Edit draft"
+        ],
+        [
+          "“compare each draft against the same evidence”",
+          "Method-oriented phrasing · possible Sage signal",
+          "Edit or compare another phrase"
+        ]
+      ]
     },
     {
       "number": 4,
       "title": "Design the interaction",
       "source": "04-interaction-design.md",
-      "principle": "Design the recovery, not just the happy path",
-      "design": "Show a successful search and a zero-result screen. Ask viewers what to do next without explaining the design. Replace a dead end with a useful next action.",
-      "command": "critique-a-design",
-      "demo": "Walk through a clickable resource search. Run a no-result example live; show what the interface says versus what the system actually knows. Have a person attempt recovery before giving instructions. Revise one label or action based on what they did.",
-      "task": "Build one critical interaction and a recovery state. Observe one person attempting the task before coaching them.",
+      "summary": "Build a key interaction and a recovery path, then watch someone try both without coaching.",
       "routes": [
         "Build a clickable journey and observe a peer using it.",
         "Implement the critical path and run click checks plus a human walkthrough.",
         "Build or simulate distinct service states and connect them to a reviewer-facing task path."
       ],
       "requirements": [
-        "Show ordinary and recovery states",
-        "Give a reviewer a repeatable task",
-        "Record what the reviewer actually did",
-        "Make one change tied to the observation"
+        "Show the critical ordinary action from entry to outcome.",
+        "Show a plausible failure, accurate state wording and an actionable route forward.",
+        "Save the uncoached task and observed behavior; separate it from inference.",
+        "Point to the revised state and the observation that prompted it."
       ],
-      "quality": "The recovery language and interaction help a person proceed without guessing.",
-      "summary": "Build a key interaction and a recovery path, then watch someone try both without coaching."
+      "focus": "Make failure navigable",
+      "lecture_point": "A good empty state tells the truth and gives the user a next move.",
+      "contrast": [
+        "“Confused.”",
+        "“Not enough evidence yet. Paste a longer sample or remove the intended label.”"
+      ],
+      "flow": [
+        "Success",
+        "Ambiguous",
+        "Recovery"
+      ],
+      "question": "Where would a first-time writer go after the ambiguous result?",
+      "command": "critique-a-design",
+      "lab_demo": "Open the sparse-copy scenario and start from a normal result. Show the failure, ask Madison to critique the status wording, try the recovery as a first-time user and revise the call to action after a cold peer attempt.",
+      "demo_output": "One normal path and one reachable recovery path, with actual observation separately recorded.",
+      "assignment_title": "Design success and recovery",
+      "work": [
+        "Write one realistic user task and choose a failure caused by missing, contradictory or uncertain input.",
+        "Build or prototype both paths, including what the user sees and can do next. Mark simulated steps.",
+        "Ask a peer to attempt the recovery task without clues; distinguish actions from your interpretation.",
+        "Submit the flow, both states, a short observation and one changed state or justified next change."
+      ],
+      "criteria": [
+        "Normal path",
+        "Recoverable failure",
+        "Uncoached observation",
+        "Evidence-driven revision"
+      ],
+      "quality": "The recovery helps the user proceed without false certainty.",
+      "worked": [
+        "Sparse input: “Better, together.” Result: “Not enough evidence to pick a lead.”",
+        "Recovery: Paste a longer sample. No archetype badge appears on this route. Try the Sage sample afterward and compare."
+      ],
+      "specimens": [
+        [
+          "Result: Confused",
+          "Try again",
+          ""
+        ],
+        [
+          "We need more copy",
+          "There isn’t enough evidence to name a lead",
+          "Paste a longer sample"
+        ]
+      ]
     },
     {
       "number": 5,
       "title": "Design systems you can inspect",
       "source": "05-design-systems.md",
-      "principle": "Build a system people can read",
-      "design": "Compare two cards that look alike but use inconsistent status words. Show a reusable rule for naming a state, plus a recognizable visual hierarchy.",
-      "command": "build-a-brand-guide",
-      "demo": "Use example COE cards to draft a small design-system rule with Madison, then turn one rule into a named component or token. Make one change and trace it in a structured entry and reader-friendly note. Show which part the reviewer should inspect.",
-      "task": "Create a small reusable design system and show how one rule propagates to two instances.",
+      "summary": "Use reusable components and shared rules to keep a design consistent, and make changes easy for people and agents to inspect.",
       "routes": [
         "Make named components, visual rules and a before/after.",
         "Map Figma components or design tokens to implementation.",
         "Define versioned states and write one trace a human can read."
       ],
       "requirements": [
-        "Provide editable or inspectable components and a rule",
-        "Show the same rule in two instances",
-        "Record an actual versioned change",
-        "Produce a human-readable explanation linked to the structured record"
+        "Provide editable or inspectable component source plus its use rules.",
+        "Name the state and show a non-color cue and legible hierarchy.",
+        "Show the same rule applied to two visible instances.",
+        "Record what changed, what did not, and where a reviewer can inspect the source."
       ],
-      "quality": "The system prevents a meaningful inconsistency and makes changes easy to inspect.",
-      "summary": "Use reusable components and shared rules to keep a design consistent, and make changes easy for people and agents to inspect."
+      "focus": "Repeat meaning, not only color",
+      "lecture_point": "A component should express a stable meaning when reused and be understandable without color.",
+      "contrast": [
+        "Two red badges, different meanings",
+        "One named state with a label, icon and use rule"
+      ],
+      "flow": [
+        "Name",
+        "Reuse",
+        "Trace"
+      ],
+      "question": "How would a person identify the state with color removed?",
+      "command": "build-a-brand-guide",
+      "lab_demo": "Compare two result badges, define a token and a readable state label, then apply them to two fixture cards. Change the rule once; show both instances and the version record. Use Figma when available, otherwise use the included HTML design.",
+      "demo_output": "A small reusable component rule and two visible instances before and after a change.",
+      "assignment_title": "Make a small, inspectable design system",
+      "work": [
+        "Inventory repeated elements in one project journey and pick a state or component whose meaning drifts.",
+        "Create a named component and compact rule set for typography, state labeling and color. Include a non-color cue.",
+        "Reuse it twice. Change one rule and record what updated, what did not, and where the rule lives.",
+        "Submit editable source or an inspectable equivalent, two instances, and the change receipt."
+      ],
+      "criteria": [
+        "Reusable source",
+        "Meaning and accessibility",
+        "Two consistent instances",
+        "Versioned change and explanation"
+      ],
+      "quality": "The system makes a consequential inconsistency harder to introduce.",
+      "worked": [
+        "State rule: unknown uses the words “Not enough evidence,” not color alone. Mixed uses both named interpretations.",
+        "Two instances: result badge and review-list status. In the classroom fixture, compare the visible wording and record which version changes after a rule revision."
+      ],
+      "specimens": [
+        [
+          "Badge: red dot = mixed",
+          "Review-list red dot = blocked",
+          "Two meanings, one signal"
+        ],
+        [
+          "◐ Mixed voice",
+          "! Review blocked",
+          "State is explicit; color is supplemental"
+        ]
+      ]
     },
     {
       "number": 6,
       "title": "Context Engineering",
       "source": "06-design-context.md",
-      "principle": "Give the agent only the useful context",
-      "design": "Ask two readers to find one tone rule in a large brand guide. Compare with a small index pointing to the exact decision rule and its source.",
-      "command": "check-brand-voice",
-      "demo": "Run the same short copy task with a broad context dump, then with a concise index and verified source snippet. Compare which guidance each run actually used. Keep the other inputs stable; note if a result is inconclusive.",
-      "task": "Make a small context index and run one comparison with and without curated context.",
+      "summary": "Give an agent a short index to the right rules and verified sources, then test whether focused context improves the result.",
       "routes": [
         "Curate a brand kit and exercise one Figma-based or manual handoff.",
         "Test a Figma MCP handoff where access permits, with a documented alternative.",
         "Build a small context manifest with source scope and missing-source behavior."
       ],
       "requirements": [
-        "Provide a short index and task-specific references",
-        "Identify one verified source and its limits",
-        "Save comparable inputs and actual outputs",
-        "Explain a difference or honestly report no clear difference"
+        "Locate applicable instructions, trusted reference and an exception from a small index.",
+        "Use the same sample and document which settings and context differed.",
+        "Link both actual outputs and compare source use or another declared criterion.",
+        "Explain any limits and recommend which context should load when."
       ],
-      "quality": "The index improves focus without stripping out the evidence needed to check the result.",
-      "summary": "Give an agent a short index to the right rules and verified sources, then test whether focused context improves the result."
+      "focus": "Context is a design choice",
+      "lecture_point": "A short entry point plus precise source links can outperform handing over everything.",
+      "contrast": [
+        "Dump the entire guide",
+        "Index the voice rule, rubric and exact sample"
+      ],
+      "flow": [
+        "Find",
+        "Load",
+        "Verify"
+      ],
+      "question": "Which source should the model open to distinguish Creator from Explorer?",
+      "command": "check-brand-voice",
+      "lab_demo": "Run the same mixed sample twice: first with broad notes, then with a tiny index and exact cue definitions. Read back the cited phrase and show where each answer got its rule. Save both and explain what the comparison can and cannot show.",
+      "demo_output": "Two comparable run records and a small context index.",
+      "assignment_title": "Build and evaluate a context index",
+      "work": [
+        "Pick one repeated task. Write a small entry point specifying where role rules, verified information and exceptions live.",
+        "Freeze the example and model settings you can control. Run with broad context and with your curated package.",
+        "Compare source use, missing context and one output criterion. A tie or inconclusive result is acceptable.",
+        "Submit both inputs and outputs, the index, exact source links or versions, and your recommendation."
+      ],
+      "criteria": [
+        "Small entry and source index",
+        "Comparable run setup",
+        "Traceable observations",
+        "Defensible recommendation"
+      ],
+      "quality": "The index helps retrieve the right evidence without making the task brittle.",
+      "worked": [
+        "Index: audience → Week 2 brief; voice cues → supplied rubric; two-source contrast → explorer-creator fixture.",
+        "Do not infer Creator from wording about novelty unless the text actually signals making. Save both prompts and actual outputs; only call a difference after comparison."
+      ],
+      "specimens": [
+        [
+          "guide.md · all sections",
+          "Campaign archives · 18 folders",
+          "No scoped source pointer"
+        ],
+        [
+          "AGENTS.md → voice.md §2",
+          "Copy fixture → explorer-creator",
+          "Fact source → exact quoted line"
+        ]
+      ]
     },
     {
       "number": 7,
       "title": "Agentic loops and bounded work",
       "source": "07-agentic-systems.md",
-      "principle": "Put human decisions inside the loop",
-      "design": "Map a one-shot “build a site” request beside a sequence with explicit decision points. Ask which changes the audience or the promise and who should decide.",
-      "command": "plan-a-demo",
-      "demo": "Use Madison to plan a single draft-and-review loop for a resource card. Run a bounded draft step, show the returned output, then stop at a human choice. Reject or revise one suggestion live and show how the choice changes the next input.",
-      "task": "Run a small AI-assisted loop on your project. Map observe, decide, act and check; make at least one human checkpoint explicit.",
+      "summary": "Run one bounded AI workflow and show where a person inspects the output, makes a decision, or stops the work.",
       "routes": [
         "Run an AI-assisted copy or critique step inside an approved workflow.",
         "Connect one bounded AI step to a prototype with a review state.",
         "Run an agent against fixtures with an explicit tool allowlist and stop rule."
       ],
       "requirements": [
-        "Show the loop with responsibilities and a stop rule",
-        "Record one real bounded AI step",
-        "Show an explicit human inspection and decision",
-        "Link evidence of how that decision changed the next action"
+        "Document permitted inputs, outputs, owner and a stop condition.",
+        "Record a real bounded step with redacted input and output.",
+        "Show the point where a human inspected the evidence and made a decision.",
+        "Show how that decision changed or stopped the next action."
       ],
-      "quality": "The checkpoint catches something consequential; it is not a rubber stamp.",
-      "summary": "Run one bounded AI workflow and show where a person inspects the output, makes a decision, or stops the work."
+      "focus": "Put judgment in the loop",
+      "lecture_point": "The workflow should stop where a human decision matters, not after the output is already committed.",
+      "contrast": [
+        "One prompt: analyze and publish",
+        "Observe → draft → inspect → approve or stop"
+      ],
+      "flow": [
+        "Observe",
+        "Act",
+        "Inspect"
+      ],
+      "question": "Who can change the public claim? Who should be able to stop it?",
+      "command": "plan-a-demo",
+      "lab_demo": "Run one voice review in Madison, locate an invented or overstated signal if present, and stop before drafting public copy. If the live output is sound, replay the clearly labeled planted overclaim case. Correct the claim in front of the class and make the next prompt use that correction.",
+      "demo_output": "One real bounded run and a human checkpoint, plus a contrast fixture.",
+      "assignment_title": "Conduct a bounded AI loop",
+      "work": [
+        "Choose a single low-stakes task. Write permitted inputs, outputs, stop rule and who owns the decision.",
+        "Diagram the loop and decide where inspection must happen before you run it.",
+        "Run one AI step, preserve its output and show what a human changed, declined or accepted and why.",
+        "Submit a diagram, trace, stop/recovery example and one changed next action."
+      ],
+      "criteria": [
+        "Bounded contract",
+        "Actual step and trace",
+        "Human checkpoint",
+        "Next action justified by evidence"
+      ],
+      "quality": "The checkpoint prevents or corrects a meaningful issue instead of merely acknowledging it.",
+      "worked": [
+        "Input → draft hypothesis → inspect quote → accept narrower language or stop.",
+        "Planted output: “conquer every obstacle” is absent. Human disposition: reject; next input explicitly demands a literal source span."
+      ],
+      "specimens": [
+        [
+          "Analyze copy",
+          "Generate headline",
+          "Publish now"
+        ],
+        [
+          "Draft the reading",
+          "Writer checks source span",
+          "Approve or stop before any release"
+        ]
+      ]
     },
     {
       "number": 8,
       "title": "Midterm defense",
       "source": "08-midterm-defense.md",
-      "principle": "Defend the working slice",
-      "design": "Model a critique that names the user benefit, one visible friction point and a specific next experiment. Compare it with “looks great.”",
-      "command": "defend-a-design",
-      "demo": "Use Madison to generate possible reviewer questions, then close the chat. Demo the ordinary path, show the real AI step and defend a rejected choice yourself. Open one evidence link when a reviewer asks for proof.",
-      "task": "Give a short live midterm defense of a working slice. Bring a clear rationale and show what is functional now.",
+      "summary": "Demonstrate a working slice and defend one consequential design choice with evidence you can open on request.",
       "routes": [
         "Demo the journey and real assisted step.",
         "Demo behavior and the design-to-build connection.",
         "Demo the runner, trace and user-visible outcome."
       ],
       "requirements": [
-        "Show the design source and working journey",
-        "Demonstrate or replay the bounded AI step with evidence",
-        "Defend a consequential choice without AI answering",
-        "Record reviewer feedback and the next check"
+        "Open the working slice and show the audience its critical task.",
+        "Demonstrate or replay the real AI step and label fixtures, limits and unfinished parts.",
+        "Defend one consequential choice and open relevant evidence without consulting AI for the answer.",
+        "Record a reviewer question, your response and the next check."
       ],
-      "quality": "A reviewer understands both why the choice was made and how to verify what you claim works.",
-      "summary": "Demonstrate a working slice and defend one consequential design choice with evidence you can open on request."
+      "focus": "Defend a slice, not a roadmap",
+      "lecture_point": "A strong demo shows working behavior and one decision the builder can defend without help.",
+      "contrast": [
+        "“Soon it will…”",
+        "“Try this input; here is what happens today.”"
+      ],
+      "flow": [
+        "Show",
+        "Defend",
+        "Verify"
+      ],
+      "question": "What does this demo show, and what does it not show?",
+      "command": "defend-a-design",
+      "lab_demo": "Ask Madison to suggest hard reviewer questions. Close the chat, demo the Sage and sparse examples, open the source when asked, and explain why the uncertainty card comes before the rewrite action.",
+      "demo_output": "A midterm demo path, one evidence link and a short rationale recorded in the presenter’s own words.",
+      "assignment_title": "Present and defend a working slice",
+      "work": [
+        "Pick a three-to-five-minute slice and freeze the demo input and environment.",
+        "Rehearse the ordinary path and a boundary case. Label what is prototype-only or fixture-driven.",
+        "Prepare one source, one trace and one decision receipt. Answer a question in your own words without consulting the AI.",
+        "Submit slides only if helpful, plus the working artifact, evidence links and a response to feedback."
+      ],
+      "criteria": [
+        "Working slice",
+        "Reality and limits clear",
+        "Independent rationale",
+        "Reviewer response and next action"
+      ],
+      "quality": "The reviewer knows exactly what to trust and how to confirm it.",
+      "worked": [
+        "Working claim: the teaching card separates copy from its interpretation and permits an exact phrase check.",
+        "Show a supported and a sparse card. Defend not inventing a lead for sparse text; no claim about classifier accuracy."
+      ],
+      "specimens": [
+        [
+          "Classifier accuracy: assumed",
+          "Web version: coming soon",
+          "No result in view"
+        ],
+        [
+          "Case: Better, together.",
+          "Result: not enough evidence",
+          "Open the actual result to see why"
+        ]
+      ]
     },
     {
       "number": 9,
       "title": "Trust and intervention",
       "source": "09-trust-human-intervention.md",
-      "principle": "Write an approval that means something",
-      "design": "Compare “Approve” with a decision screen stating who is approving what, what may happen next and how to decline.",
-      "command": "review-before-launch",
-      "demo": "Use Madison to draft an approval checklist for sending out a resource recommendation, but do not send anything. Run a safe fixture with uncertain eligibility. Show the workflow stopping, the reviewer opening the source, and a recorded decline or request for revision.",
-      "task": "Design a trust boundary and demonstrate both a permitted path and a stop or handoff.",
+      "summary": "Design what happens when an agent must stop, ask permission, or hand off, and show what the reviewer needs to make a decision.",
       "routes": [
         "Design the approval and recovery states and walk through them.",
         "Implement a confirmation and recovery path.",
         "Enforce permission and handoff in a fixture run; expose the result to the user."
       ],
       "requirements": [
-        "Name permitted actions, reviewer and scope",
-        "Show a normal case and a blocked or uncertain case",
-        "Link to the evidence the reviewer needs",
-        "Record the decision and the recovery action"
+        "State who may approve what, in what scope, and which actions remain prohibited.",
+        "Demonstrate one permitted and one stopped, unknown or recovery outcome.",
+        "Show the underlying evidence before the approval control.",
+        "Record the decision, whether any action occurred, and the route for decline or revision."
       ],
-      "quality": "The approval lets a person understand and verify the consequence before acting.",
-      "summary": "Design what happens when an agent must stop, ask permission, or hand off, and show what the reviewer needs to make a decision."
+      "focus": "Make approval an informed choice",
+      "lecture_point": "Approval is only meaningful when the reviewer sees what would happen and can decline.",
+      "contrast": [
+        "Generic “Approve” button",
+        "“Approve this revised caption for review only” + evidence"
+      ],
+      "flow": [
+        "Scope",
+        "Inspect",
+        "Decide"
+      ],
+      "question": "Can the reviewer see exactly what they are authorizing?",
+      "command": "review-before-launch",
+      "lab_demo": "Open a misleading suggested brand claim. Use Madison to draft an approval checklist, inspect the original text and decline the unsupported phrase. Run the contrast with a supported revision and record exactly what is approved; do not publish anything.",
+      "demo_output": "A simulated release gate with a documented human decision and source links.",
+      "assignment_title": "Design an approval and recovery boundary",
+      "work": [
+        "Mark which steps are reversible, which need human approval, and which must remain out of scope.",
+        "Build an approval state giving the reviewer owner, action, scope, evidence and decline or revise options.",
+        "Walk through one permitted input and one blocked or uncertain input. Record outcomes, including when nothing should happen.",
+        "Submit the gate design, two runs, a decision receipt and an explanation of how a disagreement is handled."
+      ],
+      "criteria": [
+        "Scope and owner",
+        "Two contrasting outcomes",
+        "Evidence visible to reviewer",
+        "Decision and recovery record"
+      ],
+      "quality": "A person can make an informed, bounded decision rather than clicking approval blindly.",
+      "worked": [
+        "Request: approve suggested caption for internal review only. Evidence: planted Hero quote absent.",
+        "Decision: decline; return to copy editor to supply an exact phrase. No posting or publishing was requested or simulated as completed."
+      ],
+      "specimens": [
+        [
+          "Approve?",
+          "Button: Yes",
+          "No visible effect or scope"
+        ],
+        [
+          "Approve internal review?",
+          "Visible action: create a draft only",
+          "Inspect the quote · Decline · Revise"
+        ]
+      ]
     },
     {
       "number": 10,
       "title": "Test what can fail",
       "source": "10-evaluation-usability.md",
-      "principle": "Test what could prove you wrong",
-      "design": "Give a peer a real task and stay silent. Compare an observation such as “clicked Student accounts twice” with an inference such as “did not understand eligibility.”",
-      "command": "check-claims",
-      "demo": "Ask Madison to turn a claim into a test card. Use the included simple checker with a good and bad fixture, then run a human task on the interface. Show which test fails and which question only a person can answer.",
-      "task": "Write and run one deterministic and one human qualitative test. Demonstrate a contrasting case that can make a test fail.",
+      "summary": "Write an automated check and a human usability test that can both fail, then use the results to decide what to revise.",
       "routes": [
         "Use a scripted check for a measurable property and run a peer usability task.",
         "Use an automated behavior check plus peer observation.",
         "Test success and refusal/unknown fixtures and check whether a reviewer understands the output."
       ],
       "requirements": [
-        "State the claim, checker and failure condition in advance",
-        "Run a passing and a deliberately failing or contrasting case",
-        "Record human observations separately from interpretation",
-        "Link outcomes and a proposed revision"
+        "State both claims, who checks them and what would count as failure before running.",
+        "Provide positive/negative fixtures, the check and the observed results.",
+        "Run a qualitative task and separate observation from inference.",
+        "Link the test results to a revision or a justified decision to keep the design."
       ],
-      "quality": "The tests could change a decision, rather than just confirming what you hoped to see.",
-      "summary": "Write an automated check and a human usability test that can both fail, then use the results to decide what to revise."
+      "focus": "A test has to be able to disagree",
+      "lecture_point": "Checking that a quote exists does not establish that it supports an interpretation.",
+      "contrast": [
+        "Exact quote ✓",
+        "Exact quote used for the wrong claim ✕"
+      ],
+      "flow": [
+        "Predict",
+        "Run",
+        "Observe"
+      ],
+      "question": "What does the script check that a human does not need to? What still needs a human?",
+      "command": "check-claims",
+      "lab_demo": "Ask Madison to produce a test card, then use the synthetic phrase checker. Walk the matching and planted nonmatching records. Add the harder exact-but-irrelevant contrast and ask a human why it fails the usefulness criterion. Show the difference between source presence and support.",
+      "demo_output": "A reproducible positive and negative test, plus a qualitative reviewer task.",
+      "assignment_title": "Write tests that can fail",
+      "work": [
+        "Choose a consequential claim and define the expected pass and fail conditions before running.",
+        "Construct one positive and one negative case. Run a deterministic check and preserve the exact result; if AI wrote a check, inspect and try it on the negative case.",
+        "Run a qualitative task with a person; give them criteria but no desired answer. Capture behavior separately from your inference.",
+        "Submit test cards, fixtures, outcomes and a revision or rationale for keeping the design."
+      ],
+      "criteria": [
+        "Falsifiable criteria",
+        "Contrasting cases and results",
+        "Separate human check",
+        "Evidence-linked revision"
+      ],
+      "quality": "The checks can invalidate the claim and distinguish machine-verifiable facts from human judgment.",
+      "worked": [
+        "Positive: all the Sage-case phrases are present. Negative: the planted Hero phrase is absent.",
+        "Human contrast: a real exact quote can still be irrelevant to the proposed archetype. Have a reviewer articulate the difference, rather than promoting the script’s pass to a validity claim."
+      ],
+      "specimens": [
+        [
+          "“Quote” field exists",
+          "Green check",
+          "Test never looks inside the input"
+        ],
+        [
+          "Claim: quote is present",
+          "Input lacks “conquer every obstacle”",
+          "FAIL: absent phrase"
+        ]
+      ]
     },
     {
       "number": 11,
       "title": "Privacy, security, observability and interpretability",
       "source": "11-operational-constraints.md",
-      "principle": "Make a failure interpretable",
-      "design": "Show two messages: “Something went wrong” and “We couldn’t verify eligibility.” Ask what each person would do next. Discuss what should stay out of logs.",
-      "command": "write-a-results-report",
-      "demo": "Use a safe missing-source fixture to produce a redacted trace. Ask Madison to summarize it, verify every sentence against the trace, and revise language that confuses “unknown” with “nothing happened.” Show the before/after status and retained evidence.",
-      "task": "Revise your experience after an observed problem. Add one safe trace and a human-readable explanation.",
+      "summary": "Make failures understandable: keep private data out of logs, preserve enough evidence to investigate, and explain what the system could not verify.",
       "routes": [
         "Review an oversharing risk and rewrite the user-facing status.",
         "Inspect a redacted trace and show how UI distinguishes blocked, failed and unknown.",
         "Replay a safe failure fixture and explain the trace without exposing private data."
       ],
       "requirements": [
-        "Identify the concern and limit what gets collected",
-        "Show an appropriately redacted event and status",
-        "Link a before/after change to a real result",
-        "State the remaining limitations and next check"
+        "Show a relevant event trace with sensitive content minimized or redacted.",
+        "Explain the real state and next action without inventing certainty.",
+        "Record a peer’s interpretation and one change that addresses a gap.",
+        "Specify which risk remains and how you would check it next."
       ],
-      "quality": "The revised experience makes an uncertain or failed state clear without exposing private data.",
-      "summary": "Make failures understandable: keep private data out of logs, preserve enough evidence to investigate, and explain what the system could not verify."
+      "focus": "Show what happened without exposing private work",
+      "lecture_point": "A trace records an event; a useful status explains what the person can do with it.",
+      "contrast": [
+        "Log everything",
+        "Record only event, status, rule and evidence reference"
+      ],
+      "flow": [
+        "Record",
+        "Redact",
+        "Explain"
+      ],
+      "question": "What can a reviewer understand from the trace without seeing private copy?",
+      "command": "write-a-results-report",
+      "lab_demo": "Open the sparse-result fixture and a redacted event. Ask Madison to summarize the outcome, then match each sentence to a field. Rewrite “nothing happened” as “review could not determine a lead” and show the next action.",
+      "demo_output": "A redacted trace and a human-readable status for an unresolved result.",
+      "assignment_title": "Document an interpretable failure",
+      "work": [
+        "Choose a safe failure mode and write down what must not enter the log.",
+        "Run the case and save a minimum redacted trace. Differentiate blocked, failed and unknown where applicable.",
+        "Produce an explanation that leads to the next action, and have a peer explain the event back.",
+        "Submit before/after states, the trace, a privacy note and one limitation with a next check."
+      ],
+      "criteria": [
+        "Minimal redacted trace",
+        "Clear state interpretation",
+        "Peer check and revision",
+        "Remaining risk and scope"
+      ],
+      "quality": "A reader can reconstruct enough to act without being given private or irrelevant information.",
+      "worked": [
+        "Trace: CASE=sparse, STATE=unknown, REASON=insufficient evidence, CONTENT=omitted from trace.",
+        "Human display: “We couldn’t determine a lead from that sample. Paste more context.” Do not translate an unknown result as zero concern."
+      ],
+      "specimens": [
+        [
+          "RAW INPUT: full private draft",
+          "status=exception",
+          "No explanation for the user"
+        ],
+        [
+          "state=unknown · reason=insufficient",
+          "Original private copy omitted",
+          "Next step: provide a fuller sample"
+        ]
+      ]
     },
     {
       "number": 12,
       "title": "Build a checkable portfolio",
       "source": "12-delivery-professional-evidence.md",
-      "principle": "Make a portfolio claim checkable",
-      "design": "Compare “I built an AI tool” with a specific outcome next to its rationale, run and evidence. Ask a classmate to locate the proof without prompting.",
-      "command": "check-claims",
-      "demo": "Put a sample project’s broad claim through Madison. Open every cited source and distinguish existence from support. Replace one unsupported sentence. Walk a reviewer through a decision receipt and a second source or independently repeatable check.",
-      "task": "Draft a portfolio case study for the project or job audience. Make your thinking and verification straightforward.",
+      "summary": "Build a portfolio case study that shows what you did, what AI did, why you made your choices, and how someone can check your claims.",
       "routes": [
         "Create a brand or experience case study with editable source and observed feedback.",
         "Show source-to-build evidence with reproducible behavior.",
         "Provide a runnable slice, a minimal check and a human-readable explanation."
       ],
       "requirements": [
-        "State a concrete project claim and link supporting evidence",
-        "Distinguish your work, AI work and teammate work",
-        "Include one consequential rationale and an independent check or corroboration",
-        "Have a reviewer try the one-minute proof path"
+        "State two concrete claims and open supporting evidence for each.",
+        "Show what you, other people and AI contributed; include one owned rationale.",
+        "Provide independent corroboration or enough detail to rerun a check.",
+        "Show that a reviewer tried the proof path and what you changed in response."
       ],
-      "quality": "A reader can evaluate the claim without trusting a polished screenshot or having to hunt for what you did.",
-      "summary": "Build a portfolio case study that shows what you did, what AI did, why you made your choices, and how someone can check your claims."
+      "focus": "Make a portfolio claim easy to check",
+      "lecture_point": "The portfolio maker, not the reviewer, is responsible for making the evidence easy to find.",
+      "contrast": [
+        "“Built an AI brand tool”",
+        "“Designed the uncertainty state; here are the decision, run and changed screen”"
+      ],
+      "flow": [
+        "Claim",
+        "Evidence",
+        "Limits"
+      ],
+      "question": "Could a hiring manager or an agent find the proof in a minute?",
+      "command": "check-claims",
+      "lab_demo": "Put a broad Jung AI case-study claim through Madison and open each cited source. Replace overclaimed scoring accuracy with a specific verified behavior. Add an authorship note and a link to an independent check.",
+      "demo_output": "A draft case study with a short proof path and transparent contributions.",
+      "assignment_title": "Build a checkable portfolio case study",
+      "work": [
+        "Pick two important claims about your work. For each, link the decision, artifact and proof. Where independent evidence exists, link it; otherwise describe a repeatable check.",
+        "Separate your contributions from teammates, AI assistance and historical sources. State what the evidence cannot prove.",
+        "Ask a reviewer to find the proof without a guided tour. Fix the broken, ambiguous or slow path.",
+        "Submit the case study, evidence index and a brief record of reviewer findings. Private instructor-only submission is allowed."
+      ],
+      "criteria": [
+        "Specific claims and evidence",
+        "Transparent contributions",
+        "Independent proof or reproducible check",
+        "Reviewer usability and revision"
+      ],
+      "quality": "The reviewer can verify meaningful judgment without sleuthing or relying on polish.",
+      "worked": [
+        "Replace “I built a reliable archetype classifier” with “I built an inspectable teaching card that checks whether cited phrases occur.”",
+        "Proof path: open the fixture, choose the planted case, click Check quoted phrases. This does not verify the interpretation or scoring accuracy."
+      ],
+      "specimens": [
+        [
+          "AI BRAND TOOL",
+          "A polished screenshot",
+          "No decision or checks linked"
+        ],
+        [
+          "I designed and checked the uncertainty state",
+          "Open before/after and run the contrast",
+          "AI drafted options; I chose and verified"
+        ]
+      ]
     },
     {
       "number": 13,
       "title": "Final reviews: Group 1",
       "source": "13-final-reviews-group-one.md",
-      "principle": "Review the evidence, not the performance",
-      "design": "Show one concise demo that proves a result and one attractive demo that claims more than it establishes. Practice writing a fair critique.",
-      "command": "plan-a-demo",
-      "demo": "Use Madison to draft a short demo order, then rehearse live on the working example: audience, critical journey, failure, evidence and decision. Compare the script with actual behavior and cut any claim that was not demonstrated.",
-      "task": "Group 1 presents; Group 2 prepares and reviews. Everyone submits an evidence-linked critique and a revision decision.",
+      "summary": "Group 1 demos working projects and failure cases; everyone gives evidence-based feedback and identifies a revision.",
       "routes": [
         "Present the journey and design evidence.",
         "Present working behavior and a revision.",
         "Present the run, checks and visible outcome."
       ],
       "requirements": [
-        "Submit a demo or rehearsal that shows success and failure",
-        "Link one claim to a check",
-        "Give a specific, respectful peer critique",
-        "Record a revision you will make or defend not making"
+        "Show a real outcome tied to one claim without conflating a mock and a run.",
+        "Show the contrasting failure or limitation and open evidence.",
+        "Provide a prioritized observation to a peer and say how to test improvement.",
+        "Respond with a revision decision or defensible reason to defer it."
       ],
-      "quality": "The feedback and planned revision address the most consequential issue, not just polish.",
-      "summary": "Group 1 demos working projects and failure cases; everyone gives evidence-based feedback and identifies a revision."
+      "focus": "Critique the claim that matters",
+      "lecture_point": "A strong critique names what failed for the audience and what would show improvement.",
+      "contrast": [
+        "“Try adding more animations”",
+        "“A first-time writer misses the evidence link; move it and retest”"
+      ],
+      "flow": [
+        "Observe",
+        "Prioritize",
+        "Request proof"
+      ],
+      "question": "Which finding, if fixed, would make the biggest difference to a first-time user?",
+      "command": "plan-a-demo",
+      "lab_demo": "Use Madison to order the Jung AI demo, then rehearse off the actual fixture. Compare the script with the real behavior, cut an unsupported claim and write a one-sentence critique connected to a next check.",
+      "demo_output": "An evidence-bounded demo and one actionable critique with a proposed check.",
+      "assignment_title": "Present or rehearse and review",
+      "work": [
+        "Group 1 presents; Group 2 rehearses. Both groups use one critical user task and one visible failure path.",
+        "Demonstrate one rationale and open proof. Review a peer’s comparable case using the same criteria regardless of route.",
+        "Write one prioritized finding. For your own work, explain what you will change or defend not changing.",
+        "Submit your demo or rehearsal evidence, the critique you gave, and the revision or justified deferral."
+      ],
+      "criteria": [
+        "Demonstrated claim",
+        "Failure and trace",
+        "Useful peer critique",
+        "Revision decision"
+      ],
+      "quality": "The critique targets a consequence and suggests a feasible way to check the change.",
+      "worked": [
+        "Demo order: paste a sample → show cited phrases → switch to an ambiguous case → open the check.",
+        "Example critique: evidence exists but is hard to find on the label-first screen. Put it first and ask a fresh viewer to locate it before reading the label."
+      ],
+      "specimens": [
+        [
+          "Looks great",
+          "Add more motion",
+          "No effect stated"
+        ],
+        [
+          "A cold reviewer missed the source link",
+          "Move it above the score",
+          "Retest on the same task with a fresh viewer"
+        ]
+      ]
     },
     {
       "number": 14,
       "title": "Final reviews: Group 2 and synthesis",
       "source": "14-final-reviews-synthesis.md",
-      "principle": "Ship and sign off",
-      "design": "Show how one specific critique led to a revision. Distinguish a reasonable disagreement from skipping a required check.",
-      "command": "review-before-launch",
-      "demo": "Ask Madison to compare the release checklist with the actual files. Open the final evidence and repeat one check. Show how a person records sign-off and labels a known limitation instead of treating the agent verdict as approval.",
-      "task": "Group 2 presents; both groups hand in the same final evidence package by the same deadline. Public posting is optional.",
+      "summary": "Group 2 demos with the same criteria; both groups submit revised work, evidence, and a record of human sign-off.",
       "routes": [
         "Show how feedback changed the experience.",
         "Show how evidence changed the implementation.",
         "Show how a test or review changed the agent behavior or limits."
       ],
       "requirements": [
-        "Provide a working experience and a final demonstration",
-        "Link a user check, a failure case and the revised artifact",
-        "Submit an individual contribution and rationale with named human sign-off",
-        "Provide a checkable portfolio case study and close the feedback loop"
+        "Provide a runnable or reviewer-accessible experience and a working demonstration.",
+        "Show check results for a successful and boundary case plus a revision supported by feedback.",
+        "Identify individual contributions and record who signed off, when and for what scope.",
+        "Open a portfolio evidence path with reproducible proof, limitations and reviewer access."
       ],
-      "quality": "The work is useful and well judged, the evidence independently inspectable, and the iteration materially improves the experience.",
-      "summary": "Group 2 demos with the same criteria; both groups submit revised work, evidence, and a record of human sign-off."
+      "focus": "Sign what you can stand behind",
+      "lecture_point": "Submission is a human authorization: name what was tested and what remains open.",
+      "contrast": [
+        "“AI said ready”",
+        "“I approve this scope, with these checks and this known limitation”"
+      ],
+      "flow": [
+        "Recheck",
+        "Sign",
+        "Share"
+      ],
+      "question": "What is the smallest claim you can responsibly ship today?",
+      "command": "review-before-launch",
+      "lab_demo": "Use Madison to compare the Jung AI demo to acceptance criteria. Run the contrasting fixture again, open the proof, and record a human sign-off for the classroom slice only. Explicitly leave external deployment and scoring validity out of scope.",
+      "demo_output": "A reviewable release checklist with a signed limited claim and replayable evidence.",
+      "assignment_title": "Release and defend your final experience",
+      "work": [
+        "Group 2 presents; both groups submit the same package on the same course deadline. Freeze the final artifact and retest a consequential behavior.",
+        "Show one successful task and one boundary case. Link what changed because of feedback and what you deliberately kept.",
+        "Submit a checkable portfolio, a named sign-off with scope, and an individual contribution record. Be prepared to explain a choice without AI.",
+        "Provide a reviewer entry point, short reproduction instructions, test results, known limits and a route to private review if needed."
+      ],
+      "criteria": [
+        "Working release and demo",
+        "Repeatable checks and revision",
+        "Contribution and human sign-off",
+        "Verifiable portfolio package"
+      ],
+      "quality": "The project is useful, thoughtfully revised, and independently inspectable from claim to evidence.",
+      "worked": [
+        "Example sign-off: approved for a classroom walkthrough of prepared copy-evidence examples only.",
+        "Before signing, rerun the planted and Sage cases. Exclude production deployment and classifier accuracy. Note what external corroboration would be needed for either claim."
+      ],
+      "specimens": [
+        [
+          "Ready to ship",
+          "AI says it passes",
+          "No owner or scope"
+        ],
+        [
+          "Approved by presenter for classroom use",
+          "Passing and planted-failure cases replayed",
+          "Open: production deployment and validation"
+        ]
+      ]
     }
   ]
 }

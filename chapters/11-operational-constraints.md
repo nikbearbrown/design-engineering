@@ -1,29 +1,15 @@
 # 11 · Privacy, security, observability and interpretability
 
-[Previous](10-evaluation-usability.md) · [All chapters](README.md) · [Next](12-delivery-professional-evidence.md)
-
 **TL;DR:** Make failures understandable: keep private data out of logs, preserve enough evidence to investigate, and explain what the system could not verify.
 
-## Nina: Design for Non-Designers
+## Lecture · Nina Harris
+[Design for Non-Designers: open Nina’s HTML deck](../lectures/11-operational-constraints.html). A trace records an event; a useful status explains what the person can do with it.
 
-**Make a failure interpretable**
+## In-class lab · Nik Bear
+[Open the live Jung AI demo run sheet](../labs/11-operational-constraints.md). A redacted trace and a human-readable status for an unresolved result.
 
-Show two messages: “Something went wrong” and “We couldn’t verify eligibility.” Ask what each person would do next. Discuss what should stay out of logs.
+## Student assignment
+[Open the full assignment](../assignments/11-operational-constraints.md). Document an interpretable failure. One week after the lab, with the date confirmed in Canvas.
 
-## Nik Bear: Madison AI Lab
-
-**Live demo, not slides.** Start with `Madison write-a-results-report`.
-
-Use a safe missing-source fixture to produce a redacted trace. Ask Madison to summarize it, verify every sentence against the trace, and revise language that confuses “unknown” with “nothing happened.” Show the before/after status and retained evidence.
-
-
-
-## Student Lab Assignment
-
-Revise your experience after an observed problem. Add one safe trace and a human-readable explanation.
-
-[Open the full assignment and rubric](../assignments/11-operational-constraints.md).
-
-## Supporting reading
-
-[Copied book chapter](source/11-operational-constraints.md). The course lab and assignment take precedence over any old submission instructions in the reading.
+## Reading
+[Companion book reading](source/11-operational-constraints.md). The companion reading is preserved separately; follow the course assignment below the lecture and lab, not any old submission instructions in the reading.

@@ -1,6 +1,6 @@
 # Chapters
 
-Each chapter starts with Nina’s lesson, continues with Nik Bear’s live Madison demo, and ends with the related student lab. The adapted course chapters can change independently of the [copied source chapters](source/README.md).
+The reading and TL;DR. Each chapter links Nina’s lecture, Nik Bear’s live lab and the student assignment. [Copied book source](source/README.md).
 
 - [00 · Start here: Use Madison](00-start-here.md): Set up Madison, run a prepared brief, and revise one AI suggestion before starting your own project.
 - [01 · The Creative Engineer](01-creative-engineer.md): Turn a useful capability into something people can try, and show where human and AI work meet.

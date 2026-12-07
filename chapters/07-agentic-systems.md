@@ -1,29 +1,15 @@
 # 07 · Agentic loops and bounded work
 
-[Previous](06-design-context.md) · [All chapters](README.md) · [Next](08-midterm-defense.md)
-
 **TL;DR:** Run one bounded AI workflow and show where a person inspects the output, makes a decision, or stops the work.
 
-## Nina: Design for Non-Designers
+## Lecture · Nina Harris
+[Design for Non-Designers: open Nina’s HTML deck](../lectures/07-agentic-systems.html). The workflow should stop where a human decision matters, not after the output is already committed.
 
-**Put human decisions inside the loop**
+## In-class lab · Nik Bear
+[Open the live Jung AI demo run sheet](../labs/07-agentic-systems.md). One real bounded run and a human checkpoint, plus a contrast fixture.
 
-Map a one-shot “build a site” request beside a sequence with explicit decision points. Ask which changes the audience or the promise and who should decide.
+## Student assignment
+[Open the full assignment](../assignments/07-agentic-systems.md). Conduct a bounded AI loop. One week after the lab, with the date confirmed in Canvas.
 
-## Nik Bear: Madison AI Lab
-
-**Live demo, not slides.** Start with `Madison plan-a-demo`.
-
-Use Madison to plan a single draft-and-review loop for a resource card. Run a bounded draft step, show the returned output, then stop at a human choice. Reject or revise one suggestion live and show how the choice changes the next input.
-
-
-
-## Student Lab Assignment
-
-Run a small AI-assisted loop on your project. Map observe, decide, act and check; make at least one human checkpoint explicit.
-
-[Open the full assignment and rubric](../assignments/07-agentic-systems.md).
-
-## Supporting reading
-
-[Copied book chapter](source/07-agentic-systems.md). The course lab and assignment take precedence over any old submission instructions in the reading.
+## Reading
+[Companion book reading](source/07-agentic-systems.md). The companion reading is preserved separately; follow the course assignment below the lecture and lab, not any old submission instructions in the reading.

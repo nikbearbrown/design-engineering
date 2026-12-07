@@ -1,29 +1,15 @@
 # 13 · Final reviews: Group 1
 
-[Previous](12-delivery-professional-evidence.md) · [All chapters](README.md) · [Next](14-final-reviews-synthesis.md)
-
 **TL;DR:** Group 1 demos working projects and failure cases; everyone gives evidence-based feedback and identifies a revision.
 
-## Nina: Design for Non-Designers
+## Lecture · Nina Harris
+[Design for Non-Designers: open Nina’s HTML deck](../lectures/13-final-reviews-group-one.html). A strong critique names what failed for the audience and what would show improvement.
 
-**Review the evidence, not the performance**
+## In-class lab · Nik Bear
+[Open the live Jung AI demo run sheet](../labs/13-final-reviews-group-one.md). An evidence-bounded demo and one actionable critique with a proposed check.
 
-Show one concise demo that proves a result and one attractive demo that claims more than it establishes. Practice writing a fair critique.
+## Student assignment
+[Open the full assignment](../assignments/13-final-reviews-group-one.md). Present or rehearse and review. One week after the lab, with the date confirmed in Canvas.
 
-## Nik Bear: Madison AI Lab
-
-**Live demo, not slides.** Start with `Madison plan-a-demo`.
-
-Use Madison to draft a short demo order, then rehearse live on the working example: audience, critical journey, failure, evidence and decision. Compare the script with actual behavior and cut any claim that was not demonstrated.
-
-
-
-## Student Lab Assignment
-
-Group 1 presents; Group 2 prepares and reviews. Everyone submits an evidence-linked critique and a revision decision.
-
-[Open the full assignment and rubric](../assignments/13-final-reviews-group-one.md).
-
-## Supporting reading
-
-[Copied book chapter](source/13-final-reviews-group-one.md). The course lab and assignment take precedence over any old submission instructions in the reading.
+## Reading
+[Companion book reading](source/13-final-reviews-group-one.md). The companion reading is preserved separately; follow the course assignment below the lecture and lab, not any old submission instructions in the reading.

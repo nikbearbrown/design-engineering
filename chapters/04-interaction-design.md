@@ -1,29 +1,15 @@
 # 04 · Design the interaction
 
-[Previous](03-identity-information-architecture.md) · [All chapters](README.md) · [Next](05-design-systems.md)
-
 **TL;DR:** Build a key interaction and a recovery path, then watch someone try both without coaching.
 
-## Nina: Design for Non-Designers
+## Lecture · Nina Harris
+[Design for Non-Designers: open Nina’s HTML deck](../lectures/04-interaction-design.html). A good empty state tells the truth and gives the user a next move.
 
-**Design the recovery, not just the happy path**
+## In-class lab · Nik Bear
+[Open the live Jung AI demo run sheet](../labs/04-interaction-design.md). One normal path and one reachable recovery path, with actual observation separately recorded.
 
-Show a successful search and a zero-result screen. Ask viewers what to do next without explaining the design. Replace a dead end with a useful next action.
+## Student assignment
+[Open the full assignment](../assignments/04-interaction-design.md). Design success and recovery. One week after the lab, with the date confirmed in Canvas.
 
-## Nik Bear: Madison AI Lab
-
-**Live demo, not slides.** Start with `Madison critique-a-design`.
-
-Walk through a clickable resource search. Run a no-result example live; show what the interface says versus what the system actually knows. Have a person attempt recovery before giving instructions. Revise one label or action based on what they did.
-
-
-
-## Student Lab Assignment
-
-Build one critical interaction and a recovery state. Observe one person attempting the task before coaching them.
-
-[Open the full assignment and rubric](../assignments/04-interaction-design.md).
-
-## Supporting reading
-
-[Copied book chapter](source/04-interaction-design.md). The course lab and assignment take precedence over any old submission instructions in the reading.
+## Reading
+[Companion book reading](source/04-interaction-design.md). The companion reading is preserved separately; follow the course assignment below the lecture and lab, not any old submission instructions in the reading.

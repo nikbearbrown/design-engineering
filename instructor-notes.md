@@ -1,30 +1,27 @@
 # Instructor notes
 
-## The three-part chapter
+## Three different teaching artifacts
 
-1. **Nina: Design for Non-Designers.** Start with two visible versions. Ask what a new viewer understands and which decision matters. Teach audience, positioning, voice, identity and interaction as practical design choices, not a separate branding block.
-2. **Nik Bear: Madison AI Lab.** Open the actual files or assistant. Give the tool a bounded task, show the output, inspect it, and change or reject something. Show the concrete student deliverable at the end. This is a live demonstration, not a slide presentation or a simulated result passed off as a run. For a code or human check, use the appropriate tool beside Madison rather than asking Madison to claim the check passed.
-3. **Student Lab Assignment.** Assign the matching weekly lab. The routes can change week to week; evidence expectations cannot. Where Figma write access is not available, give an honest local alternative. Every graded week uses the 80/20 rubric.
+1. **Nina Harris, Design for Non-Designers:** animated HTML lecture; open with the concept, compare two designs, pause for prediction, reveal the relevant detail, and do a quick critique. The deck does not replace the demo.
+2. **Nik Bear, in-class lab:** work on one project, Jung AI, throughout the semester. Madison is the toolkit used to plan, create, audit and revise it. A simplified, pre-worked example teaches the same method as the upcoming assignment. Open the files, run the tool if available, show actual outputs, and make the human choice visible.
+3. **Student assignment:** students apply the method to their own project or an approved variant over the following week. It is not a copy of the instructor’s demo. Four core criteria total 80; the separate 20-point relative score recognizes judgment and craft. Chapter 0 is practice.
 
-## How the old assignments carry over
+## Source models inspected
 
-The source is the Fall 2026 Branding & AI Canvas export. Its syllabus gave 80% to completion and requirements and 20% to creative quality, strategic thinking, and craft. This course uses the same split within every week; the relative points are moderated by the quality of work on the same lab, not a forced curve.
+- CSYE 7270, *Animation: principles and character animation*: Northeastern red, black, white and Lato, slide controls, progressive entry and notes.
+- INFO 7375, *Prompt contracts and evaluation*: the same visual system with staged animated explanations and deliberate pauses. The new decks use the same palette and typography with local, lightweight viewer code, click reveals and reduced-motion support.
+- The Fall 2026 **Branding & AI Canvas export**: Assignment 5’s applied brief and scope, Assignment 8’s phased visual/wireframe instructions and rubric, Assignment 9’s checkable hand-in and comparative quality anchors, and the portfolio/narrative assignments. Adapted structure only. Dates, late policies and student material were not copied.
+- The [Jung AI repo](https://github.com/nikbearbrown/jung-ai): project goal, status labels and evidence from copy. This course’s offline fixtures and proposed weekly implementation steps are independent of the reference project; no writes go to the reference repo.
 
-| Actual prior assignment | Where it lives now |
+## Legacy assignment crosswalk
+
+| Prior Branding & AI work | Where students practice it here |
 | --- | --- |
-| A1: Course Introduction & Foundation Setup | Chapter 0 Madison onboarding |
-| A2: Plan Your Madison Project Like a Pro | Week 2 project framing, scope, and audience |
-| A3: Build Your Data Pipeline; A4: Scale Your Thing & Add Intelligence | Weeks 6–7 context and bounded real execution; a full pipeline is an optional engineering extension |
-| A5: The Conductor Brief | Weeks 7, 9: workflow, explicit stop, human checkpoint |
-| A6A: Wrap Your Tool; A6B: Build the Recipe | Weeks 4, 7, 9: journey, workflow, failure and recovery |
-| A7: Personal/Startup Brand Strategy & Madison Tool Naming | Weeks 2–3: positioning, alternatives, defensible naming; no mandatory legacy archetype or tool naming |
-| A8: Visual Identity & Website Wireframes | Weeks 3–5: design alternatives, interaction and reusable rules |
-| A9: Brand-Aligned Digital Presence | Weeks 4 and 12: usable experience and case study |
-| A10: Brand Storytelling on Your Own Platform; A11: Make It Yours | Week 12 evidence-backed story and Weeks 13–14 final demo |
-| Midterm: Present Your Madison Framework; Final Exam: Brand Portfolio Presentation | Week 8 and Weeks 13–14 live defenses; no separate additional exam weight assumed |
+| Foundation setup and project planning | Start here; audience, problem and scope in Weeks 1–2 |
+| Pipeline, scale and adding intelligence | Small checkable inputs and bounded AI steps in Weeks 6–7 |
+| Conductor Brief; wrap the tool; build the recipe | Contract, human checkpoint and recovery in Weeks 7 and 9 |
+| Brand strategy, visual identity and wireframes | Weeks 2–5: positioning, alternatives, interaction and reusable rules |
+| Brand-aligned digital presence; storytelling; Make It Yours | Weeks 4, 12–14: usable journey, case study and final release |
+| Midterm pitch and final portfolio | Week 8 and Weeks 13–14; no additional exam weight assumed |
 
-The six original Design Engineering checkpoints are now an instructor planning crosswalk, not additional graded submissions: A1 → Week 2, A2 → Weeks 3–4, A3 → Week 8, A4 → Week 9, A5 → Weeks 10–11, A6 → Weeks 12–14. Confirm the term-level weights before publishing.
-
-## Demonstration thread
-
-Use an illustrative [COE AI resource finder](fixtures/coe-resource-demo.md). The same audience task recurs from initial framing to final proof. Work on a teaching copy, never the live committee site. Verify account access separately, and label hypothetical content. Students may pick their own projects and can submit privately.
+Confirm term dates, assignment categories and weights before Canvas publication. Group 1 and Group 2 have the same final evidence criteria and deadline. Do not require public deployment, public social posts, or tools students cannot access.

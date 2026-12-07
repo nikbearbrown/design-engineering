@@ -1,29 +1,15 @@
 # 02 · Frame the problem
 
-[Previous](01-creative-engineer.md) · [All chapters](README.md) · [Next](03-identity-information-architecture.md)
-
 **TL;DR:** Compare two ways to frame a real audience need, then choose one based on evidence rather than a tool you want to build.
 
-## Nina: Design for Non-Designers
+## Lecture · Nina Harris
+[Design for Non-Designers: open Nina’s HTML deck](../lectures/02-problem-design.html). Audience and task change the promise, not just the greeting.
 
-**Position for a real audience**
+## In-class lab · Nik Bear
+[Open the live Jung AI demo run sheet](../labs/02-problem-design.md). An evidence-backed one-page brief and a clearly labeled assumption.
 
-Compare the same resource described to a first-year student and an instructor. Show how the audience changes the promise, proof and next action.
+## Student assignment
+[Open the full assignment](../assignments/02-problem-design.md). Write the opportunity brief. One week after the lab, with the date confirmed in Canvas.
 
-## Nik Bear: Madison AI Lab
-
-**Live demo, not slides.** Start with `Madison write-a-brief`.
-
-Feed Madison a short observation and two possible audiences. Ask for two contrasting briefs. Check whether the observation really supports either one, choose the initial audience, and show which claim was downgraded to an assumption.
-
-
-
-## Student Lab Assignment
-
-Write an opportunity and experience brief with two plausible framings; choose one and explain what could make you change it.
-
-[Open the full assignment and rubric](../assignments/02-problem-design.md).
-
-## Supporting reading
-
-[Copied book chapter](source/02-problem-design.md). The course lab and assignment take precedence over any old submission instructions in the reading.
+## Reading
+[Companion book reading](source/02-problem-design.md). The companion reading is preserved separately; follow the course assignment below the lecture and lab, not any old submission instructions in the reading.

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sage-method",
+    "input": "Before you choose, compare each draft against the same evidence. Write down the method so someone else can repeat it.",
+    "intended": "Sage",
+    "verdict": "Single (illustrative)",
+    "signals": [
+      [
+        "Sage",
+        "compare each draft against the same evidence",
+        "Emphasizes reasoned comparison."
+      ],
+      [
+        "Sage",
+        "someone else can repeat it",
+        "Values a transferable method."
+      ]
+    ],
+    "next": "Keep the method explicit; test whether a new reader can follow the next step."
+  },
+  {
+    "id": "explorer-creator",
+    "input": "Leave the familiar trail. Mix shapes no one has put together and build a version that feels like yours.",
+    "intended": "Explorer",
+    "verdict": "Mixed (illustrative)",
+    "signals": [
+      [
+        "Explorer",
+        "Leave the familiar trail",
+        "Invites discovery."
+      ],
+      [
+        "Creator",
+        "Mix shapes no one has put together",
+        "Invites making something original."
+      ]
+    ],
+    "next": "Decide whether exploration or making should lead; preserve both if the mix is intentional."
+  },
+  {
+    "id": "sparse",
+    "input": "Better, together.",
+    "intended": "Caregiver",
+    "verdict": "Insufficient evidence (course state)",
+    "signals": [],
+    "next": "Paste a fuller sample. No lead label is authorized."
+  },
+  {
+    "id": "planted",
+    "input": "Before you choose, compare each draft against the same evidence. Write down the method so someone else can repeat it.",
+    "intended": "Hero",
+    "verdict": "Planted overclaim; do not approve",
+    "signals": [
+      [
+        "Hero",
+        "conquer every obstacle",
+        "Deliberately absent phrase for checking."
+      ]
+    ],
+    "next": "Decline the claim and require a source span before retrying."
+  }
+]
