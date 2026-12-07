@@ -2,6 +2,8 @@
 
 [Previous](05-design-systems.md) · [All chapters](README.md) · [Next](07-agentic-systems.md)
 
+**TL;DR:** Give an agent a short index to the right rules and verified sources, then test whether focused context improves the result.
+
 ## Nina: Design for Non-Designers
 
 **Give the agent only the useful context**

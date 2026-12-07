@@ -2,6 +2,8 @@
 
 [Previous](04-interaction-design.md) · [All chapters](README.md) · [Next](06-design-context.md)
 
+**TL;DR:** Use reusable components and shared rules to keep a design consistent, and make changes easy for people and agents to inspect.
+
 ## Nina: Design for Non-Designers
 
 **Build a system people can read**

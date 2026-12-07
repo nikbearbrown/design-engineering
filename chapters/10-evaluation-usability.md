@@ -2,6 +2,8 @@
 
 [Previous](09-trust-human-intervention.md) · [All chapters](README.md) · [Next](11-operational-constraints.md)
 
+**TL;DR:** Write an automated check and a human usability test that can both fail, then use the results to decide what to revise.
+
 ## Nina: Design for Non-Designers
 
 **Test what could prove you wrong**

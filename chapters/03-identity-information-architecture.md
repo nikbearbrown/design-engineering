@@ -2,6 +2,8 @@
 
 [Previous](02-problem-design.md) · [All chapters](README.md) · [Next](04-interaction-design.md)
 
+**TL;DR:** Compare two design directions and explain which you chose, what supports it, and what would change your mind.
+
 ## Nina: Design for Non-Designers
 
 **Make a choice you can defend**

@@ -2,6 +2,8 @@
 
 [Previous](11-operational-constraints.md) · [All chapters](README.md) · [Next](13-final-reviews-group-one.md)
 
+**TL;DR:** Build a portfolio case study that shows what you did, what AI did, why you made your choices, and how someone can check your claims.
+
 ## Nina: Design for Non-Designers
 
 **Make a portfolio claim checkable**

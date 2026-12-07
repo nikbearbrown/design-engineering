@@ -2,6 +2,8 @@
 
 [Previous](06-design-context.md) · [All chapters](README.md) · [Next](08-midterm-defense.md)
 
+**TL;DR:** Run one bounded AI workflow and show where a person inspects the output, makes a decision, or stops the work.
+
 ## Nina: Design for Non-Designers
 
 **Put human decisions inside the loop**

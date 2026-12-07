@@ -20,7 +20,8 @@
         "Show one before/after edit with your reasoning",
         "Record what actually worked, including tool access"
       ],
-      "quality": "A precise change makes the intended action easier to predict."
+      "quality": "A precise change makes the intended action easier to predict.",
+      "summary": "Set up Madison, run a prepared brief, and revise one AI suggestion before starting your own project."
     },
     {
       "number": 1,
@@ -42,7 +43,8 @@
         "Identify what the person and AI each did",
         "Show a peer walkthrough or repeatable first-step check"
       ],
-      "quality": "The revision changes something the audience can actually do, rather than just making it look more finished."
+      "quality": "The revision changes something the audience can actually do, rather than just making it look more finished.",
+      "summary": "Turn a useful capability into something people can try, and show where human and AI work meet."
     },
     {
       "number": 2,
@@ -64,7 +66,8 @@
         "Link the evidence behind one important assertion and label assumptions",
         "Record your decision and disconfirming evidence"
       ],
-      "quality": "The chosen positioning is distinctive and grounded, not just a persona or a slogan."
+      "quality": "The chosen positioning is distinctive and grounded, not just a persona or a slogan.",
+      "summary": "Compare two ways to frame a real audience need, then choose one based on evidence rather than a tool you want to build."
     },
     {
       "number": 3,
@@ -86,7 +89,8 @@
         "Name and justify the human choice",
         "Link the versions and one check or reversal condition"
       ],
-      "quality": "The rationale admits a real tradeoff and defends why it serves this audience."
+      "quality": "The rationale admits a real tradeoff and defends why it serves this audience.",
+      "summary": "Compare two design directions and explain which you chose, what supports it, and what would change your mind."
     },
     {
       "number": 4,
@@ -108,7 +112,8 @@
         "Record what the reviewer actually did",
         "Make one change tied to the observation"
       ],
-      "quality": "The recovery language and interaction help a person proceed without guessing."
+      "quality": "The recovery language and interaction help a person proceed without guessing.",
+      "summary": "Build a key interaction and a recovery path, then watch someone try both without coaching."
     },
     {
       "number": 5,
@@ -130,7 +135,8 @@
         "Record an actual versioned change",
         "Produce a human-readable explanation linked to the structured record"
       ],
-      "quality": "The system prevents a meaningful inconsistency and makes changes easy to inspect."
+      "quality": "The system prevents a meaningful inconsistency and makes changes easy to inspect.",
+      "summary": "Use reusable components and shared rules to keep a design consistent, and make changes easy for people and agents to inspect."
     },
     {
       "number": 6,
@@ -152,7 +158,8 @@
         "Save comparable inputs and actual outputs",
         "Explain a difference or honestly report no clear difference"
       ],
-      "quality": "The index improves focus without stripping out the evidence needed to check the result."
+      "quality": "The index improves focus without stripping out the evidence needed to check the result.",
+      "summary": "Give an agent a short index to the right rules and verified sources, then test whether focused context improves the result."
     },
     {
       "number": 7,
@@ -174,7 +181,8 @@
         "Show an explicit human inspection and decision",
         "Link evidence of how that decision changed the next action"
       ],
-      "quality": "The checkpoint catches something consequential; it is not a rubber stamp."
+      "quality": "The checkpoint catches something consequential; it is not a rubber stamp.",
+      "summary": "Run one bounded AI workflow and show where a person inspects the output, makes a decision, or stops the work."
     },
     {
       "number": 8,
@@ -196,7 +204,8 @@
         "Defend a consequential choice without AI answering",
         "Record reviewer feedback and the next check"
       ],
-      "quality": "A reviewer understands both why the choice was made and how to verify what you claim works."
+      "quality": "A reviewer understands both why the choice was made and how to verify what you claim works.",
+      "summary": "Demonstrate a working slice and defend one consequential design choice with evidence you can open on request."
     },
     {
       "number": 9,
@@ -218,7 +227,8 @@
         "Link to the evidence the reviewer needs",
         "Record the decision and the recovery action"
       ],
-      "quality": "The approval lets a person understand and verify the consequence before acting."
+      "quality": "The approval lets a person understand and verify the consequence before acting.",
+      "summary": "Design what happens when an agent must stop, ask permission, or hand off, and show what the reviewer needs to make a decision."
     },
     {
       "number": 10,
@@ -240,7 +250,8 @@
         "Record human observations separately from interpretation",
         "Link outcomes and a proposed revision"
       ],
-      "quality": "The tests could change a decision, rather than just confirming what you hoped to see."
+      "quality": "The tests could change a decision, rather than just confirming what you hoped to see.",
+      "summary": "Write an automated check and a human usability test that can both fail, then use the results to decide what to revise."
     },
     {
       "number": 11,
@@ -262,7 +273,8 @@
         "Link a before/after change to a real result",
         "State the remaining limitations and next check"
       ],
-      "quality": "The revised experience makes an uncertain or failed state clear without exposing private data."
+      "quality": "The revised experience makes an uncertain or failed state clear without exposing private data.",
+      "summary": "Make failures understandable: keep private data out of logs, preserve enough evidence to investigate, and explain what the system could not verify."
     },
     {
       "number": 12,
@@ -284,7 +296,8 @@
         "Include one consequential rationale and an independent check or corroboration",
         "Have a reviewer try the one-minute proof path"
       ],
-      "quality": "A reader can evaluate the claim without trusting a polished screenshot or having to hunt for what you did."
+      "quality": "A reader can evaluate the claim without trusting a polished screenshot or having to hunt for what you did.",
+      "summary": "Build a portfolio case study that shows what you did, what AI did, why you made your choices, and how someone can check your claims."
     },
     {
       "number": 13,
@@ -306,7 +319,8 @@
         "Give a specific, respectful peer critique",
         "Record a revision you will make or defend not making"
       ],
-      "quality": "The feedback and planned revision address the most consequential issue, not just polish."
+      "quality": "The feedback and planned revision address the most consequential issue, not just polish.",
+      "summary": "Group 1 demos working projects and failure cases; everyone gives evidence-based feedback and identifies a revision."
     },
     {
       "number": 14,
@@ -328,7 +342,8 @@
         "Submit an individual contribution and rationale with named human sign-off",
         "Provide a checkable portfolio case study and close the feedback loop"
       ],
-      "quality": "The work is useful and well judged, the evidence independently inspectable, and the iteration materially improves the experience."
+      "quality": "The work is useful and well judged, the evidence independently inspectable, and the iteration materially improves the experience.",
+      "summary": "Group 2 demos with the same criteria; both groups submit revised work, evidence, and a record of human sign-off."
     }
   ]
 }

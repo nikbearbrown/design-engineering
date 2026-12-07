@@ -2,6 +2,8 @@
 
 [Previous](08-midterm-defense.md) · [All chapters](README.md) · [Next](10-evaluation-usability.md)
 
+**TL;DR:** Design what happens when an agent must stop, ask permission, or hand off, and show what the reviewer needs to make a decision.
+
 ## Nina: Design for Non-Designers
 
 **Write an approval that means something**

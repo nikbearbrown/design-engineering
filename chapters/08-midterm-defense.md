@@ -2,6 +2,8 @@
 
 [Previous](07-agentic-systems.md) · [All chapters](README.md) · [Next](09-trust-human-intervention.md)
 
+**TL;DR:** Demonstrate a working slice and defend one consequential design choice with evidence you can open on request.
+
 ## Nina: Design for Non-Designers
 
 **Defend the working slice**

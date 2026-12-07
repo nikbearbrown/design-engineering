@@ -2,6 +2,8 @@
 
 [Previous](00-start-here.md) · [All chapters](README.md) · [Next](02-problem-design.md)
 
+**TL;DR:** Turn a useful capability into something people can try, and show where human and AI work meet.
+
 ## Nina: Design for Non-Designers
 
 **Make the handoff visible**

@@ -2,6 +2,8 @@
 
 [Previous](10-evaluation-usability.md) · [All chapters](README.md) · [Next](12-delivery-professional-evidence.md)
 
+**TL;DR:** Make failures understandable: keep private data out of logs, preserve enough evidence to investigate, and explain what the system could not verify.
+
 ## Nina: Design for Non-Designers
 
 **Make a failure interpretable**

@@ -2,6 +2,8 @@
 
 [All chapters](README.md) · [Next](01-creative-engineer.md)
 
+**TL;DR:** Set up Madison, run a prepared brief, and revise one AI suggestion before starting your own project.
+
 ## Nina: Design for Non-Designers
 
 **Make an ordinary task legible**

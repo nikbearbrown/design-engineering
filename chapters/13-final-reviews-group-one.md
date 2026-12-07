@@ -2,6 +2,8 @@
 
 [Previous](12-delivery-professional-evidence.md) · [All chapters](README.md) · [Next](14-final-reviews-synthesis.md)
 
+**TL;DR:** Group 1 demos working projects and failure cases; everyone gives evidence-based feedback and identifies a revision.
+
 ## Nina: Design for Non-Designers
 
 **Review the evidence, not the performance**

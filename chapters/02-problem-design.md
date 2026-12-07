@@ -2,6 +2,8 @@
 
 [Previous](01-creative-engineer.md) · [All chapters](README.md) · [Next](03-identity-information-architecture.md)
 
+**TL;DR:** Compare two ways to frame a real audience need, then choose one based on evidence rather than a tool you want to build.
+
 ## Nina: Design for Non-Designers
 
 **Position for a real audience**

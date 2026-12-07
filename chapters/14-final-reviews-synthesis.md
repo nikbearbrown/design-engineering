@@ -2,6 +2,8 @@
 
 [Previous](13-final-reviews-group-one.md) · [All chapters](README.md)
 
+**TL;DR:** Group 2 demos with the same criteria; both groups submit revised work, evidence, and a record of human sign-off.
+
 ## Nina: Design for Non-Designers
 
 **Ship and sign off**

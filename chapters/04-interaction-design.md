@@ -2,6 +2,8 @@
 
 [Previous](03-identity-information-architecture.md) · [All chapters](README.md) · [Next](05-design-systems.md)
 
+**TL;DR:** Build a key interaction and a recovery path, then watch someone try both without coaching.
+
 ## Nina: Design for Non-Designers
 
 **Design the recovery, not just the happy path**
