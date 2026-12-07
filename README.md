@@ -1,10 +1,10 @@
 # Design Engineering
 
-**Current review:** [Spring 2027 course plan, slides, and handouts](spring-2027/README.md). This three-part weekly plan supersedes the earlier draft below.
-
 Faculty review draft · Course adapted from *The Creative Engineer* and Branding & AI.
 
-**Chapter** is the reading and TL;DR. **Lecture** is Nina Harris’s Design for Non-Designers slot; her materials are pending. **Application appendix** connects that lecture to The Creative Engineer, Design Engineering, and Madison. **Lab** includes Nik Bear’s animated process deck and the separate run sheet for the live Jung AI demo with Madison. **Assignment** is what students do over the following week on their own project or an approved variant. The classroom lab is not the hand-in.
+**Current review:** [Spring 2027 live course plan, slides, and handouts](spring-2027/README.md). The live meeting starts with the guest; chapters separately have two reading parts.
+
+**Chapter Part A** teaches design theory adapted from Nina Harris’s lectures. **Chapter Part B** is the existing AI theory from The Creative Engineer. The original lecture decks are not included in the public repository. **Application appendix** connects that lecture to The Creative Engineer, Design Engineering, and Madison. **Lab** includes Nik Bear’s animated process deck and the separate run sheet for the live Jung AI demo with Madison. **Assignment** is what students do over the following week on their own project or an approved variant. The classroom lab is not the hand-in.
 
 [Jung AI teaching sandbox](fixtures/jung-ai/README.md) · [Grading](assignments/README.md) · [Instructor notes](instructor-notes.md) · [Download the lab decks and review packet](downloads/design-engineering-decks.zip)
 

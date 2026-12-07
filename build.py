@@ -9,6 +9,8 @@ course=json.loads((ROOT/'course.json').read_text())['studios']
 cases=json.loads((ROOT/'fixtures/jung-ai/cases.json').read_text())
 LAB_DECKS=json.loads((ROOT/'lab-deck-content.json').read_text())
 assert [d['n'] for d in LAB_DECKS]==list(range(15))
+DESIGN=json.loads((ROOT/'design-theory.json').read_text())
+assert len(DESIGN)==15 and all(len(row)==6 for row in DESIGN)
 BRIDGES=json.loads((ROOT/'lecture-application-content.json').read_text())
 assert len(BRIDGES)==15 and all(len(row)==3 for row in BRIDGES)
 css=(ROOT/'lecture-assets/deck.css').read_text()
@@ -127,10 +129,10 @@ Chapter 0 is a practice assignment. Each of Weeks 1–14 has a separate 100-poin
 
 Public publishing is optional. Students may submit privately via course-approved access. Course-level weighting and late policy are not set by this draft. Do not apply old dates or penalties from the Canvas export.
 """
-intro='# Design Engineering\n\nFaculty review draft · Course adapted from *The Creative Engineer* and Branding & AI.\n\n**Chapter** is the reading and TL;DR. **Lecture** is Nina Harris’s Design for Non-Designers slot; her materials are pending. **Application appendix** connects that lecture to The Creative Engineer, Design Engineering, and Madison. **Lab** includes Nik Bear’s animated process deck and the separate run sheet for the live Jung AI demo with Madison. **Assignment** is what students do over the following week on their own project or an approved variant. The classroom lab is not the hand-in.\n\n'+link('fixtures/jung-ai/README.md','Jung AI teaching sandbox')+' · '+link('assignments/README.md','Grading')+' · '+link('instructor-notes.md','Instructor notes')+' · '+link('downloads/design-engineering-decks.zip','Download the lab decks and review packet')+'\n'
+intro='# Design Engineering\n\nFaculty review draft · Course adapted from *The Creative Engineer* and Branding & AI.\n\n**Current review:** [Spring 2027 live course plan, slides, and handouts](spring-2027/README.md). The live meeting starts with the guest; chapters separately have two reading parts.\n\n**Chapter Part A** teaches design theory adapted from Nina Harris’s lectures. **Chapter Part B** is the existing AI theory from The Creative Engineer. The original lecture decks are not included in the public repository. **Application appendix** connects that lecture to The Creative Engineer, Design Engineering, and Madison. **Lab** includes Nik Bear’s animated process deck and the separate run sheet for the live Jung AI demo with Madison. **Assignment** is what students do over the following week on their own project or an approved variant. The classroom lab is not the hand-in.\n\n'+link('fixtures/jung-ai/README.md','Jung AI teaching sandbox')+' · '+link('assignments/README.md','Grading')+' · '+link('instructor-notes.md','Instructor notes')+' · '+link('downloads/design-engineering-decks.zip','Download the lab decks and review packet')+'\n'
 table=['','| Chapter | TL;DR | Lecture | Application appendix | Lab | Assignment |','| --- | --- | --- | --- | --- | --- |']
 indexes={k:[f'# {title}','',body,''] for k,title,body in [
- ('chapters','Chapters','The reading and TL;DR. Each chapter links Nina’s lecture, Nik Bear’s live lab and the student assignment. [Copied book source](source/README.md).'),
+ ('chapters','Chapters','Each chapter is a two-part reading: **Part A teaches design theory** and **Part B teaches AI theory**. The guest-first meeting agenda is separate. These are readings, not the in-class lab or the student assignment. Original lecture decks remain private.\n\n| Chapter | Part A: Design theory | Part B: AI theory |\n| --- | --- | --- |'),
  ('lectures','Lectures · Nina Harris','The links below are Nina’s lecture slots. Her materials have not yet been incorporated. Use the [application appendices](../lecture-appendices/README.md) after Nina’s lecture, as a bridge into the separate [lab process decks](../lab-decks/README.md). Finalize the bridges when her actual lecture materials arrive.'),
  ('labs','Labs · Nik Bear','Use the simplified [Jung AI teaching build](../fixtures/jung-ai/README.md) live, fixing one concrete issue with Madison each week. The lab is not the graded assignment.'),
  ('assignments','Assignments','')]}
@@ -143,18 +145,53 @@ for w in course:
  table.append(f"| {link(chapter,name)} | {w['summary']} | {link(lecture,'Nina’s lecture slot')} | {link(appendix,'Application bridge')} | {link(lab_slides,'Process slides')} · {link(lab,'Run sheet')} | {link(assignment,'Practice' if n==0 else 'Week '+str(n)+' assignment')} |")
  for item in (chapter,lecture,lab,assignment):
   k,local=item.split('/')
-  indexes[k].append(f"- {link(local,name)}"+(f": {w['summary']}" if k=='chapters' else ''))
+  if k=='chapters':
+   bpath='source/'+w['source'] if n else local+'#part-b-ai-theory'
+   indexes[k].append(f"| {link(local,name)} | {link('design-theory/'+local,DESIGN[n][0])} | {link(bpath,'Read the AI theory' if n else 'Madison orientation')} |")
+  else:
+   indexes[k].append(f"- {link(local,name)}")
  rows.append('<tr>'+''.join(f'<td>{value}</td>' for value in (a(chapter,name),e(w['summary']),a(lecture,'Lecture slot'),a(appendix,'Application bridge'),a(lab_slides,'Process slides')+' · '+a(lab,'Run sheet'),a(assignment,'Assignment')))+'</tr>')
- refs=link('source/'+w['source'],'Companion book reading') if n else link(madison,'Madison setup and download')
+ design_title, deck_source, concept, example, exercise, onward=DESIGN[n]
+ local=slug(w)+'.md'
+ design_path='design-theory/'+local
+ b_target='source/'+w['source'] if n else local+'#part-b-ai-theory'
+ b_link=link(b_target,'Read Part B: AI theory' if n else 'Read Part B: Madison orientation')
+ out('chapters/'+design_path, f"""# {num}A · {design_title}
+
+{link('../README.md','Chapters')} · {link('../'+local,'Chapter overview')} · {link('../'+b_target,'Continue to Part B: AI theory')}
+
+*Teaching source: {deck_source}*
+
+## The design idea
+
+{concept}
+
+## Worked example
+
+{example}
+
+## Try it without AI
+
+{exercise}
+
+## Continue to Part B
+
+{onward}
+
+{link('../'+b_target,'Read Part B: AI theory')}.
+""")
  out(chapter,f"""# {name}
 
 **TL;DR:** {w['summary']}
 
-## Lecture · Nina Harris
-{link('../'+lecture,'Design for Non-Designers lecture slot')}. Nina’s source materials are pending.
+## Part A: Design theory
+{link(design_path,design_title)}. Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
 
-## Application appendix
-{link('../'+appendix,'Open the post-lecture application bridge')}. Connect Nina’s design concepts to The Creative Engineer, Design Engineering, and Madison.
+## Part B: AI theory
+{b_link if n else 'Madison is a design toolkit you use through an AI assistant. It can draft from a brief, but the person still owns the design decision and checks the result. Use the setup and practice linked below to confirm that the toolkit and host work before the first live lab.'}
+
+## Live class materials
+The chapter’s two reading parts do not change the live class sequence: guest discussion, design lecture, then Madison AI lab.
 
 ## In-class lab · Nik Bear
 {link('../'+lab_slides,'Open the process slides')} · {link('../'+lab,'Open the live demo run sheet')}. {ACTUAL[n]['outcome']}
@@ -162,9 +199,8 @@ for w in course:
 ## Student assignment
 {link('../'+assignment,'Open the full assignment')}. {w['assignment_title']}. {'Practice before Week 1.' if not n else 'One week after the lab, with the date confirmed in Canvas.'}
 
-## Reading
-{refs}. The companion reading is preserved separately; follow the course assignment below the lecture and lab, not any old submission instructions in the reading.
-""")
+{'' if n else link(madison,'Madison setup and download')}
+""".rstrip())
  out(lecture,lecture_slot(w))
  out(appendix,application_appendix({**w,'demo_output':ACTUAL[n]['outcome']}))
  out(lab_slides,lab_deck(w))
@@ -216,6 +252,8 @@ with zipfile.ZipFile(z,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as 
   rel=str(p.relative_to(ROOT))
   if p.is_file() and '__pycache__' not in rel and rel not in pack: pack[rel]=p.read_bytes()
  for p in sorted((ROOT/'chapters/source').rglob('*')):
+  if p.is_file(): pack[str(p.relative_to(ROOT))]=p.read_bytes()
+ for p in sorted((ROOT/'spring-2027').rglob('*')):
   if p.is_file(): pack[str(p.relative_to(ROOT))]=p.read_bytes()
  for path,body in sorted(pack.items()):
   info=zipfile.ZipInfo('design-engineering/'+path)

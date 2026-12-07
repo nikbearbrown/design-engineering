@@ -2,17 +2,17 @@
 
 **TL;DR:** Give an agent a short index to the right rules and verified sources, then test whether focused context improves the result.
 
-## Lecture · Nina Harris
-[Design for Non-Designers lecture slot](../lectures/06-design-context.html). Nina’s source materials are pending.
+## Part A: Design theory
+[Brand voice and storytelling](design-theory/06-design-context.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
 
-## Application appendix
-[Open the post-lecture application bridge](../lecture-appendices/06-design-context.html). Connect Nina’s design concepts to The Creative Engineer, Design Engineering, and Madison.
+## Part B: AI theory
+[Read Part B: AI theory](source/06-design-context.md)
+
+## Live class materials
+The chapter’s two reading parts do not change the live class sequence: guest discussion, design lecture, then Madison AI lab.
 
 ## In-class lab · Nik Bear
 [Open the process slides](../lab-decks/06-design-context.html) · [Open the live demo run sheet](../labs/06-design-context.md). A context manifest that reduces irrelevant context for the inspection task without silently changing what Jung AI scores.
 
 ## Student assignment
 [Open the full assignment](../assignments/06-design-context.md). Build and evaluate a context index. One week after the lab, with the date confirmed in Canvas.
-
-## Reading
-[Companion book reading](source/06-design-context.md). The companion reading is preserved separately; follow the course assignment below the lecture and lab, not any old submission instructions in the reading.

@@ -1,0 +1,122 @@
+[
+  [
+    "Design starts with a person and a task",
+    "Course orientation adapted from Nina Harris’s *Engineering to Business* and *Mastering 12 Design Principles*.",
+    "A design is an arrangement that helps someone notice, understand, or do something. Decoration can support that work, but an attractive page that hides the next action still fails its job. Start with the person, the situation, and the next action. Add a constraint that matters: five seconds before class, a phone screen, or no sound.",
+    "A classroom page leads with a large course title and a photo. The room-change notice sits below three announcements. A student who needs to find today’s room is not looking for the course identity; they need a time-sensitive answer. Move the room and date together above old announcements. Notice what did not change: the course is the same, but the priority is different.",
+    "Sketch the original and the revision on paper. Show one sketch to a partner for five seconds. Ask where they would go today and what cue they used. If they can’t tell, change prominence, labels, or grouping before changing the visual style.",
+    "You’ll carry that audience, next action, and constraint into the Madison onboarding exercise. The tool setup is separate from the design decision."
+  ],
+  [
+    "Audience, positioning, and outcomes",
+    "Nina Harris’s *Engineering to Business: Translating Technical Brilliance into Compelling Stories*. Focus: translating features into outcomes, trust, and the audience’s stakes.",
+    "An audience is not everyone who could use a thing. It is a group facing a recognizable situation. Positioning names who should choose an offering, what they would choose instead, and why the difference matters. Describe an observable audience outcome before writing a marketing line. A feature says what exists; a benefit says what changes for someone; a claim asks them to believe that the change will happen. The last one needs evidence.",
+    "A brand-copy tool can highlight passages that influenced an interpretation. A program reviewer wants to understand why an assessment was made; a student club lead wants to find inconsistent copy before publishing. The same feature serves both, but “see where the reading came from” and “polish your club’s voice” are not the same promise. Put one audience first and state what the tool does not yet establish.",
+    "Write two positioning lines and name the alternative each group already uses, such as comparing drafts by hand. Ask a partner to reveal who each line is for and what the product can actually show. Revise any line that substitutes a technical feature or an unsupported outcome for the audience benefit.",
+    "Use this brief in Part B to bound what AI should help implement and how to verify the first useful handoff."
+  ],
+  [
+    "Brand architecture and clear choices",
+    "Nina Harris’s *Brand Architecture*, with the audience lens from *Engineering to Business*.",
+    "Brand architecture explains how people should understand the relationship among an organization, its products, and its resources. In a branded house the parent identity stays visible; in a house of brands offerings stand more independently; an endorsed brand keeps its own name while showing its parent. These are organizational choices, not logo arrangements. A common name borrows trust and clarifies ownership, but it can also make a new offering sound interchangeable with existing ones.",
+    "A university design committee has a tool, a downloadable evidence report, and classroom activities. Treating all three as separate brands creates three unfamiliar names. Treating them all as one label makes it hard to find an activity. A branded-house version can keep one umbrella name and make the resource labels plain. An endorsed version makes sense if the tool serves people who will never use the course materials.",
+    "Draw two naming trees, then remove your explanatory notes. Ask a partner who owns the report and whether the activity is a tool feature or an instructional resource. Record the confusion before choosing; what you already know about the organization is not evidence that a visitor understands it.",
+    "The chosen audience and naming structure become constraints for Part B’s AI-supported problem framing, alternatives, and evidence checks."
+  ],
+  [
+    "Jungian archetypes as a design lens",
+    "Nina Harris’s *Introduction to Branding Archetypes*, with a companion idea from *The Creative Unconscious*.",
+    "An archetype is a recurring kind of character or relationship that audiences may recognize. In branding it is a tool for making voice and behavior consistent, not a diagnostic label or a promise that every audience reads a cue the same way. A Sage leans toward explanation and evidence; an Explorer invites discovery; a Caregiver emphasizes support. Pick cues that express a purpose and remove cues that distort it. The name is less useful than the design consequences.",
+    "“See what supports each reading” signals an evidence-oriented voice. “Try a direction you haven’t considered” invites exploration. A product may legitimately combine those signals. Decide which should guide the landing page and where the other helps. Make a concrete change to wording or order, not a decorative archetype badge.",
+    "Write two alternatives for the same headline, each with a different observable cue. Show them without labels. Ask which feels more evidence-led and which invites discovery, and why. If readers disagree, identify whether the copy is genuinely mixed or your interpretation rests on a cue the words do not contain.",
+    "Part B uses AI to propose alternatives and locate evidence. Your rationale and selection remain yours, including when you reject both alternatives."
+  ],
+  [
+    "Visual hierarchy, layout, and interaction cues",
+    "Nina Harris’s *Mastering 12 Design Principles*. Focus: grids, alignment, whitespace, contrast, emphasis, and motion.",
+    "Hierarchy answers what the eye encounters first, what belongs together, and what to do next. Grids and alignment establish relationships; whitespace separates unrelated things and groups related ones; contrast creates emphasis. A focal point is a decision about relative priority. More emphasis everywhere means less emphasis anywhere. Motion can explain a change of state, but the event must still be understandable without the animation.",
+    "A result screen shows a verdict badge, three evidence quotations, a mixed-evidence notice, and a Retry action. The large verdict makes it feel final. The evidence-first version groups the notice with the quotations, reduces the badge, and puts Retry by the explanation. Both arrangements are readable, but only one puts the uncertainty where users need it to interpret the result.",
+    "Sketch two frames plus one recovery state. Give the frame to a new reader without explanation. Ask what they saw first, what they think happened, and how they would continue. Distinguish their observation from what you hoped to communicate. Move or rewrite the cue and test again.",
+    "Part B carries those priorities into AI-supported interaction critique and into checks of behavior during success, uncertainty, and recovery."
+  ],
+  [
+    "Color, typography, and a reusable identity",
+    "Nina Harris’s *Color, Typography and Logos*, paired with *Mastering 12 Design Principles*.",
+    "A visual system is a small set of repeatable decisions, not a mood board. Give colors roles such as foreground, background, accent, and warning. Make type roles communicate hierarchy through size, weight, spacing, and position. Logos need to be recognizable at the sizes and surfaces where they actually appear. Color associations depend on context; test what your actual combination communicates instead of treating a color as a universal emotion.",
+    "A small evidence card and a long report share a visual identity. The title and evidence have different typographic jobs; the warning must still be recognizable in grayscale. Reuse the same role names and add a text label to the warning. A complex standalone mark might work on the long report but lose its details on the card; test a simpler small-size version.",
+    "Specify five visible rules and apply them to both surfaces. Reduce them to the smallest useful size, remove hue, and check what stays recognizable. If you make an exception, write down what it fixes and what would make it unnecessary.",
+    "Part B turns visible rules into shared, inspectable design tokens and records what a person or agent changed. A token is not proof of a good visual outcome."
+  ],
+  [
+    "Brand voice and storytelling",
+    "Nina Harris’s *Brand Storytelling: Building Your Personal Brand Voice*. Uses the audience-centered narrative approach, not the old publishing assignment.",
+    "Story gives a reader a reason to follow a change: someone wants something, encounters a difficulty, and something changes. Voice is the recognizable way the brand sounds across situations; tone can change when a situation becomes urgent, uncertain, or celebratory. Neither is a list of positive adjectives. A good voice rule names what to do, shows an example, and gives a counterexample useful enough to guide a revision.",
+    "Compare “Powered by state-of-the-art intelligence” with “Review the phrases behind the reading before picking a direction.” The first talks about the maker and gives no action. The second gives the user a role and a reason to continue. In an error message, the same direct voice can soften: “No reliable reading yet. Add another sample and try again.”",
+    "Tell the same before-and-after story as a landing-page headline and a one-sentence recovery message. Identify what must remain stable and what tone changes. Ask a reader to tell you whose problem is being solved. Revise any line that promotes the tool over the person’s decision.",
+    "Part B gives the agent a small voice guide, examples, and a focused index instead of flooding it with unrelated context."
+  ],
+  [
+    "Consistency across channels",
+    "Nina Harris’s Interbrand 2026 lecture, including *Brand as the Constitution*. No market rankings or performance claims carried over.",
+    "A brand principle specifies what must stay true when formats change. A site, social caption, slide, and error screen have different constraints, so consistent does not mean identical. Keep the promise and its limits invariant; let length, tone, hierarchy, and the next action change by channel. Principles earn their place when they resolve an actual tradeoff, including what not to say.",
+    "A product’s invariant is that it shows possible style cues and the words behind them. A slide can emphasize the two-step method. A site can show an example and invite a sample. A short caption can emphasize checking the cues, but “find your true archetype” is not a shorter version of the same claim; it changes what is promised.",
+    "Make three channel versions from one source claim. Underline the words that carry the same promise and bracket what you changed for the channel. Ask a reader to state the promise without reading your brief. Reject a variation that sounds clearer only because it adds an unearned capability.",
+    "Part B turns the invariant, allowed changes, and approval condition into a bounded drafting and review loop."
+  ],
+  [
+    "Art direction, comparison, and midterm critique",
+    "Nina Harris’s *The Same 10 Images*, with the authorship lens from *The Creative Unconscious*.",
+    "Art direction is the act of deciding what a visual treatment should convey and choosing the cues to make that happen. Templates can save time and provide familiar structure. The mistake is assuming their visual finish makes them the right answer. Compare alternatives that change structure, viewpoint, or behavior, not merely the accent color. The rubric should distinguish a personal preference from an observable consequence.",
+    "A school project’s illustrative hero image could be a standard glowing abstract network or a paired annotated screen that shows an actual decision. The stock treatment may look polished but could belong to any product; the annotated screen is less glossy but easier to understand. Either can be right for a particular audience, but the designer must say what the chosen treatment accomplishes.",
+    "Show two genuinely different directions at the same level of finish. Ask one person what each suggests and what evidence they used. Pick one under a stated criterion, record a drawback, and tell the critic what finding would cause you to change your mind.",
+    "Part B turns your comparison into a midterm defense. A polished demo is not an answer to a question about evidence."
+  ],
+  [
+    "Designing for trust without borrowing it",
+    "Nina Harris’s *Brand Trust*. Focus: consistency, vulnerability, and competence as perceived through actual conduct.",
+    "Trustworthiness is not the same as the feeling of trust. An elegant, confident interface can make a weak claim feel credible. Design for accurate expectations: say what you can support, make key evidence easy to inspect, and show users what happens when you cannot help. Consistency earns trust when the experience keeps the promise; candor earns it when the promise cannot be kept.",
+    "One screen shows “Style confirmed” over a large badge. Another says “Possible style cues” and puts the supporting quotations beside the label. If no quotation can be traced back to the input, neither screen has evidence for its interpretation. The honest design stops that claim, explains the gap, and offers a next step without pretending success.",
+    "Separate the claim, the source, and the recovery path on paper. Ask a reader what is known, what is inferred, and what to do next. If they leave with more certainty than the evidence supports, change the language or emphasis.",
+    "Part B adds explicit human review and stopping conditions to the workflow so a trustworthy design does not depend on copy alone."
+  ],
+  [
+    "Accessible design and human usability checks",
+    "Nina Harris’s *Accessibility Is Your Personal Brand*. Focus: keyboard use, contrast, text equivalents, and understandable interaction.",
+    "Accessible design removes barriers to noticing, understanding, and operating an experience. Accessibility and usability overlap but answer different questions: can a person reach and use the control through an available route, and can they understand and complete the intended task? A tool can check measured properties and spot likely problems. Human use can reveal a label that makes sense technically but not in context.",
+    "A style tool marks outcomes red and blue. The colors look different to the designer, but the state has no label and focus never reaches the evidence panel. Use a written state label and a visible keyboard path. Run a manual keyboard check and ask a first-time reader to explain a result without relying on hue.",
+    "Write one task and a failure condition before showing the design. Observe the first action, where the person stops, and their explanation of the state. Do not coach them into passing. Fix one barrier, rerun the same task, and report which other routes you did not test.",
+    "Part B adds checks that can fail for both automated behavior and human use. A tool’s pass cannot replace the observed task."
+  ],
+  [
+    "Copyright awareness and asset provenance",
+    "Nina Harris’s *Copyright Basics for Brand Builders*. This chapter turns the deck’s asset-checking exercise into a design process, not legal advice.",
+    "Asset provenance is a record of where an image, sound, typeface, clip, or illustration came from and what makes its planned use supportable. Attribution answers who made it; it does not by itself establish permission. A draft used inside class and a public portfolio have different audiences and intended uses. Make the rights question part of deciding what belongs in the design, not a cleanup task after export.",
+    "A public case study needs an illustration. One image has no traceable source; another has recorded classroom-only permission; a third is an original diagram with a saved editable source file. In this exercise the first two need further review or replacement for that destination. The visual function of the image, rather than the attachment you were already using, should drive the replacement.",
+    "Make a four-column asset ledger: origin, evidence of permitted use, destination, and keep/replace/hold. Test whether another person can find the evidence. If the basis for use is unclear, record the limitation; do not treat an AI tool’s claim about permission as permission.",
+    "Part B applies the same logic to provenance, privacy-aware traces, and how a reviewer interprets a blocked or uncertain action."
+  ],
+  [
+    "Personal branding and an evidence-led portfolio",
+    "Nina Harris’s *Guy Kawasaki’s Personal Branding Philosophy* and *Brand Storytelling: Building Your Personal Brand Voice*.",
+    "Personal branding is deciding what you want people to remember and consistently giving them enough evidence to decide whether it’s true. Portfolio structure should lead with the reader’s decision: what can this person do, where did they exercise judgment, and how could I verify it? Show a relevant choice and a change that mattered rather than a shopping list of tools. Credit collaborators and explain your part distinctly.",
+    "A project claims “I designed reliable AI.” A narrower case shows that the original UI hid uncertainty, a peer misread it, and a revised design made the limitation visible. Link both versions and one observed check. Name the decision you made and distinguish an AI-drafted variant from the outcome you actually verified.",
+    "Write a short case story using need, choice, evidence, and limitation. Give it to a reader without the pitch. Ask them to point to your decision, the evidence, and what remains uncertain. If they have to ask you where to look, redesign the page before adding more copy.",
+    "Part B covers how to make those links and responsibilities inspectable by people and AI without mistaking traceability for proof."
+  ],
+  [
+    "Final critique: review the experience",
+    "Design review adapted from Nina Harris’s *Mastering 12 Design Principles* and *The Same 10 Images*. This is a critique framework, not a new lecture attributed to Nina.",
+    "Design critique is a structured conversation about a work’s effect in a particular situation. First establish the audience and task. Then describe what happened before interpreting it. Suggestions should name a design element and an expected consequence. “Make it intuitive” is not a usable critique; “The reader missed the warning because it sat after the Continue control” is a claim that can be checked.",
+    "A new user completes a happy path but cannot recover when a submission is blocked. The review should spend time on the recovery screen rather than crediting the polish of the homepage. Ask the designer to show the sequence at normal pace, then identify what the person knows when the system stops.",
+    "Observe a working slice. Record one visible cue, one point of confusion and one question. Ask whether a different hierarchy, label, or recovery action would address what you saw. Resist suggesting a new feature before you understand the failure.",
+    "Part B uses the same evidence in Group 1’s technical and design defense. Group 2 rehearses the same standard."
+  ],
+  [
+    "Final critique: revision, tradeoffs, and transfer",
+    "Design synthesis adapted from Nina Harris’s *The Same 10 Images*, *Brand Trust*, and *Brand Storytelling*. This is a review, not an additional source lecture.",
+    "A revision is only useful if you can say what problem it addressed and what changed for the audience. Different critiques can conflict: a smaller warning may improve a layout but harm the one person who needs to recognize a blocked state. Keep feedback and the decision to act on it separate. Ask which revision is justified by evidence rather than which version has most changes.",
+    "One designer enlarges a status label after a peer misses it. Another places the label with the action it governs and adds a short recovery line. Both change prominence, but only the second directly addresses confusion about what to do next. Run the same task without coaching before deciding whether the new layout helped.",
+    "Show a before/after pair and state the original task, the tradeoff, and the observed check. Identify one unresolved limitation and one reusable design principle. A claim that holds only for this interface should not be presented as a rule for every project.",
+    "Part B closes the evidence chain and records human sign-off for the final submission. The second review group uses the same criteria as the first."
+  ]
+]

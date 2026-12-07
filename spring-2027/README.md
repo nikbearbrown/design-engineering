@@ -8,6 +8,8 @@
 
 If the guest runs long, the instructors adjust the lecture and lab while preserving the core lab activity and end-of-class submission.
 
+[Two-part chapter readings](../chapters/README.md): Part A is design theory, and Part B is AI theory. These labels describe the readings, not the three sections of a class meeting.
+
 The final two meetings use design critique and project reviews. Week 15 is independent final-project work. A Canvas Common Cartridge package is planned after instructor review; this is not a Canvas import.
 
 | Week | Guest discussion | Design lecture or review | Madison AI lab |
