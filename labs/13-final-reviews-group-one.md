@@ -1,29 +1,35 @@
-# In-class lab 13 · Critique the claim that matters
+# Lab 13 · Prioritize a defect from a replayable critique
 
-**Instructor:** Nik Bear · **Project:** Jung AI · **Toolkit:** Madison · **Format:** live demo, not slides · **Time box:** about 20 minutes.
+**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
 
-## Before class
+| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
+| --- | --- | --- |
+| [Critique the claim that matters](../lectures/13-final-reviews-group-one.html) | Reproducible critique → issue → retest | One actionable issue with before/after pointers and a reproducible retest card. |
 
-- Open the [offline result-card demo](../fixtures/jung-ai/demo.html), the [small synthetic dataset](../fixtures/jung-ai/cases.json), and a chat with [Madison](https://github.com/nikbearbrown/madison) loaded. Use the offline case selector **explorer-creator**. The offline card is a prepared fixture, never a live model result.
-- Keep one window on the input, another on the output you can inspect. Use Figma only where available and useful; the pre-worked example needs no API key or external posting.
-- Ask learners to predict: Which finding, if fixed, would make the biggest difference to a first-time user?
+**Project reference:** [assignments/06a-wrap-your-tool/test-kit/observation-sheet.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/test-kit/observation-sheet.md). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
 
-## Run the worked example
+## Get the screen ready
 
-1. **Orient (3 min).** Say what Jung AI is meant to do: help a writer compare brand copy with an intended voice and see the supporting phrases. Results describe the writing, not the person. Read the sample aloud: “Leave the familiar trail. Mix shapes no one has put together and build a version that feels like yours.”
-2. **Build (8 min).** Begin with `Madison plan-a-demo`. Use Madison to order the Jung AI demo, then rehearse off the actual fixture. Compare the script with the real behavior, cut an unsupported claim and write a one-sentence critique connected to a next check.
-3. **Inspect (5 min).** Open the prepared contrast. Expected handoff: An evidence-bounded demo and one actionable critique with a proposed check. Show the input and exact output together, identify what you decided, and name what this run cannot establish. If live behavior differs, keep that result separate and explain what you checked.
-4. **Give students the next move (4 min).** Open the [student assignment](../assignments/13-final-reviews-group-one.md); point to the first milestone, the artifact to submit, and the quality criterion before they leave.
+Start from [Week 12 checkpoint](workbench/12-portfolio.md). Open the [Week 13 starter → worked checkpoint](workbench/13-critique.md). Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
 
-Prepared result for the chosen fixture: **Mixed (illustrative)**. Decide whether exploration or making should lead; preserve both if the mix is intentional.
+## Work it live
 
-## Prepared checkpoint · example artifact
+1. **Name the design problem (2 min).** Bring back Nina’s question: *Which finding, if fixed, would make the biggest difference to a first-time user?* Point to the specific part of the product you will change.
+2. **Make the change (8–12 min).** Use `Madison plan-a-demo` for a draft or critique, then make the edit yourself. Give a learner the cold task to find the evidence from the result card. Use Madison to turn the observed or labeled simulated issue into a ticket: original behavior, effect, change, owner and retest. Compare the same input before and after a visible change; do not present the planted critique as user research.
+3. **Show the contrast (4–6 min).** Choose the fix that most affects the writer’s next action. Reopen the task without hints, record what actually happened or mark retest pending, and show how you prioritized it over surface polish.
 
-- **Worked choice or result:** Demo order: paste a sample → show cited phrases → switch to an ambiguous case → open the check.
-- **Evidence and boundary:** Example critique: evidence exists but is hard to find on the label-first screen. Put it first and ask a fresh viewer to locate it before reading the label.
+### Replay the prepared check
 
-Edit this example in class as the live run warrants. Do not present hypothetical observations as actual user feedback.
+From the course repo or unzipped course packet root:
 
-## If something breaks
+```sh
+python3 labs/workbench/run.py 13
+```
 
-Use the labeled fixture and demonstrate the same inspection manually. Explain what the fixture shows and what was not executed live. Never turn a simulated result into a claim of successful AI execution.
+This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+
+**What this does not prove:** A pre-written critique is a teaching stimulus. Only a real person’s observed behavior counts as user evidence.
+
+## Give students their next step
+
+Open the [one-week assignment](../assignments/13-final-reviews-group-one.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.

@@ -1,29 +1,35 @@
-# In-class lab 04 · Make failure navigable
+# Lab 04 · Reject too-short copy and get back to Paste
 
-**Instructor:** Nik Bear · **Project:** Jung AI · **Toolkit:** Madison · **Format:** live demo, not slides · **Time box:** about 20 minutes.
+**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
 
-## Before class
+| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
+| --- | --- | --- |
+| [Make failure navigable](../lectures/04-interaction-design.html) | Input validation and recovery | A working refusal and retry path, separate from a long-enough sample whose evidence remains uncertain. |
 
-- Open the [offline result-card demo](../fixtures/jung-ai/demo.html), the [small synthetic dataset](../fixtures/jung-ai/cases.json), and a chat with [Madison](https://github.com/nikbearbrown/madison) loaded. Use the offline case selector **sparse**. The offline card is a prepared fixture, never a live model result.
-- Keep one window on the input, another on the output you can inspect. Use Figma only where available and useful; the pre-worked example needs no API key or external posting.
-- Ask learners to predict: Where would a first-time writer go after the ambiguous result?
+**Project reference:** [assignments/06a-wrap-your-tool/runs/resp-01-too-short.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/runs/resp-01-too-short.json). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
 
-## Run the worked example
+## Get the screen ready
 
-1. **Orient (3 min).** Say what Jung AI is meant to do: help a writer compare brand copy with an intended voice and see the supporting phrases. Results describe the writing, not the person. Read the sample aloud: “Better, together.”
-2. **Build (8 min).** Begin with `Madison critique-a-design`. Open the sparse-copy scenario and start from a normal result. Show the failure, ask Madison to critique the status wording, try the recovery as a first-time user and revise the call to action after a cold peer attempt.
-3. **Inspect (5 min).** Open the prepared contrast. Expected handoff: One normal path and one reachable recovery path, with actual observation separately recorded. Show the input and exact output together, identify what you decided, and name what this run cannot establish. If live behavior differs, keep that result separate and explain what you checked.
-4. **Give students the next move (4 min).** Open the [student assignment](../assignments/04-interaction-design.md); point to the first milestone, the artifact to submit, and the quality criterion before they leave.
+Start from [Week 3 checkpoint](workbench/03-hierarchy.md). Open the [Week 4 starter → worked checkpoint](workbench/04-recovery.md). Open the [interactive Week 4 surface](workbench/studio.html?week=04) before class. Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
 
-Prepared result for the chosen fixture: **Insufficient evidence (course state)**. Paste a fuller sample. No lead label is authorized.
+## Work it live
 
-## Prepared checkpoint · example artifact
+1. **Name the design problem (2 min).** Bring back Nina’s question: *Where would a first-time writer go after the ambiguous result?* Point to the specific part of the product you will change.
+2. **Make the change (8–12 min).** Use `Madison critique-a-design` for a draft or critique, then make the edit yourself. Try the four-word sample in the Workbench. Show the input rejection before any scorer step, with the course-adapted upstream minimum of 20 words and maximum of 5,000 characters. Give Madison the old error text, then use it to draft a clearer message that says what happened and what to do next. Preserve the text on recovery and paste the longer sample.
+3. **Show the contrast (4–6 min).** Run the two contrasting inputs and show the local check that the rejected input calls no scorer. If a real peer tries it, distinguish their action from your explanation.
 
-- **Worked choice or result:** Sparse input: “Better, together.” Result: “Not enough evidence to pick a lead.”
-- **Evidence and boundary:** Recovery: Paste a longer sample. No archetype badge appears on this route. Try the Sage sample afterward and compare.
+### Replay the prepared check
 
-Edit this example in class as the live run warrants. Do not present hypothetical observations as actual user feedback.
+From the course repo or unzipped course packet root:
 
-## If something breaks
+```sh
+python3 labs/workbench/run.py 04
+```
 
-Use the labeled fixture and demonstrate the same inspection manually. Explain what the fixture shows and what was not executed live. Never turn a simulated result into a claim of successful AI execution.
+This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+
+**What this does not prove:** Input length controls workflow eligibility, not model confidence or archetype validity.
+
+## Give students their next step
+
+Open the [one-week assignment](../assignments/04-interaction-design.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.

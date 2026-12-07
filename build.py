@@ -1,6 +1,7 @@
 import argparse, html, io, json, re, zipfile
 from pathlib import Path
 from assignment_briefs import render_brief
+from jung_labs import PLANS, render_lab, render_studio, stage_docs
 ROOT=Path(__file__).resolve().parent
 course=json.loads((ROOT/'course.json').read_text())['studios']
 cases=json.loads((ROOT/'fixtures/jung-ai/cases.json').read_text())
@@ -77,7 +78,6 @@ indexes={k:[f'# {title}','',body,''] for k,title,body in [
  ('labs','Labs · Nik Bear','Use the simplified [Jung AI teaching build](../fixtures/jung-ai/README.md) live, fixing one concrete issue with Madison each week. The lab is not the graded assignment.'),
  ('assignments','Assignments','')]}
 rows=[]
-case_seq=['sage-method','sage-method','sage-method','sage-method','sparse','explorer-creator','explorer-creator','planted','sage-method','planted','planted','sparse','sage-method','explorer-creator','planted']
 for w in course:
  n=w['number']; num=f'{n:02}'; name=label(w)
  chapter,lecture,lab,assignment=paths(w)
@@ -95,7 +95,7 @@ for w in course:
 {link('../'+lecture,'Design for Non-Designers: open Nina’s HTML deck')}. {w['lecture_point']}
 
 ## In-class lab · Nik Bear
-{link('../'+lab,'Open the live Jung AI demo run sheet')}. {w['demo_output']}
+{link('../'+lab,'Open the live Jung AI demo run sheet')}. {PLANS[n]['outcome']}
 
 ## Student assignment
 {link('../'+assignment,'Open the full assignment')}. {w['assignment_title']}. {'Practice before Week 1.' if not n else 'One week after the lab, with the date confirmed in Canvas.'}
@@ -103,43 +103,16 @@ for w in course:
 ## Reading
 {refs}. The companion reading is preserved separately; follow the course assignment below the lecture and lab, not any old submission instructions in the reading.
 """)
- out(lecture,deck(w))
- cid=case_seq[n]
- c=next(x for x in cases if x['id']==cid)
- focus=w['focus']
- out(lab,f"""# In-class lab {num} · {focus}
-
-**Instructor:** Nik Bear · **Project:** Jung AI · **Toolkit:** Madison · **Format:** live demo, not slides · **Time box:** about 20 minutes.
-
-## Before class
-
-- Open the {link('../fixtures/jung-ai/demo.html','offline result-card demo')}, the {link('../fixtures/jung-ai/cases.json','small synthetic dataset')}, and a chat with {link(madison,'Madison')} loaded. Use the offline case selector **{cid}**. The offline card is a prepared fixture, never a live model result.
-- Keep one window on the input, another on the output you can inspect. Use Figma only where available and useful; the pre-worked example needs no API key or external posting.
-- Ask learners to predict: {w['question']}
-
-## Run the worked example
-
-1. **Orient (3 min).** Say what Jung AI is meant to do: help a writer compare brand copy with an intended voice and see the supporting phrases. Results describe the writing, not the person. Read the sample aloud: “{c['input']}”
-2. **Build (8 min).** Begin with `Madison {w['command']}`. {w['lab_demo']}
-3. **Inspect (5 min).** Open the prepared contrast. Expected handoff: {w['demo_output']} Show the input and exact output together, identify what you decided, and name what this run cannot establish. If live behavior differs, keep that result separate and explain what you checked.
-4. **Give students the next move (4 min).** Open the {link('../'+assignment,'student assignment')}; point to the first milestone, the artifact to submit, and the quality criterion before they leave.
-
-Prepared result for the chosen fixture: **{c['verdict']}**. {c['next']}
-
-## Prepared checkpoint · example artifact
-
-- **Worked choice or result:** {w['worked'][0]}
-- **Evidence and boundary:** {w['worked'][1]}
-
-Edit this example in class as the live run warrants. Do not present hypothetical observations as actual user feedback.
-
-## If something breaks
-
-Use the labeled fixture and demonstrate the same inspection manually. Explain what the fixture shows and what was not executed live. Never turn a simulated result into a claim of successful AI execution.
-""")
+ out(lecture,deck({**w,'demo_output':PLANS[n]['outcome']}))
+ out(lab,render_lab(w,lecture,assignment))
  out(assignment,render_brief(w,chapter,lecture,lab))
+for path,body in stage_docs().items():
+ out(path,body)
+out('labs/workbench/studio.html',render_studio(css))
 out('README.md',intro+'\n## Course map\n'+'\n'.join(table))
 for k,lines in indexes.items():
+ if k=='labs':
+  lines=lines[:4]+['The lab sequence builds one product in small slices. Run a local check with `python3 labs/workbench/run.py WEEK` or open the [interactive workbench](workbench/studio.html). Each row names the specific artifact you build or change. See the [project documentation](../fixtures/jung-ai/README.md) for what is illustrative.','','| Week and lab | Lecture principle | Jung AI artifact |','| --- | --- | --- |']+[f"| {link(paths(w)[2].split('/')[1],str(w['number']).zfill(2)+' · '+p['title'])} | {p['principle']} | {p['artifact']} |" for w,p in zip(course,PLANS)]
  out(k+'/README.md',(grading+'\n## Weekly assignments\n\n'+'\n'.join(lines[4:])) if k=='assignments' else mklist(lines))
 out('design-engineering-preview.html',f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Design Engineering · Course Map</title><style>{css}table{{width:100%;border-collapse:collapse;background:white}}td,th{{text-align:left;padding:.65em;border-bottom:1px solid #aaa;vertical-align:top}}th{{background:#000;color:#fff}}.table-wrap{{overflow-x:auto}}</style></head><body><main><header class="slide dark" style="min-height:0"><p class="kicker">Northeastern University · College of Engineering · Faculty review draft</p><h1>Design Engineering</h1><p class="intro">Read the chapter. Watch Nina teach. See Nik Bear build Jung AI live. Take a week to build your own version.</p></header><p>{a('fixtures/jung-ai/demo.html','Open the Jung AI teaching sandbox')}</p><div class="table-wrap"><table><thead><tr><th scope="col">Chapter</th><th scope="col">TL;DR</th><th scope="col">Lecture</th><th scope="col">Lab</th><th scope="col">Assignment</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div></main></body></html>""")
 serialized=json.dumps(cases,ensure_ascii=True).replace('<','\\u003c')
@@ -157,7 +130,8 @@ out('fixtures/jung-ai/README.md',f"""# Jung AI · one project through the course
 
 [Jung AI’s reference repo]({citation}) describes Nina’s design work and an earlier local copy-scoring prototype. This independent classroom build preserves the core task: compare a piece of copy with an intended brand voice and show the signals behind the reading. It does not claim to run the production workflow or establish the validity of Jungian labels or confidence scores.
 
-- [Offline result-card demo](demo.html): select a case, switch label-first/evidence-first, and check quoted phrases.
+- [Progressive live-lab map](../../labs/README.md): build distinct project pieces from scope through release. [Interactive workbench](../../labs/workbench/studio.html) and [local runner](../../labs/workbench/run.py) share the prepared teaching checkpoints.
+- [Offline result-card demo](demo.html): earlier compact overview, not the weekly lab sequence.
 - [Synthetic case data](cases.json): single, mixed, sparse and deliberately planted overclaim cases.
 - In class, Nik Bear works on this project with [Madison]({madison}). Madison is the toolkit, not the product. Model output from a live run is separate from the offline fixture.
 - Students make their own corresponding artifact during the week; for classwork no public posting, scraping, private data or paid API access is required.
@@ -169,6 +143,9 @@ with zipfile.ZipFile(z,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as 
  pack={**files,'fixtures/jung-ai/cases.json':(ROOT/'fixtures/jung-ai/cases.json').read_text(),
  'evidence-templates.md':(ROOT/'evidence-templates.md').read_text(),
  'instructor-notes.md':(ROOT/'instructor-notes.md').read_text()}
+ for p in sorted((ROOT/'labs/workbench').rglob('*')):
+  rel=str(p.relative_to(ROOT))
+  if p.is_file() and '__pycache__' not in rel and rel not in pack: pack[rel]=p.read_bytes()
  for p in sorted((ROOT/'chapters/source').rglob('*')):
   if p.is_file(): pack[str(p.relative_to(ROOT))]=p.read_bytes()
  for path,body in sorted(pack.items()):
@@ -188,8 +165,8 @@ for path,body in outputs.items():
 for path,body in files.items():
  links=(re.findall(r'\]\(([^)]+)\)',body) if path.endswith('.md') else re.findall(r'href="([^"]+)"',body))
  for dest in links:
-  if '://' in dest or not dest.split('#')[0]: continue
-  assert ((ROOT/path).parent/html.unescape(dest.split('#')[0])).exists(),(path,dest)
+  if '://' in dest or not dest.split('#')[0].split('?')[0]: continue
+  assert ((ROOT/path).parent/html.unescape(dest.split('#')[0].split('?')[0])).exists(),(path,dest)
 assert sum(key.startswith('lectures/') and key.endswith('.html') for key in files)==15
 assert all(files[paths(w)[1]].count('aria-roledescription="slide"')==7 for w in course)
 assert all(any(q not in c['input'] for _,q,_ in c['signals'])==(c['id']=='planted') for c in cases)

@@ -6,7 +6,7 @@
 [Design for Non-Designers: open Nina’s HTML deck](../lectures/01-creative-engineer.html). The smallest useful interface tells somebody what to do, what happened and what to do next.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/01-creative-engineer.md). A three-state wireframe and one successful first task.
+[Open the live Jung AI demo run sheet](../labs/01-creative-engineer.md). A minimal paste-to-result prototype with one visible action and source evidence.
 
 ## Student assignment
 [Open the full assignment](../assignments/01-creative-engineer.md). Build the smallest useful handoff. One week after the lab, with the date confirmed in Canvas.

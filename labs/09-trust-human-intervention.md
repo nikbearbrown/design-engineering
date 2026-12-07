@@ -1,29 +1,35 @@
-# In-class lab 09 · Make approval an informed choice
+# Lab 09 · Gate a report without actually publishing it
 
-**Instructor:** Nik Bear · **Project:** Jung AI · **Toolkit:** Madison · **Format:** live demo, not slides · **Time box:** about 20 minutes.
+**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
 
-## Before class
+| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
+| --- | --- | --- |
+| [Make approval an informed choice](../lectures/09-trust-human-intervention.html) | Permission boundary and named review receipt | A local bounded approval flow, with refusal and scope enforced by the sample contract. |
 
-- Open the [offline result-card demo](../fixtures/jung-ai/demo.html), the [small synthetic dataset](../fixtures/jung-ai/cases.json), and a chat with [Madison](https://github.com/nikbearbrown/madison) loaded. Use the offline case selector **planted**. The offline card is a prepared fixture, never a live model result.
-- Keep one window on the input, another on the output you can inspect. Use Figma only where available and useful; the pre-worked example needs no API key or external posting.
-- Ask learners to predict: Can the reviewer see exactly what they are authorizing?
+**Project reference:** [assignments/06b-build-the-recipe/brand_config.json](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06b-build-the-recipe/brand_config.json). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
 
-## Run the worked example
+## Get the screen ready
 
-1. **Orient (3 min).** Say what Jung AI is meant to do: help a writer compare brand copy with an intended voice and see the supporting phrases. Results describe the writing, not the person. Read the sample aloud: “Before you choose, compare each draft against the same evidence. Write down the method so someone else can repeat it.”
-2. **Build (8 min).** Begin with `Madison review-before-launch`. Open a misleading suggested brand claim. Use Madison to draft an approval checklist, inspect the original text and decline the unsupported phrase. Run the contrast with a supported revision and record exactly what is approved; do not publish anything.
-3. **Inspect (5 min).** Open the prepared contrast. Expected handoff: A simulated release gate with a documented human decision and source links. Show the input and exact output together, identify what you decided, and name what this run cannot establish. If live behavior differs, keep that result separate and explain what you checked.
-4. **Give students the next move (4 min).** Open the [student assignment](../assignments/09-trust-human-intervention.md); point to the first milestone, the artifact to submit, and the quality criterion before they leave.
+Start from [Week 8 checkpoint](workbench/08-midterm.md). Open the [Week 9 starter → worked checkpoint](workbench/09-approval.md). Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
 
-Prepared result for the chosen fixture: **Planted overclaim; do not approve**. Decline the claim and require a source span before retrying.
+## Work it live
 
-## Prepared checkpoint · example artifact
+1. **Name the design problem (2 min).** Bring back Nina’s question: *Can the reviewer see exactly what they are authorizing?* Point to the specific part of the product you will change.
+2. **Make the change (8–12 min).** Use `Madison review-before-launch` for a draft or critique, then make the edit yourself. Ask Madison to draft a review-use permission scope. Open the Stage 09 approval demo and attempt a local internal-review export as an unauthorized role, as an authorized role choosing decline, then as an authorized role agreeing to the named draft. Compare responses and how many local receipts exist.
+3. **Show the contrast (4–6 min).** Check that a planted inaccurate quote cannot advance even if the role is authorized. Show scope alongside the receipt. Nothing is sent to Slack, a website or an email inbox.
 
-- **Worked choice or result:** Request: approve suggested caption for internal review only. Evidence: planted Hero quote absent.
-- **Evidence and boundary:** Decision: decline; return to copy editor to supply an exact phrase. No posting or publishing was requested or simulated as completed.
+### Replay the prepared check
 
-Edit this example in class as the live run warrants. Do not present hypothetical observations as actual user feedback.
+From the course repo or unzipped course packet root:
 
-## If something breaks
+```sh
+python3 labs/workbench/run.py 09
+```
 
-Use the labeled fixture and demonstrate the same inspection manually. Explain what the fixture shows and what was not executed live. Never turn a simulated result into a claim of successful AI execution.
+This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+
+**What this does not prove:** The simulation demonstrates the boundary; it is not production access control or proof of external delivery.
+
+## Give students their next step
+
+Open the [one-week assignment](../assignments/09-trust-human-intervention.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.

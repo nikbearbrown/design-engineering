@@ -1,29 +1,35 @@
-# In-class lab 02 · Frame for one audience
+# Lab 02 · Choose the first buyer and first job
 
-**Instructor:** Nik Bear · **Project:** Jung AI · **Toolkit:** Madison · **Format:** live demo, not slides · **Time box:** about 20 minutes.
+**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
 
-## Before class
+| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
+| --- | --- | --- |
+| [Frame for one audience](../lectures/02-problem-design.html) | Launch-scope brief and audience comparison | A one-page scope decision: audience, task, success criterion, excluded features and reversal condition. |
 
-- Open the [offline result-card demo](../fixtures/jung-ai/demo.html), the [small synthetic dataset](../fixtures/jung-ai/cases.json), and a chat with [Madison](https://github.com/nikbearbrown/madison) loaded. Use the offline case selector **sage-method**. The offline card is a prepared fixture, never a live model result.
-- Keep one window on the input, another on the output you can inspect. Use Figma only where available and useful; the pre-worked example needs no API key or external posting.
-- Ask learners to predict: Which promise could a small copy tool support? What evidence is still missing?
+**Project reference:** [assignments/05-conductor-brief/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/05-conductor-brief/README.md). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
 
-## Run the worked example
+## Get the screen ready
 
-1. **Orient (3 min).** Say what Jung AI is meant to do: help a writer compare brand copy with an intended voice and see the supporting phrases. Results describe the writing, not the person. Read the sample aloud: “Before you choose, compare each draft against the same evidence. Write down the method so someone else can repeat it.”
-2. **Build (8 min).** Begin with `Madison write-a-brief`. Use the same sample to pitch a team editor versus a portfolio writer. Create two briefs, identify an assumption in each and choose one audience for the first prototype. Cross out the personality claim.
-3. **Inspect (5 min).** Open the prepared contrast. Expected handoff: An evidence-backed one-page brief and a clearly labeled assumption. Show the input and exact output together, identify what you decided, and name what this run cannot establish. If live behavior differs, keep that result separate and explain what you checked.
-4. **Give students the next move (4 min).** Open the [student assignment](../assignments/02-problem-design.md); point to the first milestone, the artifact to submit, and the quality criterion before they leave.
+Start from [Week 1 checkpoint](workbench/01-handoff.md). Open the [Week 2 starter → worked checkpoint](workbench/02-scope.md). Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
 
-Prepared result for the chosen fixture: **Single (illustrative)**. Keep the method explicit; test whether a new reader can follow the next step.
+## Work it live
 
-## Prepared checkpoint · example artifact
+1. **Name the design problem (2 min).** Bring back Nina’s question: *Which promise could a small copy tool support? What evidence is still missing?* Point to the specific part of the product you will change.
+2. **Make the change (8–12 min).** Use `Madison write-a-brief` for a draft or critique, then make the edit yourself. Give Madison the two starter audiences: brand-team editor about to release one caption, and job seeker revising a portfolio bio. Have it write two one-sentence briefs with a workaround and success criterion each. On-screen choose one to lead the first release, reject personality typing and cut batch collection from the scope.
+3. **Show the contrast (4–6 min).** Compare the two options with the same evidence card. Ask which task can be demonstrated this term and why. Tag the rationale as a scope judgment, not market evidence.
 
-- **Worked choice or result:** First audience: brand editor about to publish a team caption. Alternative: a student polishing a portfolio bio.
-- **Evidence and boundary:** Initial promise: locate copy that drifts from a brief. Reject the promise to identify the person’s personality. Revisit the choice if editors need multi-post analysis before a line review helps.
+### Replay the prepared check
 
-Edit this example in class as the live run warrants. Do not present hypothetical observations as actual user feedback.
+From the course repo or unzipped course packet root:
 
-## If something breaks
+```sh
+python3 labs/workbench/run.py 02
+```
 
-Use the labeled fixture and demonstrate the same inspection manually. Explain what the fixture shows and what was not executed live. Never turn a simulated result into a claim of successful AI execution.
+This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+
+**What this does not prove:** Neither fictional audience scenario is customer research. A market claim needs external evidence.
+
+## Give students their next step
+
+Open the [one-week assignment](../assignments/02-problem-design.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.

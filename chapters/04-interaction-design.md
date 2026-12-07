@@ -6,7 +6,7 @@
 [Design for Non-Designers: open Nina’s HTML deck](../lectures/04-interaction-design.html). A good empty state tells the truth and gives the user a next move.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/04-interaction-design.md). One normal path and one reachable recovery path, with actual observation separately recorded.
+[Open the live Jung AI demo run sheet](../labs/04-interaction-design.md). A working refusal and retry path, separate from a long-enough sample whose evidence remains uncertain.
 
 ## Student assignment
 [Open the full assignment](../assignments/04-interaction-design.md). Design success and recovery. One week after the lab, with the date confirmed in Canvas.

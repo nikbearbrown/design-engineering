@@ -6,7 +6,7 @@
 [Design for Non-Designers: open Nina’s HTML deck](../lectures/03-identity-information-architecture.html). Taste is a valid reason when named. Observations and constraints need inspectable support.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/03-identity-information-architecture.md). Two comparable cards, a recorded observation and a defensible choice.
+[Open the live Jung AI demo run sheet](../labs/03-identity-information-architecture.md). A two-frame controlled comparison and a signed, provisional result-hierarchy decision.
 
 ## Student assignment
 [Open the full assignment](../assignments/03-identity-information-architecture.md). Defend one design decision. One week after the lab, with the date confirmed in Canvas.

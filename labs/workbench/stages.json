@@ -1,0 +1,301 @@
+[
+  {
+    "key": "setup",
+    "start": {
+      "text": "Before publishing this caption, compare each draft against the same evidence. Write down the method so the next editor can repeat the review.",
+      "claimed_phrase": "conquer every obstacle"
+    },
+    "finish": {
+      "observed_phrase": "compare each draft against the same evidence",
+      "claim": "This sample uses a method-oriented phrase.",
+      "not_established": "A personality diagnosis or a calibrated probability."
+    },
+    "show": "Check the planted and corrected quotes. One matches the source; the other does not."
+  },
+  {
+    "key": "handoff",
+    "start": {
+      "display": "Sage 0.81",
+      "next_action": "OK"
+    },
+    "finish": {
+      "title": "Review the evidence for this reading",
+      "excerpt": "compare each draft against the same evidence",
+      "next_action": "Review a phrase to revise"
+    },
+    "show": "In Week 01, try the original and revised result-card actions with the exact same text."
+  },
+  {
+    "key": "scope",
+    "start": {
+      "options": [
+        {
+          "audience": "Brand editor about to post a caption",
+          "workaround": "Reread the brand brief and scan the draft",
+          "first_job": "Locate a specific phrase that drifts from the brief"
+        },
+        {
+          "audience": "Job seeker updating a portfolio bio",
+          "workaround": "Ask a friend how the writing comes across",
+          "first_job": "Compare two revisions of one bio"
+        }
+      ]
+    },
+    "finish": {
+      "audience": "Brand editor",
+      "first_job": "Review a single caption before publication",
+      "scope_cut": [
+        "Personality typing",
+        "Batch collection",
+        "Automatic posting"
+      ],
+      "success": "Locate the passage and identify an edit without interpretation from the instructor",
+      "reversal": "Pilot editors already find passages easily but cannot see patterns across posts",
+      "audience_evidence": "hypothetical teaching comparisons, no customer validation"
+    },
+    "show": "Compare what the same tiny prototype could demonstrate for two audiences. Choose one, and write what would reverse the choice."
+  },
+  {
+    "key": "hierarchy",
+    "start": {
+      "layout": "Label first",
+      "task": "Point to the wording that justifies the suggested edit",
+      "case": "Same text and action on both variants"
+    },
+    "finish": {
+      "layout": "Evidence first for initial review",
+      "comparison_controls": [
+        "Same copy",
+        "Same task",
+        "Same call to action"
+      ],
+      "observation": "pending live reviewer",
+      "rationale": "Prioritize the reviewer’s immediate need to inspect source evidence",
+      "reversal": "Returning editors reach evidence as reliably and faster in the label-first layout"
+    },
+    "show": "Toggle hierarchy in Week 03; record the viewer’s first action before telling them which version you prefer."
+  },
+  {
+    "key": "recovery",
+    "start": {
+      "input": "Better brand copy today.",
+      "error": "Try again."
+    },
+    "finish": {
+      "min_words": 20,
+      "max_chars": 5000,
+      "short_input_status": "too_short",
+      "next_action": "Paste a fuller sample; the current text stays in the box",
+      "scorer_calls_on_refusal": 0
+    },
+    "show": "Use the four-word/longer pair. Notice the same paste box keeps its contents after refusal."
+  },
+  {
+    "key": "statuses",
+    "start": {
+      "mixed": "Red dot",
+      "blocked": "Red dot"
+    },
+    "finish": {
+      "mixed": {
+        "label": "Mixed voice",
+        "symbol": "◐"
+      },
+      "unknown": {
+        "label": "No clear lead",
+        "symbol": "?"
+      },
+      "blocked": {
+        "label": "Review blocked",
+        "symbol": "!"
+      },
+      "surfaces": [
+        "Result",
+        "Review queue"
+      ]
+    },
+    "show": "Make one shared token change (e.g., Mixed voice → Two possible voices) in the demo and verify both surfaces change."
+  },
+  {
+    "key": "context",
+    "start": {
+      "request": "Read this as Sage versus Creator",
+      "input_scope": "Whole guide, project notes, and unrelated concepts"
+    },
+    "finish": {
+      "intent": [
+        "sage",
+        "creator"
+      ],
+      "load": [
+        "source-span.md",
+        "sage.md",
+        "creator.md"
+      ],
+      "exclude": [
+        "explorer.md"
+      ],
+      "missing": "stop; ask for missing approved reference"
+    },
+    "show": "Compare the exact list of opened files. Try a missing or mistyped label without substituting a random source."
+  },
+  {
+    "key": "handoff-loop",
+    "start": {
+      "steps": [
+        "Paste",
+        "Score",
+        "Show result without checking"
+      ]
+    },
+    "finish": {
+      "steps": [
+        "Validate input",
+        "Collect candidate quote and reading",
+        "Check literal span",
+        "Hand to human reviewer"
+      ],
+      "allowed_output": "local draft only",
+      "invalid_quote": "stop; no approval or release"
+    },
+    "show": "Replay supported and planted handoffs and inspect the stage at which they differ."
+  },
+  {
+    "key": "midterm",
+    "start": {
+      "claim": "Jung AI detects archetypes reliably"
+    },
+    "finish": {
+      "claim": "The classroom prototype displays copy evidence and refuses undersized input before a scoring handoff",
+      "demo": [
+        "Normal caption→source excerpt",
+        "Short caption→refusal"
+      ],
+      "decision": "Evidence before label for the first-time review task",
+      "unproven": "Scoring accuracy and production reliability"
+    },
+    "show": "Open the two replay records and defend the Week 03 choice without AI drafting your answer during the defense."
+  },
+  {
+    "key": "approval",
+    "start": {
+      "action": "Approve",
+      "target": "unspecified"
+    },
+    "finish": {
+      "action": "Approve local review draft",
+      "authorized_role": "brand-editor",
+      "scope": "review-only",
+      "receipt_only_for": "authorized explicit approval of eligible handoff",
+      "no_receipt": [
+        "wrong role",
+        "decline",
+        "invalid source span"
+      ],
+      "external_side_effects": 0
+    },
+    "show": "Test three ways not to create a receipt, then use the one allowed route."
+  },
+  {
+    "key": "falsifiability",
+    "start": {
+      "check": "nonempty quote field"
+    },
+    "finish": {
+      "automated_criteria": "literal source phrase exists",
+      "expected": {
+        "supported": "present",
+        "absent": "absent",
+        "irrelevant": "present, human relevance review still required"
+      },
+      "human_question": "How does this phrase support the proposed interpretation?"
+    },
+    "show": "Run the weak test as an expected failure. Run the scoped test separately and point to the exact-but-irrelevant case."
+  },
+  {
+    "key": "trace",
+    "start": {
+      "log": "raw copy plus generic failure"
+    },
+    "finish": {
+      "retained": [
+        "run_id",
+        "stage",
+        "status",
+        "reason"
+      ],
+      "omitted": [
+        "raw copy",
+        "identity",
+        "model transcript"
+      ],
+      "states": [
+        "not_scored",
+        "scoring_unavailable",
+        "unknown"
+      ]
+    },
+    "show": "Compare three distinct redacted events and their human status. Verify the private-copy sentinel is absent."
+  },
+  {
+    "key": "portfolio",
+    "start": {
+      "claim": "I built an accurate AI classifier"
+    },
+    "finish": {
+      "claims": [
+        {
+          "claim": "Too-short copy stops before scoring",
+          "proof": "Week 04 recovery check"
+        },
+        {
+          "claim": "An invented quote blocks review",
+          "proof": "Week 10 exact-span check"
+        }
+      ],
+      "attribution": "Reference designs: Nina/Jung AI project; teaching runner: course adaptation; suggestions: Madison when actually run",
+      "limits": "No classification accuracy or production claims"
+    },
+    "show": "Ask a cold reader to open each proof path without narration or explicitly label your self-walkthrough."
+  },
+  {
+    "key": "critique",
+    "start": {
+      "comment": "Looks good, add motion"
+    },
+    "finish": {
+      "stimulus": "Prepared example, not an observed learner result",
+      "issue": "A score-first card can hide the source shortcut",
+      "change": "Put quotation evidence before the score",
+      "retest": "Same copy and task, fresh reviewer, record first action",
+      "status": "pending classroom observation"
+    },
+    "show": "Open the critique card, show the two states, make one change and leave retest pending unless it is actually observed."
+  },
+  {
+    "key": "release",
+    "start": {
+      "claim": "Ready to deploy; AI approved"
+    },
+    "finish": {
+      "scope": "classroom teaching runner only",
+      "checks": [
+        "Short input refuses",
+        "Exact phrase reaches review",
+        "Absent phrase stops",
+        "Declined approval yields no receipt"
+      ],
+      "human_signoff": {
+        "status": "pending",
+        "owner": null,
+        "date": null
+      },
+      "out_of_scope": [
+        "production deployment",
+        "scoring validity",
+        "external posting"
+      ]
+    },
+    "show": "Run the four tracked checks and show that passing automation does not fill in the human release approval."
+  }
+]

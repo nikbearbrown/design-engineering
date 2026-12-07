@@ -2,7 +2,8 @@
 
 [Jung AI’s reference repo](https://github.com/nikbearbrown/jung-ai/tree/cf8cce2680730daed5ee540b20b320ee32a4e286) describes Nina’s design work and an earlier local copy-scoring prototype. This independent classroom build preserves the core task: compare a piece of copy with an intended brand voice and show the signals behind the reading. It does not claim to run the production workflow or establish the validity of Jungian labels or confidence scores.
 
-- [Offline result-card demo](demo.html): select a case, switch label-first/evidence-first, and check quoted phrases.
+- [Progressive live-lab map](../../labs/README.md): build distinct project pieces from scope through release. [Interactive workbench](../../labs/workbench/studio.html) and [local runner](../../labs/workbench/run.py) share the prepared teaching checkpoints.
+- [Offline result-card demo](demo.html): earlier compact overview, not the weekly lab sequence.
 - [Synthetic case data](cases.json): single, mixed, sparse and deliberately planted overclaim cases.
 - In class, Nik Bear works on this project with [Madison](https://github.com/nikbearbrown/madison). Madison is the toolkit, not the product. Model output from a live run is separate from the offline fixture.
 - Students make their own corresponding artifact during the week; for classwork no public posting, scraping, private data or paid API access is required.

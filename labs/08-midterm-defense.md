@@ -1,29 +1,35 @@
-# In-class lab 08 · Defend a slice, not a roadmap
+# Lab 08 · Defend the single-caption slice
 
-**Instructor:** Nik Bear · **Project:** Jung AI · **Toolkit:** Madison · **Format:** live demo, not slides · **Time box:** about 20 minutes.
+**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
 
-## Before class
+| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
+| --- | --- | --- |
+| [Defend a slice, not a roadmap](../lectures/08-midterm-defense.html) | Midterm demo evidence sheet, ordinary and boundary case | A midterm defense packet with two replayable cases, an owned decision, and a clear limit. |
 
-- Open the [offline result-card demo](../fixtures/jung-ai/demo.html), the [small synthetic dataset](../fixtures/jung-ai/cases.json), and a chat with [Madison](https://github.com/nikbearbrown/madison) loaded. Use the offline case selector **sage-method**. The offline card is a prepared fixture, never a live model result.
-- Keep one window on the input, another on the output you can inspect. Use Figma only where available and useful; the pre-worked example needs no API key or external posting.
-- Ask learners to predict: What does this demo show, and what does it not show?
+**Project reference:** [assignments/06a-wrap-your-tool/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/06a-wrap-your-tool/README.md). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
 
-## Run the worked example
+## Get the screen ready
 
-1. **Orient (3 min).** Say what Jung AI is meant to do: help a writer compare brand copy with an intended voice and see the supporting phrases. Results describe the writing, not the person. Read the sample aloud: “Before you choose, compare each draft against the same evidence. Write down the method so someone else can repeat it.”
-2. **Build (8 min).** Begin with `Madison defend-a-design`. Ask Madison to suggest hard reviewer questions. Close the chat, demo the Sage and sparse examples, open the source when asked, and explain why the uncertainty card comes before the rewrite action.
-3. **Inspect (5 min).** Open the prepared contrast. Expected handoff: A midterm demo path, one evidence link and a short rationale recorded in the presenter’s own words. Show the input and exact output together, identify what you decided, and name what this run cannot establish. If live behavior differs, keep that result separate and explain what you checked.
-4. **Give students the next move (4 min).** Open the [student assignment](../assignments/08-midterm-defense.md); point to the first milestone, the artifact to submit, and the quality criterion before they leave.
+Start from [Week 7 checkpoint](workbench/07-handoff-loop.md). Open the [Week 8 starter → worked checkpoint](workbench/08-midterm.md). Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
 
-Prepared result for the chosen fixture: **Single (illustrative)**. Keep the method explicit; test whether a new reader can follow the next step.
+## Work it live
 
-## Prepared checkpoint · example artifact
+1. **Name the design problem (2 min).** Bring back Nina’s question: *What does this demo show, and what does it not show?* Point to the specific part of the product you will change.
+2. **Make the change (8–12 min).** Use `Madison defend-a-design` for a draft or critique, then make the edit yourself. Use Madison to generate two tough reviewer questions from the scope brief, then close the chat. Demonstrate the single-caption flow and the short-input stop. Point to the Week 03 information-order decision and say why you chose it without asking AI to answer.
+3. **Show the contrast (4–6 min).** Use the evidence sheet to distinguish the saved reference project's reported history, the classroom runner, and any live Madison run you just performed. Have a reviewer ask for one proof file and open it.
 
-- **Worked choice or result:** Working claim: the teaching card separates copy from its interpretation and permits an exact phrase check.
-- **Evidence and boundary:** Show a supported and a sparse card. Defend not inventing a lead for sparse text; no claim about classifier accuracy.
+### Replay the prepared check
 
-Edit this example in class as the live run warrants. Do not present hypothetical observations as actual user feedback.
+From the course repo or unzipped course packet root:
 
-## If something breaks
+```sh
+python3 labs/workbench/run.py 08
+```
 
-Use the labeled fixture and demonstrate the same inspection manually. Explain what the fixture shows and what was not executed live. Never turn a simulated result into a claim of successful AI execution.
+This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+
+**What this does not prove:** A demo of the fixture path does not substantiate the reference project’s reported accuracy or production status.
+
+## Give students their next step
+
+Open the [one-week assignment](../assignments/08-midterm-defense.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.

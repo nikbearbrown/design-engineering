@@ -6,7 +6,7 @@
 [Design for Non-Designers: open Nina’s HTML deck](../lectures/02-problem-design.html). Audience and task change the promise, not just the greeting.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/02-problem-design.md). An evidence-backed one-page brief and a clearly labeled assumption.
+[Open the live Jung AI demo run sheet](../labs/02-problem-design.md). A one-page scope decision: audience, task, success criterion, excluded features and reversal condition.
 
 ## Student assignment
 [Open the full assignment](../assignments/02-problem-design.md). Write the opportunity brief. One week after the lab, with the date confirmed in Canvas.

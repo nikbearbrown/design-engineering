@@ -1,29 +1,35 @@
-# In-class lab 05 · Repeat meaning, not only color
+# Lab 05 · Create a reusable result-status component
 
-**Instructor:** Nik Bear · **Project:** Jung AI · **Toolkit:** Madison · **Format:** live demo, not slides · **Time box:** about 20 minutes.
+**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
 
-## Before class
+| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
+| --- | --- | --- |
+| [Repeat meaning, not only color](../lectures/05-design-systems.html) | Token-driven status component shared in two views | A named status component with reusable semantic names, labels and symbols in two views. |
 
-- Open the [offline result-card demo](../fixtures/jung-ai/demo.html), the [small synthetic dataset](../fixtures/jung-ai/cases.json), and a chat with [Madison](https://github.com/nikbearbrown/madison) loaded. Use the offline case selector **explorer-creator**. The offline card is a prepared fixture, never a live model result.
-- Keep one window on the input, another on the output you can inspect. Use Figma only where available and useful; the pre-worked example needs no API key or external posting.
-- Ask learners to predict: How would a person identify the state with color removed?
+**Project reference:** [assignments/08-visual-identity-and-wireframes/style-guide/contrast-report.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/08-visual-identity-and-wireframes/style-guide/contrast-report.md). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
 
-## Run the worked example
+## Get the screen ready
 
-1. **Orient (3 min).** Say what Jung AI is meant to do: help a writer compare brand copy with an intended voice and see the supporting phrases. Results describe the writing, not the person. Read the sample aloud: “Leave the familiar trail. Mix shapes no one has put together and build a version that feels like yours.”
-2. **Build (8 min).** Begin with `Madison build-a-brand-guide`. Compare two result badges, define a token and a readable state label, then apply them to two fixture cards. Change the rule once; show both instances and the version record. Use Figma when available, otherwise use the included HTML design.
-3. **Inspect (5 min).** Open the prepared contrast. Expected handoff: A small reusable component rule and two visible instances before and after a change. Show the input and exact output together, identify what you decided, and name what this run cannot establish. If live behavior differs, keep that result separate and explain what you checked.
-4. **Give students the next move (4 min).** Open the [student assignment](../assignments/05-design-systems.md); point to the first milestone, the artifact to submit, and the quality criterion before they leave.
+Start from [Week 4 checkpoint](workbench/04-recovery.md). Open the [Week 5 starter → worked checkpoint](workbench/05-statuses.md). Open the [interactive Week 5 surface](workbench/studio.html?week=05) before class. Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
 
-Prepared result for the chosen fixture: **Mixed (illustrative)**. Decide whether exploration or making should lead; preserve both if the mix is intentional.
+## Work it live
 
-## Prepared checkpoint · example artifact
+1. **Name the design problem (2 min).** Bring back Nina’s question: *How would a person identify the state with color removed?* Point to the specific part of the product you will change.
+2. **Make the change (8–12 min).** Use `Madison build-a-brand-guide` for a draft or critique, then make the edit yourself. Open the status demo with its Result and Review surfaces. Ask Madison to turn the product states into a semantic token table with readable labels and non-color cues. Change one label in the shared token definition, then show what updates in both surfaces. Use a Figma component only if you have an editable teaching copy.
+3. **Show the contrast (4–6 min).** Turn colors off using the Workbench control and still identify both statuses. Try Mixed and Unknown; verify they are distinct. Do not claim contrast conformance from a palette alone.
 
-- **Worked choice or result:** State rule: unknown uses the words “Not enough evidence,” not color alone. Mixed uses both named interpretations.
-- **Evidence and boundary:** Two instances: result badge and review-list status. In the classroom fixture, compare the visible wording and record which version changes after a rule revision.
+### Replay the prepared check
 
-Edit this example in class as the live run warrants. Do not present hypothetical observations as actual user feedback.
+From the course repo or unzipped course packet root:
 
-## If something breaks
+```sh
+python3 labs/workbench/run.py 05
+```
 
-Use the labeled fixture and demonstrate the same inspection manually. Explain what the fixture shows and what was not executed live. Never turn a simulated result into a claim of successful AI execution.
+This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+
+**What this does not prove:** The toggle demonstrates non-color cues, not a full accessibility audit.
+
+## Give students their next step
+
+Open the [one-week assignment](../assignments/05-design-systems.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.

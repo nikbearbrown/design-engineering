@@ -6,7 +6,7 @@
 [Design for Non-Designers: open Nina’s HTML deck](../lectures/14-final-reviews-synthesis.html). Submission is a human authorization: name what was tested and what remains open.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/14-final-reviews-synthesis.md). A reviewable release checklist with a signed limited claim and replayable evidence.
+[Open the live Jung AI demo run sheet](../labs/14-final-reviews-synthesis.md). A classroom release manifest with linked checks and explicit human sign-off fields.
 
 ## Student assignment
 [Open the full assignment](../assignments/14-final-reviews-synthesis.md). Release and defend your final experience. One week after the lab, with the date confirmed in Canvas.

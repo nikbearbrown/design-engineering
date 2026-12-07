@@ -6,7 +6,7 @@
 [Design for Non-Designers: open Nina’s HTML deck](../lectures/08-midterm-defense.html). A strong demo shows working behavior and one decision the builder can defend without help.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/08-midterm-defense.md). A midterm demo path, one evidence link and a short rationale recorded in the presenter’s own words.
+[Open the live Jung AI demo run sheet](../labs/08-midterm-defense.md). A midterm defense packet with two replayable cases, an owned decision, and a clear limit.
 
 ## Student assignment
 [Open the full assignment](../assignments/08-midterm-defense.md). Present and defend a working slice. One week after the lab, with the date confirmed in Canvas.

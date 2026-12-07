@@ -1,29 +1,35 @@
-# In-class lab 03 · Give your choice a reason
+# Lab 03 · Choose the result hierarchy
 
-**Instructor:** Nik Bear · **Project:** Jung AI · **Toolkit:** Madison · **Format:** live demo, not slides · **Time box:** about 20 minutes.
+**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
 
-## Before class
+| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
+| --- | --- | --- |
+| [Give your choice a reason](../lectures/03-identity-information-architecture.html) | Controlled score-first/evidence-first comparison | A two-frame controlled comparison and a signed, provisional result-hierarchy decision. |
 
-- Open the [offline result-card demo](../fixtures/jung-ai/demo.html), the [small synthetic dataset](../fixtures/jung-ai/cases.json), and a chat with [Madison](https://github.com/nikbearbrown/madison) loaded. Use the offline case selector **sage-method**. The offline card is a prepared fixture, never a live model result.
-- Keep one window on the input, another on the output you can inspect. Use Figma only where available and useful; the pre-worked example needs no API key or external posting.
-- Ask learners to predict: Which layout helps a writer revise a line? What result might change your mind?
+**Project reference:** [assignments/08-visual-identity-and-wireframes/README.md](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/08-visual-identity-and-wireframes/README.md). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
 
-## Run the worked example
+## Get the screen ready
 
-1. **Orient (3 min).** Say what Jung AI is meant to do: help a writer compare brand copy with an intended voice and see the supporting phrases. Results describe the writing, not the person. Read the sample aloud: “Before you choose, compare each draft against the same evidence. Write down the method so someone else can repeat it.”
-2. **Build (8 min).** Begin with `Madison defend-a-design`. Open both result-card variants in the fixture. Run the same sample through each. Have a viewer identify the evidence without instruction. Ask Madison for the strongest argument for each, then write your own signed choice and reversal condition.
-3. **Inspect (5 min).** Open the prepared contrast. Expected handoff: Two comparable cards, a recorded observation and a defensible choice. Show the input and exact output together, identify what you decided, and name what this run cannot establish. If live behavior differs, keep that result separate and explain what you checked.
-4. **Give students the next move (4 min).** Open the [student assignment](../assignments/03-identity-information-architecture.md); point to the first milestone, the artifact to submit, and the quality criterion before they leave.
+Start from [Week 2 checkpoint](workbench/02-scope.md). Open the [Week 3 starter → worked checkpoint](workbench/03-hierarchy.md). Open the [interactive Week 3 surface](workbench/studio.html?week=03) before class. Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
 
-Prepared result for the chosen fixture: **Single (illustrative)**. Keep the method explicit; test whether a new reader can follow the next step.
+## Work it live
 
-## Prepared checkpoint · example artifact
+1. **Name the design problem (2 min).** Bring back Nina’s question: *Which layout helps a writer revise a line? What result might change your mind?* Point to the specific part of the product you will change.
+2. **Make the change (8–12 min).** Use `Madison defend-a-design` for a draft or critique, then make the edit yourself. Open both Workbench layouts with the same Sage-inspired sample. Use the same task: ‘Point to the wording that justifies the suggested edit.’ Ask Madison to formulate the strongest case for each, then hold the sample and actions fixed and change only information order. In Figma this is the equivalent of two frames on a teaching copy of the Result screen.
+3. **Show the contrast (4–6 min).** Have a viewer attempt the task on both, note first action and order, then record a choice with a reversal condition. If you only walk through the example, leave the observation field empty.
 
-- **Worked choice or result:** Choose evidence first for the first-time writer; retain label first as a candidate for returning editors.
-- **Evidence and boundary:** Use the same Sage text in both cards. Ask the reviewer to point to a phrase before naming the archetype. The choice is provisional until a real viewer tries the task.
+### Replay the prepared check
 
-Edit this example in class as the live run warrants. Do not present hypothetical observations as actual user feedback.
+From the course repo or unzipped course packet root:
 
-## If something breaks
+```sh
+python3 labs/workbench/run.py 03
+```
 
-Use the labeled fixture and demonstrate the same inspection manually. Explain what the fixture shows and what was not executed live. Never turn a simulated result into a claim of successful AI execution.
+This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+
+**What this does not prove:** A single walkthrough or user does not establish general usability, and the illustrative number is not calibrated confidence.
+
+## Give students their next step
+
+Open the [one-week assignment](../assignments/03-identity-information-architecture.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.

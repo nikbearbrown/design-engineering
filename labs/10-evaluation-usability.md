@@ -1,29 +1,37 @@
-# In-class lab 10 · A test has to be able to disagree
+# Lab 10 · Test the quote checker against the wrong cases
 
-**Instructor:** Nik Bear · **Project:** Jung AI · **Toolkit:** Madison · **Format:** live demo, not slides · **Time box:** about 20 minutes.
+**Nik Bear · live Jung AI build using Madison.** This is the worked class example, not the student hand-in.
 
-## Before class
+| From Nina’s lecture | What changes in Jung AI | What to show before moving on |
+| --- | --- | --- |
+| [A test has to be able to disagree](../lectures/10-evaluation-usability.html) | Control/negative/irrelevance test suite | A regression suite with a deliberate failing weak check and a separate human evaluation boundary. |
 
-- Open the [offline result-card demo](../fixtures/jung-ai/demo.html), the [small synthetic dataset](../fixtures/jung-ai/cases.json), and a chat with [Madison](https://github.com/nikbearbrown/madison) loaded. Use the offline case selector **planted**. The offline card is a prepared fixture, never a live model result.
-- Keep one window on the input, another on the output you can inspect. Use Figma only where available and useful; the pre-worked example needs no API key or external posting.
-- Ask learners to predict: What does the script check that a human does not need to? What still needs a human?
+**Project reference:** [assignments/04-scale-and-intelligence/pipeline/check_handoff.py](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/pipeline/check_handoff.py). The lab is a safe classroom adaptation of that source, not a change to the original Jung AI repo.
 
-## Run the worked example
+## Get the screen ready
 
-1. **Orient (3 min).** Say what Jung AI is meant to do: help a writer compare brand copy with an intended voice and see the supporting phrases. Results describe the writing, not the person. Read the sample aloud: “Before you choose, compare each draft against the same evidence. Write down the method so someone else can repeat it.”
-2. **Build (8 min).** Begin with `Madison check-claims`. Ask Madison to produce a test card, then use the synthetic phrase checker. Walk the matching and planted nonmatching records. Add the harder exact-but-irrelevant contrast and ask a human why it fails the usefulness criterion. Show the difference between source presence and support.
-3. **Inspect (5 min).** Open the prepared contrast. Expected handoff: A reproducible positive and negative test, plus a qualitative reviewer task. Show the input and exact output together, identify what you decided, and name what this run cannot establish. If live behavior differs, keep that result separate and explain what you checked.
-4. **Give students the next move (4 min).** Open the [student assignment](../assignments/10-evaluation-usability.md); point to the first milestone, the artifact to submit, and the quality criterion before they leave.
+Start from [Week 9 checkpoint](workbench/09-approval.md). Open the [Week 10 starter → worked checkpoint](workbench/10-falsifiability.md). Load [Madison](https://github.com/nikbearbrown/madison) using an approved assistant. The local workbench does not call any model or external service.
 
-Prepared result for the chosen fixture: **Planted overclaim; do not approve**. Decline the claim and require a source span before retrying.
+## Work it live
 
-## Prepared checkpoint · example artifact
+1. **Name the design problem (2 min).** Bring back Nina’s question: *What does the script check that a human does not need to? What still needs a human?* Point to the specific part of the product you will change.
+2. **Make the change (8–12 min).** Use `Madison check-claims` for a draft or critique, then make the edit yourself. Ask Madison to propose what a quote check can prove, then run the prepared weak and scoped checks separately. The weak checker accepts nonempty quotes; it should fail on the planted absent-quote case. The scoped checker verifies text presence and still passes a real but irrelevant quote. Add an explicit human task about whether the quote supports the label.
+3. **Show the contrast (4–6 min).** Run the checks and inspect the exact expected failure. In a peer check, ask for the argument connecting the quote to the label, not simply a thumbs-up. Keep that judgment out of the deterministic validity claim.
 
-- **Worked choice or result:** Positive: all the Sage-case phrases are present. Negative: the planted Hero phrase is absent.
-- **Evidence and boundary:** Human contrast: a real exact quote can still be irrelevant to the proposed archetype. Have a reviewer articulate the difference, rather than promoting the script’s pass to a validity claim.
+### Replay the prepared check
 
-Edit this example in class as the live run warrants. Do not present hypothetical observations as actual user feedback.
+From the course repo or unzipped course packet root:
 
-## If something breaks
+```sh
+python3 labs/workbench/run.py 10
+python3 labs/workbench/run.py --check weak  # expected: one failed test
+python3 labs/workbench/run.py --check scoped  # expected: all three tests pass
+```
 
-Use the labeled fixture and demonstrate the same inspection manually. Explain what the fixture shows and what was not executed live. Never turn a simulated result into a claim of successful AI execution.
+This command replays course data, not an AI response. Use the visible classroom interface or edit the starter artifact during class, then compare your result with the prepared checkpoint. If live Madison does not run, show the local behavior and mark the model step **not run**.
+
+**What this does not prove:** Literal quote presence is useful, but it is not proof of archetype accuracy, validity, or usefulness.
+
+## Give students their next step
+
+Open the [one-week assignment](../assignments/10-evaluation-usability.md). Point to the part that applies the same method on their own project. They submit their own equivalent artifact and evidence, not the classroom checkpoint.

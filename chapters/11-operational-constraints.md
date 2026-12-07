@@ -6,7 +6,7 @@
 [Design for Non-Designers: open Nina’s HTML deck](../lectures/11-operational-constraints.html). A trace records an event; a useful status explains what the person can do with it.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/11-operational-constraints.md). A redacted trace and a human-readable status for an unresolved result.
+[Open the live Jung AI demo run sheet](../labs/11-operational-constraints.md). A redacted trace plus a human-readable result, with three distinguishable states.
 
 ## Student assignment
 [Open the full assignment](../assignments/11-operational-constraints.md). Document an interpretable failure. One week after the lab, with the date confirmed in Canvas.
