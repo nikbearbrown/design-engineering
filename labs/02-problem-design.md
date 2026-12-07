@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/02-problem-design.html)
+
 ## 1. Executive summary
 
 Choose which Jung AI audience to build for first. A clear audience tells us what the first useful version should do and what can wait.

@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/04-interaction-design.html)
+
 ## 1. Executive summary
 
 Design the next step when Jung AI refuses a very short draft. The writer should know that nothing was scored and be able to try again without losing their place.

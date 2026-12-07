@@ -3,10 +3,10 @@
 **TL;DR:** Group 2 demos with the same criteria; both groups submit revised work, evidence, and a record of human sign-off.
 
 ## Lecture · Nina Harris
-[Design for Non-Designers: open Nina’s HTML deck](../lectures/14-final-reviews-synthesis.html). Submission is a human authorization: name what was tested and what remains open.
+[Design for Non-Designers lecture slot](../lectures/14-final-reviews-synthesis.html). Nina’s source materials are pending.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/14-final-reviews-synthesis.md). A versioned classroom proof packet with a named approval still pending, plus a list of evidence required before public release.
+[Open the process slides](../lab-decks/14-final-reviews-synthesis.html) · [Open the live demo run sheet](../labs/14-final-reviews-synthesis.md). A versioned classroom proof packet with a named approval still pending, plus a list of evidence required before public release.
 
 ## Student assignment
 [Open the full assignment](../assignments/14-final-reviews-synthesis.md). Release and defend your final experience. One week after the lab, with the date confirmed in Canvas.

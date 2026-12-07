@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/05-design-systems.html)
+
 ## 1. Executive summary
 
 Make it easy to tell which two brand styles lead in a Jung AI result, even in grayscale. The user should not have to guess which color means first place.

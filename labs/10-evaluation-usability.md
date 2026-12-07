@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/10-evaluation-usability.html)
+
 ## 1. Executive summary
 
 Show that a quote check can catch made-up evidence in a Jung AI result. Then show what that test cannot tell us about the meaning of an accurate quote.

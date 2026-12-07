@@ -1,6 +1,6 @@
 # Lectures · Nina Harris
 
-Open the HTML files locally, or [download the course packet](../downloads/design-engineering-decks.zip). Use Next or the arrow keys to reveal ideas. The Notes button shows presenter notes. Reduced-motion settings are respected.
+The links below are Nina’s lecture slots. Her materials have not yet been incorporated. The earlier [process-oriented drafts](../lecture-drafts/README.md) are archived, not her lectures. The separate [lab process decks](../lab-decks/README.md) are ready for review.
 
 - [00 · Start here: Use Madison](00-start-here.html)
 - [01 · The Creative Engineer](01-creative-engineer.html)

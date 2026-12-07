@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/13-final-reviews-group-one.html)
+
 ## 1. Executive summary
 
 Compare two small Jung AI marks and ask whether a viewer can tell what they’re looking at. The point is to turn ‘I like this’ into a critique the next designer can investigate.

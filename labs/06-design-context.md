@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/06-design-context.html)
+
 ## 1. Executive summary
 
 Design a small set of instructions for checking a Jung AI quotation without dragging in everything the product knows about brand voice. The goal is faster, clearer review without changing what the full scorer evaluates.

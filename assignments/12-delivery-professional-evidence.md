@@ -1,6 +1,6 @@
 # Week 12 assignment · Build a checkable portfolio case study
 
-[Chapter](../chapters/12-delivery-professional-evidence.md) · [Nina’s lecture](../lectures/12-delivery-professional-evidence.html) · [Nik Bear’s worked lab](../labs/12-delivery-professional-evidence.md) · [Grading guide](README.md)
+[Chapter](../chapters/12-delivery-professional-evidence.md) · [Nina’s lecture slot](../lectures/12-delivery-professional-evidence.html) · [Nik Bear’s worked lab](../labs/12-delivery-professional-evidence.md) · [Grading guide](README.md)
 
 **When:** One week after the corresponding lab; Canvas confirms the actual deadline. **Points:** 100 points (80 requirements + up to 20 relative quality).
 

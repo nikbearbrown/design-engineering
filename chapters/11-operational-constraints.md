@@ -3,10 +3,10 @@
 **TL;DR:** Make failures understandable: keep private data out of logs, preserve enough evidence to investigate, and explain what the system could not verify.
 
 ## Lecture · Nina Harris
-[Design for Non-Designers: open Nina’s HTML deck](../lectures/11-operational-constraints.html). A trace records an event; a useful status explains what the person can do with it.
+[Design for Non-Designers lecture slot](../lectures/11-operational-constraints.html). Nina’s source materials are pending.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/11-operational-constraints.md). A pair of views: structured event fields and plain-language state, connected without exposing the draft.
+[Open the process slides](../lab-decks/11-operational-constraints.html) · [Open the live demo run sheet](../labs/11-operational-constraints.md). A pair of views: structured event fields and plain-language state, connected without exposing the draft.
 
 ## Student assignment
 [Open the full assignment](../assignments/11-operational-constraints.md). Document an interpretable failure. One week after the lab, with the date confirmed in Canvas.

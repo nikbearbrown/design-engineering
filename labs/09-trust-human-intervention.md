@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/09-trust-human-intervention.html)
+
 ## 1. Executive summary
 
 Design a review gate that makes clear who can authorize a Jung AI run. A passing budget or input check should not make it appear that a person approved the run.

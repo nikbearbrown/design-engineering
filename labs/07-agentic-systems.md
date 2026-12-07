@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/07-agentic-systems.html)
+
 ## 1. Executive summary
 
 Build a stop point in the Jung AI workflow so a draft interpretation cannot advance on the strength of a fabricated quote. The person reviewing the draft should be able to decide what happens after seeing the evidence.

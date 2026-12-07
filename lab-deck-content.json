@@ -1,0 +1,572 @@
+[
+  {
+    "n": 0,
+    "headline": "Voice, not identity",
+    "cases": [
+      [
+        "Draft copy",
+        "‘check the evidence with us’"
+      ],
+      [
+        "One original reading",
+        "Sage 85 · Rebel 55 · Single"
+      ]
+    ],
+    "steps": [
+      [
+        "Read the result",
+        "Notice the score is not a probability."
+      ],
+      [
+        "Ask Madison",
+        "Draft two sentences about this text, not its author."
+      ],
+      [
+        "Check the words",
+        "Find the phrase in the source before keeping the sentence."
+      ]
+    ],
+    "outcomes": [
+      [
+        "Quote and limits clear",
+        "A match is exact and the wording stays sample-specific."
+      ],
+      [
+        "Overclaim",
+        "‘You are a Sage’ or ‘85% sure’."
+      ]
+    ]
+  },
+  {
+    "n": 1,
+    "headline": "Give the writer a next move",
+    "cases": [
+      [
+        "Saved copy result",
+        "No clear leading style"
+      ],
+      [
+        "Target comparison",
+        "Not checked: no target supplied"
+      ]
+    ],
+    "steps": [
+      [
+        "Open the before card",
+        "Show the label and a generic OK button."
+      ],
+      [
+        "Draft a useful action",
+        "Ask Madison for a way to reach the evidence."
+      ],
+      [
+        "Try the same task",
+        "Point to a phrase to review without coaching."
+      ]
+    ],
+    "outcomes": [
+      [
+        "Action is findable",
+        "A reviewer knows what to inspect and why."
+      ],
+      [
+        "Misread as mismatch",
+        "A missing comparison is not a failed comparison."
+      ]
+    ]
+  },
+  {
+    "n": 2,
+    "headline": "Choose the first audience",
+    "cases": [
+      [
+        "Brand editor",
+        "A caption is about to go out."
+      ],
+      [
+        "Portfolio writer",
+        "A public biography needs revision."
+      ]
+    ],
+    "steps": [
+      [
+        "Set the same scope",
+        "One draft, one quote, no publishing."
+      ],
+      [
+        "Draft two briefs",
+        "Use Madison to state role, workaround and visible success."
+      ],
+      [
+        "Pick a route",
+        "Name what you will not build and when to switch."
+      ]
+    ],
+    "outcomes": [
+      [
+        "Concrete first job",
+        "A reviewer can see who this helps and when."
+      ],
+      [
+        "Audience too broad",
+        "‘Everyone who writes’ does not guide the prototype."
+      ]
+    ]
+  },
+  {
+    "n": 3,
+    "headline": "Choose what appears first",
+    "cases": [
+      [
+        "Same text, three readings",
+        "Creator stays first: 58, 74, 56."
+      ],
+      [
+        "Category changes",
+        "Confused → Single → Mixed"
+      ]
+    ],
+    "steps": [
+      [
+        "Make two versions",
+        "Show the lead first in A; show variation first in B."
+      ],
+      [
+        "Hold the task fixed",
+        "Ask whether an editor should act on just one label."
+      ],
+      [
+        "Record the first answer",
+        "Use Madison for arguments, not the final judgment."
+      ]
+    ],
+    "outcomes": [
+      [
+        "Design reveals variance",
+        "Reader distinguishes the stable lead from changing category."
+      ],
+      [
+        "Design hides variance",
+        "Reader concludes all three runs agreed."
+      ]
+    ]
+  },
+  {
+    "n": 4,
+    "headline": "Let the writer try again",
+    "cases": [
+      [
+        "Input",
+        "‘Better brand copy today.’ Four words."
+      ],
+      [
+        "Original refusal",
+        "Minimum 20 words; zero model calls."
+      ]
+    ],
+    "steps": [
+      [
+        "Trigger refusal",
+        "Show the original text before touching the screen."
+      ],
+      [
+        "Revise the status",
+        "Use Madison to name the issue and one next action."
+      ],
+      [
+        "Recover",
+        "Keep draft text, add enough copy, resubmit."
+      ]
+    ],
+    "outcomes": [
+      [
+        "Clear recovery",
+        "Writer knows nothing was scored and can retry."
+      ],
+      [
+        "Dead end",
+        "Input disappears or an unexplained score appears."
+      ]
+    ]
+  },
+  {
+    "n": 5,
+    "headline": "Make rank readable without hue",
+    "cases": [
+      [
+        "Original palette",
+        "Red versus blue: 1.05:1 against each other."
+      ],
+      [
+        "Proposed role cue",
+        "1ST / 2ND, with distinct marks."
+      ]
+    ],
+    "steps": [
+      [
+        "Use the same component",
+        "Place it on the result and review views."
+      ],
+      [
+        "Give the rule a name",
+        "Ask Madison to state what role means before coloring it."
+      ],
+      [
+        "Remove color",
+        "Check both ranks and change one shared label."
+      ]
+    ],
+    "outcomes": [
+      [
+        "Rank stays visible",
+        "Both surfaces agree without color."
+      ],
+      [
+        "Hue-only signal",
+        "Rank is lost or labels conflict."
+      ]
+    ]
+  },
+  {
+    "n": 6,
+    "headline": "Load just enough context",
+    "cases": [
+      [
+        "Input",
+        "‘compare each draft against the same evidence’"
+      ],
+      [
+        "Two candidates",
+        "A is literal. B says ‘based on the same statistics’."
+      ]
+    ],
+    "steps": [
+      [
+        "Separate the jobs",
+        "Quote checking needs the source; scoring needs all anchors."
+      ],
+      [
+        "Prepare two context sets",
+        "Use the same question and draft for each run."
+      ],
+      [
+        "Verify against input",
+        "A present, B absent; stop if source unavailable."
+      ]
+    ],
+    "outcomes": [
+      [
+        "Focused and checkable",
+        "The tool uses the supplied source and marks absence."
+      ],
+      [
+        "Silent substitution",
+        "A paraphrase passes as a quote or the scorer’s rubric is changed."
+      ]
+    ]
+  },
+  {
+    "n": 7,
+    "headline": "Decide before the workflow advances",
+    "cases": [
+      [
+        "Candidate A",
+        "‘check the evidence with us’ occurs in the draft."
+      ],
+      [
+        "Candidate B",
+        "‘conquer every obstacle’ does not occur."
+      ]
+    ],
+    "steps": [
+      [
+        "Run the literal check",
+        "Keep the original copy open."
+      ],
+      [
+        "Stop or hand off",
+        "B stops; A can reach a named human reviewer."
+      ],
+      [
+        "Write the decision",
+        "Record keep, revise or stop, with the reason."
+      ]
+    ],
+    "outcomes": [
+      [
+        "Human can intervene",
+        "An exact span leads to review, not automatic approval."
+      ],
+      [
+        "Fabricated evidence advances",
+        "An absent phrase or self-approval clears the gate."
+      ]
+    ]
+  },
+  {
+    "n": 8,
+    "headline": "Defend what actually works",
+    "cases": [
+      [
+        "Steady saved case",
+        "Sage led three times; secondary score still swung 24 points."
+      ],
+      [
+        "Contrasting saved case",
+        "Same top style, three different categories."
+      ]
+    ],
+    "steps": [
+      [
+        "Build the demo order",
+        "Start with what a writer can do."
+      ],
+      [
+        "Invite challenge",
+        "Ask Madison for two hard questions, then close it."
+      ],
+      [
+        "Defend one choice",
+        "Show why the result exposes variation."
+      ]
+    ],
+    "outcomes": [
+      [
+        "Claim matches evidence",
+        "Reviewer can distinguish repeatability from accuracy."
+      ],
+      [
+        "Demo overclaims",
+        "One example is treated as general validation."
+      ]
+    ]
+  },
+  {
+    "n": 9,
+    "headline": "Make permission explicit",
+    "cases": [
+      [
+        "Data-only run",
+        "201 raw, 179 kept, 22 rejected; no model calls."
+      ],
+      [
+        "Historical approval",
+        "A saved line is not a new human signature."
+      ]
+    ],
+    "steps": [
+      [
+        "Separate three states",
+        "Automated result, flags, named approval."
+      ],
+      [
+        "Draft the receipt",
+        "Use Madison to specify scope and approver."
+      ],
+      [
+        "Test both paths",
+        "Show when a local draft may proceed and when it must stop."
+      ]
+    ],
+    "outcomes": [
+      [
+        "No self-clearance",
+        "No receipt for a refusal; actual sign-off stays pending."
+      ],
+      [
+        "Wrong authority",
+        "Green checks or old wording release a new action."
+      ]
+    ]
+  },
+  {
+    "n": 10,
+    "headline": "Write a test that can fail",
+    "cases": [
+      [
+        "Good exact span",
+        "‘compare each draft against the same evidence’"
+      ],
+      [
+        "Planted bad span",
+        "‘conquer every obstacle’ does not occur."
+      ]
+    ],
+    "steps": [
+      [
+        "Predict before running",
+        "A present, B absent, C present but meaning unresolved."
+      ],
+      [
+        "Run both checks",
+        "Weak nonempty check disagrees with the exact-string check."
+      ],
+      [
+        "Add a human check",
+        "Ask why the real quote supports the interpretation."
+      ]
+    ],
+    "outcomes": [
+      [
+        "The negative fails",
+        "Exact-string test blocks B; C needs judgment."
+      ],
+      [
+        "False confidence",
+        "A nonempty field or literal match is treated as proof of meaning."
+      ]
+    ]
+  },
+  {
+    "n": 11,
+    "headline": "Explain the failure safely",
+    "cases": [
+      [
+        "Three states",
+        "Too short, unavailable, or no clear lead."
+      ],
+      [
+        "What stays out",
+        "Do not store the writer’s draft in the trace."
+      ]
+    ],
+    "steps": [
+      [
+        "Record the minimum",
+        "Case ID, stage, status, reason."
+      ],
+      [
+        "Translate the state",
+        "Use Madison to write one action for each state."
+      ],
+      [
+        "Inspect the trace",
+        "Search for a synthetic private-text marker."
+      ]
+    ],
+    "outcomes": [
+      [
+        "Readable and redacted",
+        "The reader can distinguish states; the marker is absent."
+      ],
+      [
+        "Missing or exposed",
+        "Unknown sounds like failure, or raw text appears."
+      ]
+    ]
+  },
+  {
+    "n": 12,
+    "headline": "Make the claim easy to verify",
+    "cases": [
+      [
+        "Actual evidence",
+        "Local copy form and an early refusal re-run."
+      ],
+      [
+        "Not established",
+        "Hosted deployment or classifier accuracy."
+      ]
+    ],
+    "steps": [
+      [
+        "Write two narrow claims",
+        "Place each proof beside the sentence."
+      ],
+      [
+        "Audit the verbs",
+        "Use Madison to challenge ‘launched’ or ‘validated’."
+      ],
+      [
+        "Try a cold review",
+        "Find one proof quickly and keep attribution clear."
+      ]
+    ],
+    "outcomes": [
+      [
+        "A short proof path",
+        "Reader finds the right artifact and its limit."
+      ],
+      [
+        "Reviewer has to guess",
+        "A screenshot or generic link substitutes for proof."
+      ]
+    ]
+  },
+  {
+    "n": 13,
+    "headline": "Turn opinion into a test",
+    "cases": [
+      [
+        "Reported issue",
+        "The older 32 px wheel could look like a spinner."
+      ],
+      [
+        "Proposed variant",
+        "Twelve Cells; no human test recorded in the source."
+      ]
+    ],
+    "steps": [
+      [
+        "Prepare matched views",
+        "Same size, no explanatory labels."
+      ],
+      [
+        "Ask one neutral question",
+        "Use Madison to remove hints and expectations."
+      ],
+      [
+        "Record response or pending",
+        "Note first impression and order without claiming adoption."
+      ]
+    ],
+    "outcomes": [
+      [
+        "A fair comparison",
+        "Same task and scale, real feedback labeled."
+      ],
+      [
+        "A leading test",
+        "The reviewer is told what to see or no observation happened."
+      ]
+    ]
+  },
+  {
+    "n": 14,
+    "headline": "Release only what the evidence supports",
+    "cases": [
+      [
+        "Scope",
+        "Local classroom demo, not public production."
+      ],
+      [
+        "Evidence",
+        "Approved checks and a clear list of what remains open."
+      ]
+    ],
+    "steps": [
+      [
+        "Prepare the release sheet",
+        "Version, scope, checks, limits, signer."
+      ],
+      [
+        "Challenge unsupported claims",
+        "Use Madison to compare the sheet with actual outputs."
+      ],
+      [
+        "Stop before sign-off",
+        "A named human must authorize the scope."
+      ]
+    ],
+    "outcomes": [
+      [
+        "Approval is explicit",
+        "Reviewer can inspect tests and distinguish open work."
+      ],
+      [
+        "AI approved it",
+        "A model or green test fills the signer field."
+      ]
+    ]
+  }
+]

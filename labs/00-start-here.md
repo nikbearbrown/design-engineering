@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/00-start-here.html)
+
 ## 1. Executive summary
 
 Write the first sentence a brand editor sees after Jung AI reviews a draft. It should help them tell the difference between a reading of their copy and a judgment about who they are.

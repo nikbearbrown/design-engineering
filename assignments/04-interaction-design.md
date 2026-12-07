@@ -1,6 +1,6 @@
 # Week 4 assignment · Design success and recovery
 
-[Chapter](../chapters/04-interaction-design.md) · [Nina’s lecture](../lectures/04-interaction-design.html) · [Nik Bear’s worked lab](../labs/04-interaction-design.md) · [Grading guide](README.md)
+[Chapter](../chapters/04-interaction-design.md) · [Nina’s lecture slot](../lectures/04-interaction-design.html) · [Nik Bear’s worked lab](../labs/04-interaction-design.md) · [Grading guide](README.md)
 
 **When:** One week after the corresponding lab; Canvas confirms the actual deadline. **Points:** 100 points (80 requirements + up to 20 relative quality).
 

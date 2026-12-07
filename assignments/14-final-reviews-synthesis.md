@@ -1,6 +1,6 @@
 # Week 14 assignment · Release and defend your final experience
 
-[Chapter](../chapters/14-final-reviews-synthesis.md) · [Nina’s lecture](../lectures/14-final-reviews-synthesis.html) · [Nik Bear’s worked lab](../labs/14-final-reviews-synthesis.md) · [Grading guide](README.md)
+[Chapter](../chapters/14-final-reviews-synthesis.md) · [Nina’s lecture slot](../lectures/14-final-reviews-synthesis.html) · [Nik Bear’s worked lab](../labs/14-final-reviews-synthesis.md) · [Grading guide](README.md)
 
 **When:** Both final presentation groups use the same deadline; see Canvas and the syllabus. **Points:** 100 points (80 requirements + up to 20 relative quality).
 

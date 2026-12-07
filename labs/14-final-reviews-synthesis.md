@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/14-final-reviews-synthesis.html)
+
 ## 1. Executive summary
 
 Decide what version of the Jung AI classroom demo you can put your name to. A reviewer should know what passed, what remains unfinished, and who authorized the result.

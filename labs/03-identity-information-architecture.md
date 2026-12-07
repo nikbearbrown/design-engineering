@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/03-identity-information-architecture.html)
+
 ## 1. Executive summary
 
 Decide what a brand editor should see first when repeated Jung AI readings disagree. The design choice matters because a single headline may hide uncertainty that should change whether the editor acts.

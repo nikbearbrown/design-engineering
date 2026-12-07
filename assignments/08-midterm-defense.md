@@ -1,6 +1,6 @@
 # Week 8 assignment · Present and defend a working slice
 
-[Chapter](../chapters/08-midterm-defense.md) · [Nina’s lecture](../lectures/08-midterm-defense.html) · [Nik Bear’s worked lab](../labs/08-midterm-defense.md) · [Grading guide](README.md)
+[Chapter](../chapters/08-midterm-defense.md) · [Nina’s lecture slot](../lectures/08-midterm-defense.html) · [Nik Bear’s worked lab](../labs/08-midterm-defense.md) · [Grading guide](README.md)
 
 **When:** One week after the corresponding lab; Canvas confirms the actual deadline. **Points:** 100 points (80 requirements + up to 20 relative quality).
 

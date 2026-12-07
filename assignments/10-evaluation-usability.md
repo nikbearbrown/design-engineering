@@ -1,6 +1,6 @@
 # Week 10 assignment · Write tests that can fail
 
-[Chapter](../chapters/10-evaluation-usability.md) · [Nina’s lecture](../lectures/10-evaluation-usability.html) · [Nik Bear’s worked lab](../labs/10-evaluation-usability.md) · [Grading guide](README.md)
+[Chapter](../chapters/10-evaluation-usability.md) · [Nina’s lecture slot](../lectures/10-evaluation-usability.html) · [Nik Bear’s worked lab](../labs/10-evaluation-usability.md) · [Grading guide](README.md)
 
 **When:** One week after the corresponding lab; Canvas confirms the actual deadline. **Points:** 100 points (80 requirements + up to 20 relative quality).
 

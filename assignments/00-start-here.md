@@ -1,6 +1,6 @@
 # Chapter 0 practice · Run your first evidence check
 
-[Chapter](../chapters/00-start-here.md) · [Nina’s lecture](../lectures/00-start-here.html) · [Nik Bear’s worked lab](../labs/00-start-here.md) · [Grading guide](README.md)
+[Chapter](../chapters/00-start-here.md) · [Nina’s lecture slot](../lectures/00-start-here.html) · [Nik Bear’s worked lab](../labs/00-start-here.md) · [Grading guide](README.md)
 
 **When:** Before Week 1. **Points:** Ungraded.
 

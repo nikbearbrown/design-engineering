@@ -1,6 +1,6 @@
 # Week 11 assignment · Document an interpretable failure
 
-[Chapter](../chapters/11-operational-constraints.md) · [Nina’s lecture](../lectures/11-operational-constraints.html) · [Nik Bear’s worked lab](../labs/11-operational-constraints.md) · [Grading guide](README.md)
+[Chapter](../chapters/11-operational-constraints.md) · [Nina’s lecture slot](../lectures/11-operational-constraints.html) · [Nik Bear’s worked lab](../labs/11-operational-constraints.md) · [Grading guide](README.md)
 
 **When:** One week after the corresponding lab; Canvas confirms the actual deadline. **Points:** 100 points (80 requirements + up to 20 relative quality).
 

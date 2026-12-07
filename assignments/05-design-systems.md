@@ -1,6 +1,6 @@
 # Week 5 assignment · Make a small, inspectable design system
 
-[Chapter](../chapters/05-design-systems.md) · [Nina’s lecture](../lectures/05-design-systems.html) · [Nik Bear’s worked lab](../labs/05-design-systems.md) · [Grading guide](README.md)
+[Chapter](../chapters/05-design-systems.md) · [Nina’s lecture slot](../lectures/05-design-systems.html) · [Nik Bear’s worked lab](../labs/05-design-systems.md) · [Grading guide](README.md)
 
 **When:** One week after the corresponding lab; Canvas confirms the actual deadline. **Points:** 100 points (80 requirements + up to 20 relative quality).
 

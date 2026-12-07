@@ -2,10 +2,13 @@ import argparse, html, io, json, re, zipfile
 from pathlib import Path
 from assignment_briefs import render_brief
 from jung_labs import PLANS, render_lab, render_studio, stage_docs
+from jung_lab_briefs import LABS
 from jung_actual import PLANS as ACTUAL, board as original_board, docs as original_docs
 ROOT=Path(__file__).resolve().parent
 course=json.loads((ROOT/'course.json').read_text())['studios']
 cases=json.loads((ROOT/'fixtures/jung-ai/cases.json').read_text())
+LAB_DECKS=json.loads((ROOT/'lab-deck-content.json').read_text())
+assert [d['n'] for d in LAB_DECKS]==list(range(15))
 css=(ROOT/'lecture-assets/deck.css').read_text()
 js=(ROOT/'lecture-assets/deck.js').read_text()
 assert [w['number'] for w in course]==list(range(15))
@@ -39,11 +42,11 @@ def specimens(w):
    '</div></article>' for i,(title,sample) in enumerate(zip(w['contrast'],w['specimens'])))+'</div>'
 def slide(k,title,body,notes,dark=False):
  return f'<section class="slide{" dark" if dark else ""}" aria-roledescription="slide" data-title="{e(title)}" data-notes="{e(notes)}"><p class="kicker">{e(k)}</p><h{"1" if dark else "2"} tabindex="-1">{e(title)}</h{"1" if dark else "2"}>{body}<p class="deck-foot">Northeastern University · College of Engineering · Design Engineering</p></section>'
-def deck(w):
+def archived_draft_deck(w):
  chapter,lecture,lab,assignment=paths(w)
  n=w['number']; title=label(w)
  s=[
- slide('Nina Harris · Design for Non-Designers',w['focus'],f'<div class="wipe"></div><p class="intro">{e(w["lecture_point"])}</p><p>{e(title)}</p>', 'Begin with the audience’s task. Explain the design concept before opening Jung AI or discussing the assignment.',True),
+ slide('Archived working draft · Not Nina’s lecture',w['focus'],f'<div class="wipe"></div><p class="intro">{e(w["lecture_point"])}</p><p>{e(title)}</p>', 'Begin with the audience’s task. Explain the design concept before opening Jung AI or discussing the assignment.',True),
  slide('01 · Contrast','Same project. Different design choices.',specimens(w)+f'<p class="activity">{e(w["question"])}</p>','Reveal A. Take a prediction before revealing B. Ask for one visible feature that supports the answer. Avoid treating a preference as proof.'),
  slide('02 · Look for the consequence','What changes for the person using it?',f'<p class="intro">{e(w["summary"])}</p>'+cards([('Worked choice',w['worked'][0]),('Evidence and limits',w['worked'][1])]),'Ask learners to name the action that changed. Have them point to the copy, state or evidence rather than use a generic compliment.'),
  slide('03 · Diagram','Follow the decision',cards(list(zip(w['flow'],['Identify the starting input or situation.','Locate the choice or check that can change the result.','State the outcome and how a reviewer can see it.'])),True),'Reveal one step at a time. Ask for a counterexample at the middle step. Draw a missing handoff if no one can name what moves forward.'),
@@ -51,12 +54,63 @@ def deck(w):
  slide('05 · Apply','Try it on another draft',cards([('First move',w['work'][0]),('Next move',w['work'][1])]),'Keep this a short lecture exercise, not the worked demo. Collect one response, then hand over to Nik Bear.'),
  slide('06 · Handoff','See it built, then try it yourself',f'<p class="intro">{e(w["demo_output"])}</p><p>{a("../"+lab,"In-class lab: Nik Bear builds the Jung AI example")}</p><p>{a("../"+assignment,"Student assignment: one week to apply the method")}</p>','Stop the deck here. Use the lab run sheet and actual tools for the demo. Do not present fixture output as a live model result.')
  ]
+ return deck_shell('Archived draft · '+title,s)
+def deck_shell(title,s):
  return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
   f'<title>{e(title)} · Design Engineering</title><style>{css}</style></head><body><main aria-label="{e(title)}">{"".join(s)}</main>'
   '<progress id="progress" aria-label="Slide progress" max="7" value="1"></progress><nav id="viewer" aria-label="Slide controls">'
   '<button id="back">Previous</button><output id="status" aria-live="polite"></output><button id="next" class="primary">Next / Reveal</button>'
   '<select id="jump" aria-label="Go to slide"></select><button id="toggle" aria-expanded="false" aria-controls="notes">Notes</button><button id="full">Full screen</button></nav>'
   f'<aside id="notes" hidden aria-label="Presenter notes"></aside><script>{js}</script></body></html>')
+def lab_deck(w):
+ chapter,lecture,lab,assignment=paths(w)
+ n=w['number']; title=f'Lab {n:02} · {LABS[n]["title"]}'; b=LABS[n]; d=LAB_DECKS[n]
+ lead=lambda t: f'<p class="intro">{e(t)}</p>'
+ prior={
+  0:'The copy test returns style scores and quoted evidence.',
+  1:'When no target voice is supplied, the tool does not make a target comparison.',
+  2:'The actual tool offers a personal mode and an organization mode.',
+  3:'The original result can show three readings and the spread between them.',
+  4:'The original app checks copy length before scoring.',
+  5:'The original identity assigns red and blue to two leading styles.',
+  6:'The extractor, scorer, and coach need different context for different jobs.',
+  7:'The original pipeline can stop an invented phrase before scoring.',
+  8:'The original app records each reading rather than only the winning style.',
+  9:'The original recipe combines automated checks with decisions a human still owes.',
+  10:'The original source checker verifies literal phrase presence.',
+  11:'The original tested server log records state and timing without the sample copy.',
+  12:'A local prototype and a hosted production tool are different claims.',
+  13:'The project already has a reported wheel-size issue and a proposed redesign.',
+  14:'The original final deck distinguishes local proof from unfinished release work.'
+ }
+ artifact={
+  1:'labs/workbench/studio.html?week=01',3:'labs/workbench/original-evidence.html?week=03',
+  4:'labs/workbench/studio.html?week=04',5:'labs/workbench/original-evidence.html?week=05'
+ }.get(n,'labs/workbench/original-evidence.html?week='+str(n).zfill(2))
+ source=a('../'+artifact,'Open the prepared case')
+ sheet=a('../'+lab,'Open the full lab run sheet')
+ task=a('../'+assignment,'Open the student’s one-week assignment' if n else 'Open the Chapter 0 practice')
+ slides=[
+  slide('Nik Bear · In-class lab',d['headline'],f'<div class="wipe"></div>{lead(b["summary"])}<p>{e(title)}</p>','Open with what we are doing and why anyone should care. No implementation detail in the first minute.',True),
+  slide('02 · Introduction','Start from what exists',lead(prior[n])+f'<p>{source}</p>',b['intro']),
+  slide('03 · Methods · Input','Put the case on screen',cards(d['cases'])+f'<p class="legend">{source} · supplied examples, no private copy</p>',b['input']),
+  slide('03 · Methods · Process','Work through the steps',cards(d['steps'],numbered=True),' | '.join(b['steps'])),
+  slide('03 · Methods · Live handoff','Put Madison to work',f'<p class="activity">{e(b["prompt"])}</p><p>{sheet} · {source}</p><p class="legend">Switch out of the slides and do the demo. If no live model is available, replay the prepared case and mark the model step not run.</p>', 'Have the starting data visible. Say which input and output you will save, what the human will decide, and whether this is a live model run or a replay.'),
+  slide('04 · Evaluation','A check that can disagree',cards(d['outcomes'])+f'<p class="legend">{sheet}</p>',f"Pass: {b['pass']} Fail or revise: {b['fail']} Worked outcome: {b['expected']}"),
+  slide('Take it into your own project','Your turn',lead('Use the same method on your own case. Submit your own result, rationale, and evidence.')+f'<p>{task}</p><p>{sheet}</p>','The worked Jung AI example is the instructor demo, not what students turn in.')
+ ]
+ return deck_shell(title,slides)
+
+def lecture_slot(w):
+ chapter,lecture,lab,assignment=paths(w)
+ deck_path='lab-decks/'+slug(w)+'.html'
+ title=label(w)
+ return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Lecture slot</title><style>{css}</style></head>'
+  f'<body><main><section class="slide"><p class="kicker">Design for Non-Designers · Nina Harris</p><h1>{e(title)}</h1>'
+  '<p class="intro"><strong>Lecture materials pending.</strong> This is the course slot for Nina’s design lecture, not a finished lecture deck.</p>'
+  f'<p>{a("../"+deck_path,"Open Nik Bear’s separate process deck")}</p><p>{a("../"+lab,"Open the live lab run sheet")}</p>'
+  '<p class="deck-foot">Northeastern University · College of Engineering · Design Engineering</p></section></main></body></html>')
+
 grading=r"""# Weekly assignments and grading
 
 Chapter 0 is a practice assignment. Each of Weeks 1–14 has a separate 100-point assignment, normally due **one week after the lab**. Canvas supplies confirmed dates; the two final presentation groups use the same final submission deadline. The worked lab is not a graded deliverable.
@@ -71,32 +125,33 @@ Chapter 0 is a practice assignment. Each of Weeks 1–14 has a separate 100-poin
 
 Public publishing is optional. Students may submit privately via course-approved access. Course-level weighting and late policy are not set by this draft. Do not apply old dates or penalties from the Canvas export.
 """
-intro='# Design Engineering\n\nFaculty review draft · Course adapted from *The Creative Engineer* and Branding & AI.\n\n**Chapter** is the reading and TL;DR. **Lecture** is Nina Harris’s animated HTML deck. **Lab** is Nik Bear’s live, worked Jung AI demo with Madison. **Assignment** is what students do over the following week on their own project or an approved variant. The classroom lab is not the hand-in.\n\n'+link('fixtures/jung-ai/README.md','Jung AI teaching sandbox')+' · '+link('assignments/README.md','Grading')+' · '+link('instructor-notes.md','Instructor notes')+' · '+link('downloads/design-engineering-decks.zip','Download all lecture decks and the review packet')+'\n'
+intro='# Design Engineering\n\nFaculty review draft · Course adapted from *The Creative Engineer* and Branding & AI.\n\n**Chapter** is the reading and TL;DR. **Lecture** is Nina Harris’s Design for Non-Designers slot; her materials are pending. **Lab** includes Nik Bear’s animated process deck and the separate run sheet for the live Jung AI demo with Madison. **Assignment** is what students do over the following week on their own project or an approved variant. The classroom lab is not the hand-in.\n\n'+link('fixtures/jung-ai/README.md','Jung AI teaching sandbox')+' · '+link('assignments/README.md','Grading')+' · '+link('instructor-notes.md','Instructor notes')+' · '+link('downloads/design-engineering-decks.zip','Download the lab decks and review packet')+'\n'
 table=['','| Chapter | TL;DR | Lecture | Lab | Assignment |','| --- | --- | --- | --- | --- |']
 indexes={k:[f'# {title}','',body,''] for k,title,body in [
  ('chapters','Chapters','The reading and TL;DR. Each chapter links Nina’s lecture, Nik Bear’s live lab and the student assignment. [Copied book source](source/README.md).'),
- ('lectures','Lectures · Nina Harris','Open the HTML files locally, or [download the course packet](../downloads/design-engineering-decks.zip). Use Next or the arrow keys to reveal ideas. The Notes button shows presenter notes. Reduced-motion settings are respected.'),
+ ('lectures','Lectures · Nina Harris','The links below are Nina’s lecture slots. Her materials have not yet been incorporated. The earlier [process-oriented drafts](../lecture-drafts/README.md) are archived, not her lectures. The separate [lab process decks](../lab-decks/README.md) are ready for review.'),
  ('labs','Labs · Nik Bear','Use the simplified [Jung AI teaching build](../fixtures/jung-ai/README.md) live, fixing one concrete issue with Madison each week. The lab is not the graded assignment.'),
  ('assignments','Assignments','')]}
 rows=[]
 for w in course:
  n=w['number']; num=f'{n:02}'; name=label(w)
  chapter,lecture,lab,assignment=paths(w)
- table.append(f"| {link(chapter,name)} | {w['summary']} | {link(lecture,'Nina’s lecture')} | {link(lab,'Live lab')} | {link(assignment,'Practice' if n==0 else 'Week '+str(n)+' assignment')} |")
+ lab_slides='lab-decks/'+slug(w)+'.html'
+ table.append(f"| {link(chapter,name)} | {w['summary']} | {link(lecture,'Nina’s lecture slot')} | {link(lab_slides,'Process slides')} · {link(lab,'Run sheet')} | {link(assignment,'Practice' if n==0 else 'Week '+str(n)+' assignment')} |")
  for item in (chapter,lecture,lab,assignment):
   k,local=item.split('/')
   indexes[k].append(f"- {link(local,name)}"+(f": {w['summary']}" if k=='chapters' else ''))
- rows.append('<tr>'+''.join(f'<td>{value}</td>' for value in (a(chapter,name),e(w['summary']),a(lecture,'Lecture'),a(lab,'Lab'),a(assignment,'Assignment')))+'</tr>')
+ rows.append('<tr>'+''.join(f'<td>{value}</td>' for value in (a(chapter,name),e(w['summary']),a(lecture,'Lecture slot'),a(lab_slides,'Process slides')+' · '+a(lab,'Run sheet'),a(assignment,'Assignment')))+'</tr>')
  refs=link('source/'+w['source'],'Companion book reading') if n else link(madison,'Madison setup and download')
  out(chapter,f"""# {name}
 
 **TL;DR:** {w['summary']}
 
 ## Lecture · Nina Harris
-{link('../'+lecture,'Design for Non-Designers: open Nina’s HTML deck')}. {w['lecture_point']}
+{link('../'+lecture,'Design for Non-Designers lecture slot')}. Nina’s source materials are pending.
 
 ## In-class lab · Nik Bear
-{link('../'+lab,'Open the live Jung AI demo run sheet')}. {ACTUAL[n]['outcome']}
+{link('../'+lab_slides,'Open the process slides')} · {link('../'+lab,'Open the live demo run sheet')}. {ACTUAL[n]['outcome']}
 
 ## Student assignment
 {link('../'+assignment,'Open the full assignment')}. {w['assignment_title']}. {'Practice before Week 1.' if not n else 'One week after the lab, with the date confirmed in Canvas.'}
@@ -104,8 +159,11 @@ for w in course:
 ## Reading
 {refs}. The companion reading is preserved separately; follow the course assignment below the lecture and lab, not any old submission instructions in the reading.
 """)
- out(lecture,deck({**w,'demo_output':ACTUAL[n]['outcome']}))
- out(lab,render_lab(w,lecture,assignment))
+ out(lecture,lecture_slot(w))
+ out('lecture-drafts/'+slug(w)+'.html',archived_draft_deck({**w,'demo_output':ACTUAL[n]['outcome']}))
+ out(lab_slides,lab_deck(w))
+ brief=render_lab(w,lecture,assignment)
+ out(lab,brief.replace('## 1. Executive summary',link('../'+lab_slides,'Optional projection deck for the live lab')+'\n\n## 1. Executive summary',1))
  out(assignment,render_brief(w,chapter,lecture,lab))
 for path,body in stage_docs().items():
  out(path,body)
@@ -115,9 +173,11 @@ out('labs/workbench/UPSTREAM.md',original_docs())
 out('README.md',intro+'\n## Course map\n'+'\n'.join(table))
 for k,lines in indexes.items():
  if k=='labs':
-  lines = lines[:4]+['[Original Jung AI evidence panel](workbench/original-evidence.html) · [What actually ran and how to reproduce it](workbench/UPSTREAM.md). Each lab starts with a plain-language executive summary, then explains what already exists, provides the starting data and methods, and names what passes or fails. The case is explained in the lab; the original sources and course workbench are optional.','','| Week and lab | Nina’s lecture principle | Original Jung AI case |','| --- | --- | --- |']+[f"| {link(paths(w)[2].split('/')[1],str(w['number']).zfill(2)+' · '+v['title'])} | {p['principle']} | {v['key'].replace('_',' ')} |" for w,p,v in zip(course,PLANS,ACTUAL)]
+  lines = lines[:4]+['[Original Jung AI evidence panel](workbench/original-evidence.html) · [What actually ran and how to reproduce it](workbench/UPSTREAM.md). Each lab starts with a plain-language executive summary, then explains what already exists, provides the starting data and methods, and names what passes or fails. The case is explained in the lab; the original sources and course workbench are optional.','','| Week and live run sheet | Process slides | Lecture connection |','| --- | --- | --- |']+[f"| {link(paths(w)[2].split('/')[1],str(w['number']).zfill(2)+' · '+v['title'])} | {link('../lab-decks/'+slug(w)+'.html','Open deck')} | {p['principle']} |" for w,p,v in zip(course,PLANS,ACTUAL)]
  out(k+'/README.md',(grading+'\n## Weekly assignments\n\n'+'\n'.join(lines[4:])) if k=='assignments' else mklist(lines))
-out('design-engineering-preview.html',f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Design Engineering · Course Map</title><style>{css}table{{width:100%;border-collapse:collapse;background:white}}td,th{{text-align:left;padding:.65em;border-bottom:1px solid #aaa;vertical-align:top}}th{{background:#000;color:#fff}}.table-wrap{{overflow-x:auto}}</style></head><body><main><header class="slide dark" style="min-height:0"><p class="kicker">Northeastern University · College of Engineering · Faculty review draft</p><h1>Design Engineering</h1><p class="intro">Read the chapter. Watch Nina teach. See Nik Bear build Jung AI live. Take a week to build your own version.</p></header><p>{a('fixtures/jung-ai/demo.html','Open the Jung AI teaching sandbox')}</p><div class="table-wrap"><table><thead><tr><th scope="col">Chapter</th><th scope="col">TL;DR</th><th scope="col">Lecture</th><th scope="col">Lab</th><th scope="col">Assignment</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div></main></body></html>""")
+out('lab-decks/README.md',mklist(['# Lab process decks · Nik Bear','','Open a deck locally or download the course packet. Use Next to reveal steps, Notes for the run cues, and the live links to switch to the demo. These are not Nina’s design lectures.','']+[f'- {link(slug(w)+chr(46)+'html',label(w))}' for w in course]))
+out('lecture-drafts/README.md',mklist(['# Archived process-oriented draft decks','','Preserved for reference only. These are not Nina Harris’s lecture materials. Use the separate [lab process decks](../lab-decks/README.md) for the live demonstrations.','']+[f'- {link(slug(w)+chr(46)+'html',label(w))}' for w in course]))
+out('design-engineering-preview.html',f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Design Engineering · Course Map</title><style>{css}table{{width:100%;border-collapse:collapse;background:white}}td,th{{text-align:left;padding:.65em;border-bottom:1px solid #aaa;vertical-align:top}}th{{background:#000;color:#fff}}.table-wrap{{overflow-x:auto}}</style></head><body><main><header class="slide dark" style="min-height:0"><p class="kicker">Northeastern University · College of Engineering · Faculty review draft</p><h1>Design Engineering</h1><p class="intro">Read the chapter. Nina’s design lecture slots are pending. Use Nik Bear’s process slides alongside the live Jung AI demos. Take a week to build your own version.</p></header><p>{a('fixtures/jung-ai/demo.html','Open the Jung AI teaching sandbox')}</p><div class="table-wrap"><table><thead><tr><th scope="col">Chapter</th><th scope="col">TL;DR</th><th scope="col">Lecture</th><th scope="col">Lab</th><th scope="col">Assignment</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div></main></body></html>""")
 serialized=json.dumps(cases,ensure_ascii=True).replace('<','\\u003c')
 out('fixtures/jung-ai/demo.html',f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jung AI teaching sandbox</title><style>{css}#result{{margin-top:1rem}}.demo li{{margin:.35em 0}}.toolbar label{{display:inline-block;margin:.3em .65em .3em 0}}</style></head><body><main class="demo"><header><p class="kicker">Jung AI · classroom build</p><h1>Voice evidence, not a personality verdict.</h1><p class="intro">This sandbox displays prepared fictional examples. It does not call a model, assign a validated score, save your copy, or post anywhere.</p></header><div class="toolbar"><label>Case <select id="case"></select></label><label>Layout <select id="layout"><option>Evidence first</option><option>Label first</option></select></label><button id="check">Check quoted phrases</button></div><section id="result" class="card" aria-live="polite"></section><p id="inspection" class="barrier" aria-live="polite">Picker results are illustrative; exact phrase presence is not proof of meaning.</p><noscript>Enable JavaScript to compare prepared cards. <a href="cases.json">Read case data</a>.</noscript></main><script>
 const examples={serialized};const pick=document.querySelector('#case'), layout=document.querySelector('#layout'), result=document.querySelector('#result'), inspection=document.querySelector('#inspection');
@@ -143,7 +203,7 @@ The four fixture cards are intentionally small and textual. They are a teaching 
 """)
 z=io.BytesIO()
 with zipfile.ZipFile(z,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as archive:
- pack={**files,'fixtures/jung-ai/cases.json':(ROOT/'fixtures/jung-ai/cases.json').read_text(),
+ pack={**{k:v for k,v in files.items()},'fixtures/jung-ai/cases.json':(ROOT/'fixtures/jung-ai/cases.json').read_text(),
  'evidence-templates.md':(ROOT/'evidence-templates.md').read_text(),
  'instructor-notes.md':(ROOT/'instructor-notes.md').read_text()}
  for p in sorted((ROOT/'labs/workbench').rglob('*')):
@@ -170,7 +230,7 @@ for path,body in files.items():
  for dest in links:
   if '://' in dest or not dest.split('#')[0].split('?')[0]: continue
   assert ((ROOT/path).parent/html.unescape(dest.split('#')[0].split('?')[0])).exists(),(path,dest)
-assert sum(key.startswith('lectures/') and key.endswith('.html') for key in files)==15
-assert all(files[paths(w)[1]].count('aria-roledescription="slide"')==7 for w in course)
+assert sum(key.startswith('lab-decks/') and key.endswith('.html') for key in files)==15
+assert all(files['lab-decks/'+slug(w)+'.html'].count('aria-roledescription="slide"')==7 for w in course)
 assert all(any(q not in c['input'] for _,q,_ in c['signals'])==(c['id']=='planted') for c in cases)
-print('Verified 15 lectures (105 slides), 15 lab run sheets, 14 graded assignments, one practice assignment, and package links.')
+print('Verified 15 pending lecture slots, 15 lab decks (105 process slides), 15 lab run sheets, 14 graded assignments, one practice assignment, and package links.')

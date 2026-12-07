@@ -1,6 +1,6 @@
 # Week 6 assignment · Build and evaluate a context index
 
-[Chapter](../chapters/06-design-context.md) · [Nina’s lecture](../lectures/06-design-context.html) · [Nik Bear’s worked lab](../labs/06-design-context.md) · [Grading guide](README.md)
+[Chapter](../chapters/06-design-context.md) · [Nina’s lecture slot](../lectures/06-design-context.html) · [Nik Bear’s worked lab](../labs/06-design-context.md) · [Grading guide](README.md)
 
 **When:** One week after the corresponding lab; Canvas confirms the actual deadline. **Points:** 100 points (80 requirements + up to 20 relative quality).
 

@@ -3,10 +3,10 @@
 **TL;DR:** Design what happens when an agent must stop, ask permission, or hand off, and show what the reviewer needs to make a decision.
 
 ## Lecture · Nina Harris
-[Design for Non-Designers: open Nina’s HTML deck](../lectures/09-trust-human-intervention.html). Approval is only meaningful when the reviewer sees what would happen and can decline.
+[Design for Non-Designers lecture slot](../lectures/09-trust-human-intervention.html). Nina’s source materials are pending.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/09-trust-human-intervention.md). A verifiable plan for fresh authorization that does not treat a saved narrative or passing check as current approval.
+[Open the process slides](../lab-decks/09-trust-human-intervention.html) · [Open the live demo run sheet](../labs/09-trust-human-intervention.md). A verifiable plan for fresh authorization that does not treat a saved narrative or passing check as current approval.
 
 ## Student assignment
 [Open the full assignment](../assignments/09-trust-human-intervention.md). Design an approval and recovery boundary. One week after the lab, with the date confirmed in Canvas.

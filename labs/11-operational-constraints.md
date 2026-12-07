@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/11-operational-constraints.html)
+
 ## 1. Executive summary
 
 Make Jung AI tell a writer what happened and what to do next without putting their submitted copy in the event log. A reviewer should be able to tell refusal, service failure and inconclusive results apart.

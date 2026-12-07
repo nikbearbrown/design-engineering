@@ -3,10 +3,10 @@
 **TL;DR:** Compare two design directions and explain which you chose, what supports it, and what would change your mind.
 
 ## Lecture · Nina Harris
-[Design for Non-Designers: open Nina’s HTML deck](../lectures/03-identity-information-architecture.html). Taste is a valid reason when named. Observations and constraints need inspectable support.
+[Design for Non-Designers lecture slot](../lectures/03-identity-information-architecture.html). Nina’s source materials are pending.
 
 ## In-class lab · Nik Bear
-[Open the live Jung AI demo run sheet](../labs/03-identity-information-architecture.md). A paired comparison that exposes real run variation and gives a reversal condition for returning editors.
+[Open the process slides](../lab-decks/03-identity-information-architecture.html) · [Open the live demo run sheet](../labs/03-identity-information-architecture.md). A paired comparison that exposes real run variation and gives a reversal condition for returning editors.
 
 ## Student assignment
 [Open the full assignment](../assignments/03-identity-information-architecture.md). Defend one design decision. One week after the lab, with the date confirmed in Canvas.

@@ -22,7 +22,7 @@ def render_brief(w, chapter, lecture, lab):
     if n==14: when='Both final presentation groups use the same deadline; see Canvas and the syllabus.'
     heading='Grading at a glance' if n else 'Readiness at a glance'
     total='100 points (80 requirements + up to 20 relative quality)' if n else 'Ungraded'
-    index=f"[Chapter](../{chapter}) · [Nina’s lecture](../{lecture}) · [Nik Bear’s worked lab](../{lab}) · [Grading guide](README.md)"
+    index=f"[Chapter](../{chapter}) · [Nina’s lecture slot](../{lecture}) · [Nik Bear’s worked lab](../{lab}) · [Grading guide](README.md)"
     body=[
         f'# {label} · {w["assignment_title"]}', '', index, '',
         f'**When:** {when} **Points:** {total}.', '',

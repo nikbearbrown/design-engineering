@@ -2,6 +2,8 @@
 
 **In-class worked example · Nik Bear · about 20 minutes.** This is not the student hand-in.
 
+[Optional projection deck for the live lab](../lab-decks/12-delivery-professional-evidence.html)
+
 ## 1. Executive summary
 
 Write a Jung AI case-study claim a reviewer can check in about a minute. It should show what was actually built, not ask someone to trust a polished screenshot.
