@@ -1,53 +1,112 @@
-# Practice assignment · Run your first evidence check
+# Chapter 0 practice · Run your first evidence check
 
-[Chapter](../chapters/00-start-here.md) · [Nina’s lecture](../lectures/00-start-here.html) · [Nik Bear’s worked example](../labs/00-start-here.md) · [Grading guide](README.md)
+[Chapter](../chapters/00-start-here.md) · [Nina’s lecture](../lectures/00-start-here.html) · [Nik Bear’s worked lab](../labs/00-start-here.md) · [Grading guide](README.md)
 
-**When:** Before Week 1; practice only. **Points:** Ungraded readiness check.
+**When:** Before Week 1. **Points:** Ungraded.
 
-## Why you’re doing this
+## What you are building and why
 
-Set up Madison, run a prepared brief, and revise one AI suggestion before starting your own project. In the lab, Nik Bear demonstrates a simplified version on Jung AI. Use the same method on your own project or an approved variant. Do not submit the class demo unchanged.
+Set up Madison, run a prepared brief, and revise one AI suggestion before starting your own project.
 
-## How to start and what to do
+The point of orientation is to find access problems early and see the difference between a model’s claim and proof. You do not need a project idea yet.
 
-1. **Start.** Choose a short piece of fictional or authorized copy; save it before opening Madison.
-2. **Build.** Run a voice check and ask for one specific phrase, its interpretation and a limitation.
-3. **Check.** Check the quote letter for letter and rewrite one unsupported sentence.
-4. **Package.** Submit a one-page before/after note, a brief run excerpt and your explanation of what changed.
+This is your own practice run. The classroom demonstration shows the procedure but does not establish your setup.
 
-Suggested pacing: first two days, lock the input and scope; middle of the week, make and check the artifact; final two days, revise, verify access and prepare evidence. Use the smallest case that can test the idea. If a tool is unavailable, label any substitute or simulation.
+## Start here
 
-## Choose an implementation route
+Gather these before you begin:
+
+- Madison setup instructions
+- The Chapter 0 lab and synthetic copy
+- A blank private document or scratch repo
+
+**Scope for this assignment:** Use the prepared Sage example or write two or three sentences of fictional brand copy. Use an approved host you can access. Do not purchase credits for this exercise.
+
+If you are stuck, return to the worked lab and reproduce its smallest step on a safe sample before expanding. If access blocks a tool, report the exact blocker, use the course-approved route, and label what is simulated or unverified.
+
+## Choose your implementation route
 
 - **Creative:** Turn the sample brief into a page sketch.
 - **Creative Engineer:** Translate the sketch into a small clickable path.
 - **Engineering:** Run the workflow with fixture input and record what tools were actually used.
 
-The evidence standard is identical. A design route can show a real supervised AI step separately from a clickable prototype; identify that boundary. A technical route still needs a reviewer-facing task, state, or outcome.
+Use the same task and rubric whichever route you choose. Do not drop a required comparison or check because one route builds less code. A mock interface and a genuine AI run are different artifacts; label both.
 
-## What to submit
+## Assignment instructions
 
-Use one document or repo landing page with named links in this order: **artifact**, **input and output**, **check or observation**, **decision/revision**, and **contribution note**. Include the versions or exact steps needed by an unfamiliar reviewer. Share privately if appropriate. Remove personal data, access tokens and unrelated chat history. Before you submit, open the links as a reviewer and verify that your claims correspond to something they can inspect.
+### Part 1. Checkable setup
 
-## Readiness checklist
+1. Open Madison with the prepared tutorial; write down your host and the exact command you ran.
+2. Save the input copy verbatim and distinguish the sample from any private or real client text.
+3. If Madison cannot load, capture the precise error and record a safe fallback instead of manufacturing a run.
 
-| Criterion | Evidence for full credit | Reference score |
-| --- | --- | ---: |
-| Checkable setup | Open Madison and record the supported host or what blocked access. | 20 |
-| Correct source quote | Compare a cited phrase with the exact input and identify any mismatch. | 20 |
-| Human edit | Show a marked before/after and explain the human change. | 20 |
-| Tool and access record | Distinguish actual output, prepared example and host permissions. | 20 |
+**Illustrative example, not a result to copy:** Host: Codex; command: Madison tutorial write-a-brief; status: completed / blocked.
 
-For practice, treat each row as ready or not ready; the scores are illustrative.
+**Deliverable:** A setup note with host, command, input, and outcome.
 
-## What stronger practice looks like
+### Part 2. Correct source quote
 
-**What stands out for this assignment:** A narrower, more useful interpretation, not simply nicer wording.
+1. Capture a short output excerpt and underline one claim about the copy.
+2. Search for one quoted phrase in the original text, including punctuation if the tool presents it as exact.
+3. Record whether the wording is exact, a paraphrase, or absent. Do not treat a phrase match as proof that the interpretation is correct.
 
-Use this as a self-check, not a grade.
+**Illustrative example, not a result to copy:** Output says “repeat it”; those words appear. This supports quote presence, not the archetype classification.
 
-## Before hand-in
+**Deliverable:** The excerpt beside its original phrase and your check.
 
-- Can a person open and inspect the artifact without asking you for access?
-- Is it clear what you did, what AI did, and what you verified?
-- Have you separated actual behavior from simulations, aspirations and assumptions?
+### Part 3. Human edit
+
+1. Pick one statement that is vague or overconfident and save it before editing.
+2. Rewrite it in a single sentence that distinguishes observation from interpretation.
+3. Explain in your own words why the rewrite is more defensible. If the original was good, narrow its scope to the actual input.
+
+**Illustrative example, not a result to copy:** Before: this is your personality. After: this sample uses language associated with methodical comparison.
+
+**Deliverable:** Before/after copy and a one-sentence rationale.
+
+### Part 4. Tool and access record
+
+1. Report which functions you actually used and whether Figma was used or not.
+2. Identify the next action to resolve a blocker, or state specifically what you could reproduce.
+3. Put everything in one short file and check that any links are accessible to the instructor.
+
+**Illustrative example, not a result to copy:** Verified: text tutorial. Not tried: Figma. Next: use the same source for the Week 1 handoff.
+
+**Deliverable:** A private practice note or one document with all four parts.
+
+## Copyable starting template
+
+Use this to open a blank page. It is a starting structure, not a substitute for the four deliverables.
+
+```text
+Host and Madison command: ...
+Original copy: ...
+Output claim and exact matching phrase: ...
+Before → after and my reason: ...
+Verified / not tried / blocked: ...
+```
+
+## Readiness at a glance
+
+Review all four parts for access, a verifiable excerpt, a human correction, and honest reporting of limits. Use the checks as practice only; no points are awarded.
+
+## What not to do
+
+- Posting an entire chat transcript obscures the part you checked.
+- A simulated tutorial screenshot is not proof your host ran it.
+
+## Submission checklist
+
+Save one short practice document with the four parts below. Follow the instructor’s hand-in directions if asked to share it; do not publish it.
+
+- [ ] **Part 1:** A setup note with host, command, input, and outcome.
+- [ ] **Part 2:** The excerpt beside its original phrase and your check.
+- [ ] **Part 3:** Before/after copy and a one-sentence rationale.
+- [ ] **Part 4:** A private practice note or one document with all four parts.
+
+- [ ] Note what you did, what AI did, what you checked, and what remains uncertain.
+- [ ] Remove private inputs, secrets and unrelated conversation history. Verify the instructor can open any retained links.
+
+## Where this goes next
+
+Keep the input and checked sentence. Week 1 turns a result like this into something a user can act on.

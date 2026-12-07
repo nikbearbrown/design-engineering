@@ -1,5 +1,6 @@
 import argparse, html, io, json, re, zipfile
 from pathlib import Path
+from assignment_briefs import render_brief
 ROOT=Path(__file__).resolve().parent
 course=json.loads((ROOT/'course.json').read_text())['studios']
 cases=json.loads((ROOT/'fixtures/jung-ai/cases.json').read_text())
@@ -136,55 +137,7 @@ Edit this example in class as the live run warrants. Do not present hypothetical
 
 Use the labeled fixture and demonstrate the same inspection manually. Explain what the fixture shows and what was not executed live. Never turn a simulated result into a claim of successful AI execution.
 """)
- rt='\n'.join(f'- **{k}:** {v}' for k,v in zip(['Creative','Creative Engineer','Engineering'],w['routes']))
- tasks='\n'.join(f'{i}. **{r}.** {v}' for i,(r,v) in enumerate(zip(['Start','Build','Check','Package'],w['work']),1))
- bases='\n'.join(f'| {crit} | {req} | 20 |' for crit,req in zip(w['criteria'],w['requirements']))
- out(assignment,f"""# {'Practice assignment' if not n else 'Week '+str(n)+' assignment'} · {w['assignment_title']}
-
-{link('../'+chapter,'Chapter')} · {link('../'+lecture,'Nina’s lecture')} · {link('../'+lab,'Nik Bear’s worked example')} · {link('README.md','Grading guide')}
-
-**When:** {'Before Week 1; practice only' if not n else 'One week after the in-class lab. Canvas confirms the date'}. **Points:** {'Ungraded readiness check' if not n else '100 (80 core + up to 20 relative quality)'}.
-
-## Why you’re doing this
-
-{w['summary']} In the lab, Nik Bear demonstrates a simplified version on Jung AI. Use the same method on your own project or an approved variant. Do not submit the class demo unchanged.
-
-## How to start and what to do
-
-{tasks}
-
-Suggested pacing: first two days, lock the input and scope; middle of the week, make and check the artifact; final two days, revise, verify access and prepare evidence. Use the smallest case that can test the idea. If a tool is unavailable, label any substitute or simulation.
-
-## Choose an implementation route
-
-{rt}
-
-The evidence standard is identical. A design route can show a real supervised AI step separately from a clickable prototype; identify that boundary. A technical route still needs a reviewer-facing task, state, or outcome.
-
-## What to submit
-
-Use one document or repo landing page with named links in this order: **artifact**, **input and output**, **check or observation**, **decision/revision**, and **contribution note**. Include the versions or exact steps needed by an unfamiliar reviewer. Share privately if appropriate. Remove personal data, access tokens and unrelated chat history. Before you submit, open the links as a reviewer and verify that your claims correspond to something they can inspect.
-
-## {'Readiness checklist' if not n else 'Core rubric · 80 points'}
-
-| Criterion | Evidence for full credit | {'Reference score' if not n else 'Points'} |
-| --- | --- | ---: |
-{bases}
-
-{'For practice, treat each row as ready or not ready; the scores are illustrative.' if not n else 'For each row: **20** if the listed evidence is complete, usable and checkable; **15** if substantially met with a minor gap; **10** if partially met or hard to reproduce; **5** if there is a fragment or assertion with little usable evidence; **0** if absent or inaccessible. Completion cannot be inferred from polish.'}
-
-## {'What stronger practice looks like' if not n else 'Relative quality · up to 20 points'}
-
-**What stands out for this assignment:** {w['quality']}
-
-{'Use this as a self-check, not a grade.' if not n else 'Use the class comparison bands in the [grading guide](README.md) (5 / 10 / 15 / 20; zero if no evidence). Compare the quality and rationale of the work, not how much code, how many screens, or which tools were used.'}
-
-## Before hand-in
-
-- Can a person open and inspect the artifact without asking you for access?
-- Is it clear what you did, what AI did, and what you verified?
-- Have you separated actual behavior from simulations, aspirations and assumptions?
-""")
+ out(assignment,render_brief(w,chapter,lecture,lab))
 out('README.md',intro+'\n## Course map\n'+'\n'.join(table))
 for k,lines in indexes.items():
  out(k+'/README.md',(grading+'\n## Weekly assignments\n\n'+'\n'.join(lines[4:])) if k=='assignments' else mklist(lines))

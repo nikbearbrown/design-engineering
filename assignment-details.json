@@ -1,0 +1,915 @@
+[
+  {
+    "week": 0,
+    "purpose": "The point of orientation is to find access problems early and see the difference between a model’s claim and proof. You do not need a project idea yet.",
+    "bring": [
+      "Madison setup instructions",
+      "The Chapter 0 lab and synthetic copy",
+      "A blank private document or scratch repo"
+    ],
+    "scope": "Use the prepared Sage example or write two or three sentences of fictional brand copy. Use an approved host you can access. Do not purchase credits for this exercise.",
+    "parts": [
+      {
+        "checks": [
+          "Open Madison with the prepared tutorial; write down your host and the exact command you ran.",
+          "Save the input copy verbatim and distinguish the sample from any private or real client text.",
+          "If Madison cannot load, capture the precise error and record a safe fallback instead of manufacturing a run."
+        ],
+        "example": "Host: Codex; command: Madison tutorial write-a-brief; status: completed / blocked.",
+        "deliverable": "A setup note with host, command, input, and outcome."
+      },
+      {
+        "checks": [
+          "Capture a short output excerpt and underline one claim about the copy.",
+          "Search for one quoted phrase in the original text, including punctuation if the tool presents it as exact.",
+          "Record whether the wording is exact, a paraphrase, or absent. Do not treat a phrase match as proof that the interpretation is correct."
+        ],
+        "example": "Output says “repeat it”; those words appear. This supports quote presence, not the archetype classification.",
+        "deliverable": "The excerpt beside its original phrase and your check."
+      },
+      {
+        "checks": [
+          "Pick one statement that is vague or overconfident and save it before editing.",
+          "Rewrite it in a single sentence that distinguishes observation from interpretation.",
+          "Explain in your own words why the rewrite is more defensible. If the original was good, narrow its scope to the actual input."
+        ],
+        "example": "Before: this is your personality. After: this sample uses language associated with methodical comparison.",
+        "deliverable": "Before/after copy and a one-sentence rationale."
+      },
+      {
+        "checks": [
+          "Report which functions you actually used and whether Figma was used or not.",
+          "Identify the next action to resolve a blocker, or state specifically what you could reproduce.",
+          "Put everything in one short file and check that any links are accessible to the instructor."
+        ],
+        "example": "Verified: text tutorial. Not tried: Figma. Next: use the same source for the Week 1 handoff.",
+        "deliverable": "A private practice note or one document with all four parts."
+      }
+    ],
+    "pitfalls": [
+      "Posting an entire chat transcript obscures the part you checked.",
+      "A simulated tutorial screenshot is not proof your host ran it."
+    ],
+    "next": "Keep the input and checked sentence. Week 1 turns a result like this into something a user can act on.",
+    "quality": [
+      "An exact check and a precise human correction, with access limitations reported clearly.",
+      "The run and correction are understandable, with one minor gap.",
+      "The exercise is complete but leaves a claim broader than the source supports.",
+      "The output is shown with little indication of what you personally checked."
+    ],
+    "starter": "Host and Madison command: ...\nOriginal copy: ...\nOutput claim and exact matching phrase: ...\nBefore → after and my reason: ...\nVerified / not tried / blocked: ..."
+  },
+  {
+    "week": 1,
+    "purpose": "Most handoffs fail at the point where the next person cannot tell what to do. You are building the smallest slice that fixes that problem, not a whole app.",
+    "bring": [
+      "Your Chapter 0 result, a public example, or your own cleared project material",
+      "A single representative output: a card, API response, spreadsheet row, or AI answer",
+      "A simple prototyping tool or editor"
+    ],
+    "scope": "Pick one audience and one two-minute task. The result may demonstrate approved no-code or working code. If it is a mock, label it; a peer should still be able to attempt the task.",
+    "parts": [
+      {
+        "checks": [
+          "Name one person by role and say when they encounter this artifact.",
+          "Write a single observable task, including what completion looks like.",
+          "Save a before capture that shows the current output without describing in advance what is wrong."
+        ],
+        "example": "Brand editor opens an analysis result. Done means locating the cited phrase and identifying one next edit.",
+        "deliverable": "One role, one testable task, and the initial artifact."
+      },
+      {
+        "checks": [
+          "Identify one missing handoff: action, context, status, or evidence. Work on that issue only.",
+          "Draw or build an after-state with a next action and one piece of evidence the user can inspect.",
+          "Show the transition from before to after at comparable scale and label what actually works versus what is simulated."
+        ],
+        "example": "Before: Sage / 0.81. After: See the source phrase → decide which sentence to edit.",
+        "deliverable": "Matched before/after views and a short interaction path."
+      },
+      {
+        "checks": [
+          "Give one peer the written task without explaining which control to use, or run a reproducible first-step check where applicable.",
+          "Record the first action, whether the task completed, and where the participant hesitated or stopped. Do not infer motives.",
+          "If the relevant part is still confusing, change one element and list a specific retest."
+        ],
+        "example": "Observed: clicked the label, not the quote. Interpretation: the quote may not look actionable.",
+        "deliverable": "Task card, check result and one plausible follow-up."
+      },
+      {
+        "checks": [
+          "Label what you changed yourself and what AI contributed.",
+          "Open from the reviewer’s entry point and confirm the path or annotations work.",
+          "Put your rationale and the result next to the artifact instead of hiding them in a separate transcript."
+        ],
+        "example": "I chose the label; Madison drafted alternatives; the peer’s first click prompted the revision.",
+        "deliverable": "A single entry point to both views, the check, and your decision."
+      }
+    ],
+    "pitfalls": [
+      "Adding pages instead of repairing the handoff hides the actual problem.",
+      "A nice screenshot does not show what happens after the first click."
+    ],
+    "next": "Bring the audience and observed friction into Week 2. They may change which problem you choose.",
+    "quality": [
+      "The new handoff measurably or visibly helps the person take the intended next step.",
+      "A clear handoff with a valid check and a defensible revision.",
+      "A usable draft whose evidence does not yet establish much improvement.",
+      "The visual changes are clear but the user’s next action is still mostly assumed."
+    ],
+    "starter": "Audience and observable task: ...\nBefore artifact: ...\nAfter artifact and usable next action: ...\nCheck: expected / observed / limitation: ...\nWho made the change and why: ..."
+  },
+  {
+    "week": 2,
+    "purpose": "Define a worthwhile problem before deciding what to build. Write for a reader who has not seen the project, your PRD or your prompt history.",
+    "bring": [
+      "Week 1 task and observation, or an equivalent project example",
+      "One authorized observation, trace or firsthand source",
+      "One existing alternative or manual workaround you can inspect"
+    ],
+    "scope": "Write a brief of roughly one to two pages, not including evidence. Keep alternatives comparable in effort. Be specific about the audience and why this problem matters now.",
+    "parts": [
+      {
+        "checks": [
+          "Write one outcome sentence naming a person, situation and desired action without naming the tech stack.",
+          "Describe the current workaround and one concrete cost or frustration.",
+          "State one observable sign that the proposed experience is worthwhile."
+        ],
+        "example": "When a brand editor reviews an AI-drafted caption, help them find the exact wording that drifts from the brief so they can revise before posting.",
+        "deliverable": "An outcome sentence, audience profile, workaround and success criterion."
+      },
+      {
+        "checks": [
+          "Write two distinct framings using the same structure: who, when, problem, smallest useful result.",
+          "For each framing, specify one capability you will not build in the week.",
+          "Identify one meaningful tradeoff between the framings, not two slogans for the same proposal."
+        ],
+        "example": "Option A centers on one caption before release; option B audits a set of captions for consistency. The first is narrower; the second can expose drift across time.",
+        "deliverable": "Two comparable framing cards with scope and tradeoff."
+      },
+      {
+        "checks": [
+          "Link at least one checkable observation or artifact, say where it came from, and explain exactly what it supports.",
+          "Describe one current alternative honestly. Record what you tried or what your source shows, not what you assume competitors lack.",
+          "List one important assumption that remains unverified and one way it could be checked."
+        ],
+        "example": "Observation: reviewer could find the label but not its source. This supports a source-legibility problem, not demand for a new product.",
+        "deliverable": "An evidence table with source, observation, limit, and next check."
+      },
+      {
+        "checks": [
+          "State which framing you chose and explain how the evidence and constraint tipped the decision.",
+          "Give a concrete result that would change your mind or narrow the scope further.",
+          "Write the smallest next prototype in one sentence and link it back to the user outcome."
+        ],
+        "example": "Start with one caption; change course if editors can already find source evidence readily but cannot spot patterns across posts.",
+        "deliverable": "A decision paragraph with reversal condition and next prototype."
+      }
+    ],
+    "pitfalls": [
+      "“Everyone” is not an audience, and “AI-powered” is not an outcome.",
+      "One interview or one screen is not proof of broad demand.",
+      "Claims about competitors require evidence, not a confident summary from a model."
+    ],
+    "next": "Your chosen problem and success criterion become the comparison conditions in Week 3.",
+    "quality": [
+      "Specific audience, credible alternatives, real evidence, and a choice that would change under a stated result.",
+      "The brief is actionable and connects the opportunity to observed need.",
+      "The structure is complete but the stakes or distinction between options stays broad.",
+      "The brief describes features or preferences more clearly than the problem."
+    ],
+    "starter": "Audience, situation and outcome: ...\nCurrent workaround and cost: ...\nFraming A / framing B: ...\nEvidence → supports → does not support: ...\nChosen framing and reversal condition: ..."
+  },
+  {
+    "week": 3,
+    "purpose": "A design decision does not need to be the only correct one. It needs a rationale another person can understand and inspect.",
+    "bring": [
+      "Week 2 audience, task and chosen framing",
+      "Two alternative layouts, flows or output formats",
+      "A peer who has not already been coached, or an instructor-approved equivalent"
+    ],
+    "scope": "Compare one consequential variable, such as evidence-first versus score-first. Keep the input, user task and surrounding behavior comparable. You do not need to fully implement both options.",
+    "parts": [
+      {
+        "checks": [
+          "Make both versions plausible, at the same fidelity and with the same representative input.",
+          "Mark the exact design decision that differs; list important elements you kept fixed.",
+          "Include a thumbnail or link to both and a one-line task a reviewer can attempt without extra context."
+        ],
+        "example": "A presents a voice label before the quote. B presents the quote before the label; sample and revision task are identical.",
+        "deliverable": "Two accessible artifacts, a shared task and a visible comparison variable."
+      },
+      {
+        "checks": [
+          "Write two criteria before the comparison: one about the user’s task, one about a constraint or design intention.",
+          "For each reason, label whether it is taste, observation, an external requirement or a stated project constraint.",
+          "Name the result that would favor the alternative. A preference is allowed if presented as yours rather than as a fact."
+        ],
+        "example": "Criterion: locate the phrase faster or without prompting. Preference: I favor a subdued card; taste alone does not show it is easier to use.",
+        "deliverable": "A comparison card with criteria, reason types and reversal condition."
+      },
+      {
+        "checks": [
+          "Ask a peer to attempt the same task on both versions; record the order and whether they saw the task before.",
+          "Record what happened in each version, using concrete details like first click, wrong turn or explanation. If no peer is available, document an approved alternative and its limits.",
+          "Separate what you observed from what you think it means. If the second attempt was easier, note the possibility of practice effects."
+        ],
+        "example": "A first: clicked badge, asked where phrase was. B second: pointed to quote directly. This suggests a direction; the order may matter.",
+        "deliverable": "Task wording, order and observed result for each version."
+      },
+      {
+        "checks": [
+          "Choose or defer the choice and name the tradeoff you are accepting.",
+          "Link each consequential reason to the artifact, observation or constraint it relies on. Record your name and date.",
+          "State one finding that would make you choose the other option; AI can propose reasons, but the final reasoning is yours."
+        ],
+        "example": "Choose evidence-first for new writers; keep label-first for returning editors if repeat users show it is faster without losing source access.",
+        "deliverable": "A signed decision receipt with selected and rejected alternatives, evidence and limits."
+      }
+    ],
+    "pitfalls": [
+      "Changing every detail between A and B makes it hard to tell why the outcome changed.",
+      "“Madison preferred B” is not your rationale.",
+      "Do not present one peer comparison as broad user research."
+    ],
+    "next": "Carry your selected version and the unresolved risk into Week 4; you will design a path for when that risk shows up.",
+    "quality": [
+      "The choice is defensible even to someone who prefers the other option; the test and tradeoff could actually change it.",
+      "Alternatives are both credible and the evidence supports a specific choice.",
+      "A reasonable choice with a thin comparison or an important unexamined tradeoff.",
+      "The choice is mostly asserted; the evidence does not clearly discriminate between options."
+    ],
+    "starter": "Decision and reviewer task: ...\nAlternatives A / B and what stayed fixed: ...\nCriterion 1 / criterion 2: ...\nObserved A / observed B / order: ...\nMy choice, tradeoff and reversal condition: ..."
+  },
+  {
+    "week": 4,
+    "purpose": "A useful design includes what happens when the ordinary path fails. The question is whether a first-time user can recover without you explaining how.",
+    "bring": [
+      "Week 3 selected design and decision receipt",
+      "One ordinary case and one safe failure case",
+      "One peer or reviewer to attempt the task"
+    ],
+    "scope": "Build one ordinary path and one meaningful recovery path. You may prototype rather than implement production services, but clearly identify mocked states and real AI actions.",
+    "parts": [
+      {
+        "checks": [
+          "Write a one-sentence user goal and define how you will recognize successful completion.",
+          "Map the critical steps from the entry state to the visible result. Give the reviewer a clear start and finish.",
+          "Show the normal state with the exact sample input and expected action; label which behavior actually runs."
+        ],
+        "example": "Paste a caption, inspect the cited evidence, then choose a sentence to revise.",
+        "deliverable": "A normal path with entry, action, result and completion state."
+      },
+      {
+        "checks": [
+          "Pick one plausible failure tied to the same task: sparse input, contradictory information, missing access or inability to complete a call.",
+          "Write the status in plain language. Explain what is known, what was not done, and one next action.",
+          "Make retry, recovery, or handoff reachable. Demonstrate how the user gets back to the task without guessing."
+        ],
+        "example": "Not enough copy to identify a lead. Paste a fuller sample; no suggestion was approved.",
+        "deliverable": "The failure state, its trigger, and the actual recovery path."
+      },
+      {
+        "checks": [
+          "Give the participant a neutral goal with no explanation of the failure controls.",
+          "Record first action, whether they understood the status, and whether they found a next step. Ask them to explain it back after trying.",
+          "Keep direct observations separate from your interpretation and note any hints or prompts you gave."
+        ],
+        "example": "Observed: they went back to the home screen. Inference: the recovery button looked disabled.",
+        "deliverable": "A short observation record and one specific problem to fix."
+      },
+      {
+        "checks": [
+          "Make one revision based on an observation, or give a reason backed by evidence for deferring it.",
+          "Show the changed state beside the prior version and repeat the relevant step if possible.",
+          "Provide a reviewer link or short walkthrough and flag any temporary simulation."
+        ],
+        "example": "Changed “Try again” to “Paste a longer sample”; retest used the same short sentence.",
+        "deliverable": "Before/after evidence and a reproducible recovery check."
+      }
+    ],
+    "pitfalls": [
+      "A disabled control is not a recovery path.",
+      "Do not blame the participant for missing a label.",
+      "A service error, a refusal, and insufficient evidence are different even if the UI uses a common pattern."
+    ],
+    "next": "Week 5 turns one repeated state from this flow into a reusable component or rule.",
+    "quality": [
+      "People can understand the failure and recover without hints; the revision directly addresses observed behavior.",
+      "The normal and failure cases are clear, and the evidence supports a useful change.",
+      "The recovery is present, but the observation or retest is too limited to support a strong claim.",
+      "The error is visible but the next action or result remains ambiguous."
+    ],
+    "starter": "Task and completion condition: ...\nNormal path: input → action → result: ...\nFailure trigger → message → recovery → outcome: ...\nObserved action vs. inferred cause: ...\nBefore/after and retest: ..."
+  },
+  {
+    "week": 5,
+    "purpose": "A design system should prevent meaningful inconsistencies and make changes explainable. It is not merely a mood board or a collection of polished screenshots.",
+    "bring": [
+      "Week 4’s journey and states",
+      "Two places that repeat a component or meaning",
+      "An editable design file, code workspace, or approved structured equivalent"
+    ],
+    "scope": "Model one repeated component or status family and reuse it in two real instances. Keep the work small and show one meaningful revision. You do not need a full brand manual.",
+    "parts": [
+      {
+        "checks": [
+          "Identify two instances where a repeated element drifts or risks drifting in meaning, wording or layout.",
+          "Create a named component or structured specification with one stable rule and explicit variants.",
+          "Link the editable source, name the reviewer entry point, and include a short rule in plain language."
+        ],
+        "example": "Status banner / Unknown: title names the limitation, description gives the next action, action remains enabled.",
+        "deliverable": "Editable component or schema plus a short specification."
+      },
+      {
+        "checks": [
+          "Explain the meaning of each relevant state and use a label or icon in addition to color.",
+          "Check one relevant visual or interaction requirement, such as contrast, hierarchy at a narrow viewport, or a keyboard path. Record how you checked.",
+          "Show a counterexample that violates the rule and explain why it would confuse a person."
+        ],
+        "example": "Two red dots can mean mixed or blocked; the revised system spells out Mixed voice and Review blocked.",
+        "deliverable": "A state table with cues and one accessibility or legibility check."
+      },
+      {
+        "checks": [
+          "Apply the shared rule to two concrete screens, results or components.",
+          "Change one value or rule in the source, then show what changed in both instances. If variants are synchronized manually, label that.",
+          "Record what did not propagate or what needed human approval rather than implying automatic behavior."
+        ],
+        "example": "Added “not enough evidence” to both the result banner and review list; an export screenshot remained unchanged until rebuilt.",
+        "deliverable": "Before/after evidence from two instances and the propagation method."
+      },
+      {
+        "checks": [
+          "Record the version, reason, owner and source location for the change.",
+          "Write a machine-readable row or object describing component, variant, action and evidence, then a brief human-readable summary.",
+          "Ask a reviewer to trace the final instance back to the rule, or record exact inspection steps if unavailable."
+        ],
+        "example": "status=unknown; rule=status-banner-v2; reason=insufficient evidence; source=component file; owner=student.",
+        "deliverable": "A versioned change receipt and a reviewer path linking rule to instance."
+      }
+    ],
+    "pitfalls": [
+      "Color alone is not a reliable label.",
+      "Duplicating a component and changing both by hand is acceptable only if you describe it honestly.",
+      "Do not log raw personal data as evidence of a change."
+    ],
+    "next": "Week 6 will point the agent to this rule rather than loading an entire design system.",
+    "quality": [
+      "The system makes a real inconsistency harder to introduce and its changes easier to audit.",
+      "Two usable instances share a meaningful rule and the change is traceable.",
+      "The design system is coherent but propagation or evidence is thin.",
+      "There is a style guide without much proof that it controls two actual use cases."
+    ],
+    "starter": "Component name and rule: ...\nVariant → meaning → non-color cue: ...\nInstance 1 / instance 2: ...\nCheck and counterexample: ...\nVersion / owner / what changed / evidence: ..."
+  },
+  {
+    "week": 6,
+    "purpose": "Giving an AI more material is not always the same as giving it better context. Evaluate whether a small index helps the tool find the right evidence for one repeated task.",
+    "bring": [
+      "One repeated task from your project",
+      "At least one approved source and one narrow rule from Week 5 or earlier",
+      "An approved assistant and a place to save redacted prompts and outputs"
+    ],
+    "scope": "Do one paired comparison with the same task and input. Three or more repeated pairs may strengthen a claim but are not required. A tie or inconclusive outcome is acceptable.",
+    "parts": [
+      {
+        "checks": [
+          "Create a short entry file or equivalent index. Name when to open each reference rather than pasting the reference into it.",
+          "Point to a design or behavior rule, a verified source, and one exception or condition for stopping.",
+          "For each pointer, add a locator or version and state whether it is authoritative, user-provided, or illustrative."
+        ],
+        "example": "For brand voice, read voice.md#clinical-not-conversational; source examples are reference only; missing proof means mark unknown.",
+        "deliverable": "An index and reachable references with status and when-to-load notes."
+      },
+      {
+        "checks": [
+          "Define one task and freeze its input. Choose two outputs to compare, such as broad context versus indexed task-specific context.",
+          "Keep model, task wording and settings constant where possible; note any difference you could not control.",
+          "Declare what you will inspect before the runs: quote correctness, rule use, irrelevant detail, or a similar concrete criterion."
+        ],
+        "example": "Same caption, same assistant and expected quote. Change only how supporting rules are supplied.",
+        "deliverable": "A comparison card and two recorded input packages or redacted prompts."
+      },
+      {
+        "checks": [
+          "Run both cases and preserve the actual output or transparently document why an approved fallback was used.",
+          "Open one source or rule referenced by each output and check whether the output used it correctly.",
+          "Record discrepancies, missing context, and one concrete observation. Do not equate shorter with more correct."
+        ],
+        "example": "Indexed run used the approved voice rule; broad run quoted a retired draft. One pair does not establish a general advantage.",
+        "deliverable": "Both outputs plus a short, linked comparison against the declared criterion."
+      },
+      {
+        "checks": [
+          "Recommend what should stay in the entry file and what should load only when needed.",
+          "State what you would do when evidence conflicts or is unavailable and what a single run cannot prove.",
+          "Publish the final index internally and state the next sample or question you would use to retest it."
+        ],
+        "example": "Keep a task index and status rule; open examples by topic. New test: a different audience with conflicting style directions.",
+        "deliverable": "Final index, recommendation, limits and a repeatable next check."
+      }
+    ],
+    "pitfalls": [
+      "Do not quietly tune one variant after seeing its first output.",
+      "A reachable document does not prove the model used the right passage.",
+      "Do not paste secrets into prompts."
+    ],
+    "next": "The index becomes the context package for the bounded loop in Week 7.",
+    "quality": [
+      "The comparison justifies a focused, traceable context strategy without overclaiming.",
+      "The run evidence supports a practical change and clearly names its limits.",
+      "The index is usable, but the comparison does little to distinguish its effect.",
+      "The submission asserts improvements without comparable runs or source checks."
+    ],
+    "starter": "Task and fixed test input: ...\nPointer → when to load → source/version: ...\nCondition A / condition B: ...\nCriterion and observed difference: ...\nKeep / load on demand / unresolved: ..."
+  },
+  {
+    "week": 7,
+    "purpose": "This week you are conducting one bounded loop, not asking an agent to finish an entire feature. A human checkpoint should be explicit and capable of changing what happens next.",
+    "bring": [
+      "Your Week 6 context index or an equivalent bounded brief",
+      "One safe sample input and one plausible error or ambiguity",
+      "An approved AI host and a small place to record trace and decision"
+    ],
+    "scope": "One actual AI step, one explicit checkpoint before a consequential action, and one observed or planted contrast. No external posting, irreversible actions, or private records are needed.",
+    "parts": [
+      {
+        "checks": [
+          "Write a short contract naming the goal, inputs, permitted outputs or tools, prohibited actions, and stop condition.",
+          "Draw the sequence: observe, draft, inspect, then accept, revise or stop. Mark who owns each step.",
+          "Name one condition that sends the workflow back to the human rather than retrying automatically."
+        ],
+        "example": "Output is a draft voice note only. Do not post. Stop if cited wording does not occur in the input.",
+        "deliverable": "A one-page bounded workflow with explicit responsibilities."
+      },
+      {
+        "checks": [
+          "Run the selected AI step with the approved input package and capture the input version, relevant result and host.",
+          "Record outputs as they occurred. If you add a deliberate bad case, label it as planted rather than attributing it to the model.",
+          "Record the case ID or link so someone can reproduce the critical part without access to the whole transcript."
+        ],
+        "example": "run-01: critique of sample-A; run-02: planted unsupported claim used to check the gate.",
+        "deliverable": "A redacted run record with actual and fixture outputs clearly distinguished."
+      },
+      {
+        "checks": [
+          "Before advancing, inspect one quote, factual assertion, behavior or other meaningful condition against evidence.",
+          "Record who checked, what source or result they looked at, and their disposition: accept, revise, refuse or escalate.",
+          "Show the same checkpoint receiving a plausible bad or ambiguous input. State why the response differs."
+        ],
+        "example": "Quote absent from source. Human disposition: reject draft; do not send it to the next step.",
+        "deliverable": "A human checkpoint receipt with the actual check and the contrast."
+      },
+      {
+        "checks": [
+          "Show the changed next input, revised draft, or explicit decision to stop; do not end the record at a vague approval.",
+          "Identify what the process still relies on a person to notice, and what can be checked automatically next time.",
+          "Assemble the brief, diagram, redacted record and decision into one reviewable entry point."
+        ],
+        "example": "Next prompt requires literal source spans; exact presence can be checked automatically, meaning remains human review.",
+        "deliverable": "A trace from initial input to the chosen next action or recorded stop."
+      }
+    ],
+    "pitfalls": [
+      "A generic approval button is not a human checkpoint.",
+      "Do not show simulated outputs as execution.",
+      "A long transcript is not evidence of an intelligent sequence."
+    ],
+    "next": "Bring this loop, one run and one consequential choice into the Week 8 midterm defense.",
+    "quality": [
+      "The checkpoint prevents or corrects a meaningful issue, and the next action follows visibly from the decision.",
+      "The real run and contrast show why the human check matters.",
+      "A complete loop with a weak contrast or a lightly justified human choice.",
+      "The workflow records outputs but the human decision does not meaningfully affect what happens."
+    ],
+    "starter": "Goal, tools allowed, and stop rule: ...\nActual run ID, inputs, and output extract: ...\nHuman checkpoint: who / evidence / disposition: ...\nContrasting case (actual or planted): ...\nNext input or recorded stop: ..."
+  },
+  {
+    "week": 8,
+    "purpose": "The midterm is a defense of a working slice, not an aspirational pitch. The reviewer should know what exists today and why you built it this way.",
+    "bring": [
+      "Week 7 design source and bounded-run record",
+      "One normal input and one safe boundary case",
+      "A working review link or an offline fallback"
+    ],
+    "scope": "Prepare a three- to five-minute rehearsal unless Canvas specifies another length. Show one journey and one consequential decision, not the whole backlog.",
+    "parts": [
+      {
+        "checks": [
+          "Name one audience and the task your current slice actually supports. State the task in your opening.",
+          "Record the exact input, start state and run instructions. Identify any mock or disconnected service.",
+          "Test the path as a reviewer with no prior setup. Prepare an honest fallback if access is likely to block review."
+        ],
+        "example": "Enter a caption, see a cited phrase, decide whether to retain it. Batch analysis is outside scope.",
+        "deliverable": "The reviewed entry link, representative input and a short description of scope."
+      },
+      {
+        "checks": [
+          "Show the normal result and one boundary case using the same product entry point.",
+          "Open the trace or excerpt from one actual bounded AI step. If it is recorded, identify the input, host and version.",
+          "State one limit that matters and distinguish live behavior from fixtures or future work."
+        ],
+        "example": "Sparse input is shown in the fixture. The Madison excerpt separately shows the actual voice review.",
+        "deliverable": "Two visible paths plus one real-run excerpt or replay."
+      },
+      {
+        "checks": [
+          "Prepare a decision receipt and one plausible rejected alternative.",
+          "Defend your choice without AI answering in the moment. Open the observation or source that supports it.",
+          "Name something concrete that could change your choice; distinguish evidence from taste."
+        ],
+        "example": "I put the quote first because the reviewer missed it in the label-first layout. Returning editors may favor speed.",
+        "deliverable": "A rationale, an alternative and an inspectable evidence link."
+      },
+      {
+        "checks": [
+          "Capture one specific reviewer question or observation, including what they were looking at.",
+          "Choose a change or next check; name the result that would tell you it helped.",
+          "Submit the artifact, check, decision and response together so the reviewer can follow the sequence."
+        ],
+        "example": "Reviewer could not tell a mock from live behavior. Add visible state labels and rerun the opening path.",
+        "deliverable": "A feedback response tied to one actionable follow-up."
+      }
+    ],
+    "pitfalls": [
+      "A future roadmap does not demonstrate current behavior.",
+      "A list of tools is not a decision defense.",
+      "Keep input and output visible in any fallback recording."
+    ],
+    "next": "Use the weakest behavior surfaced in the defense to frame Week 9’s trust boundary.",
+    "quality": [
+      "A reviewer can see the behavior, inspect its limits and verify one consequential choice.",
+      "Credible demo and defense, with a minor evidence or follow-up gap.",
+      "Working behavior is visible but proof or reasoning is thin.",
+      "The audience must take key claims on trust."
+    ],
+    "starter": "Audience, one task and artifact link: ...\nNormal / boundary demo inputs: ...\nActual AI run and limits: ...\nRejected alternative and why: ...\nReviewer question, my answer and next check: ..."
+  },
+  {
+    "week": 9,
+    "purpose": "Approval is consequential. A person must see what will happen, inspect why, and be able to decline or recover.",
+    "bring": [
+      "Week 7 workflow or Week 8 boundary case",
+      "Two safe inputs with contrasting outcomes",
+      "Prototype, code entry point or inspectable state diagram"
+    ],
+    "scope": "Keep actions within a safe classroom environment. Use a mock for any external or irreversible action and do not publish or send anything.",
+    "parts": [
+      {
+        "checks": [
+          "Inventory which actions are automatic, which need a named reviewer, and which are prohibited.",
+          "For the approval step, specify actor, scope, effect and what happens without a decision.",
+          "Write a stop or handoff rule for unclear evidence, missing permission, or timeout."
+        ],
+        "example": "AI may draft. Editor may approve an internal preview only. Neither publishes externally.",
+        "deliverable": "A permission table and one explicit stop rule."
+      },
+      {
+        "checks": [
+          "Design an approval view or state transition that shows the proposed action and underlying evidence together.",
+          "Make approve, decline or request revision distinguishable. Describe what each changes.",
+          "Give the reviewer a direct path to the original evidence so they do not have to trust the summary."
+        ],
+        "example": "“Approve for internal review only” appears beside the source quote and a Return for revision option.",
+        "deliverable": "Approval and recovery states with inspectable support."
+      },
+      {
+        "checks": [
+          "Run the allowed case and a blocked, uncertain or rejected case from the same entry point.",
+          "Record input, expected behavior, actual side effects and what did not happen.",
+          "Verify that a rejected or timed-out case did not advance. Label any simulated side effects."
+        ],
+        "example": "The supported draft can move to review; the planted quote fails the check and no approval is recorded.",
+        "deliverable": "Records for two opposing outcomes and a check on downstream behavior."
+      },
+      {
+        "checks": [
+          "Create a receipt giving outcome, owner, date, scope and evidence.",
+          "Explain how a disagreement or changed source prompts a new review rather than silently reusing approval.",
+          "Provide instructions a fresh reviewer can follow to reproduce your decision."
+        ],
+        "example": "Declined at source check. Send back for correction and require a fresh sign-off.",
+        "deliverable": "A decision receipt and reproducible recovery path."
+      }
+    ],
+    "pitfalls": [
+      "A generic Approve control does not define consent.",
+      "A mock action is not an executed action.",
+      "Silence never counts as approval."
+    ],
+    "next": "Week 10 makes one condition from this boundary into a test that can disagree.",
+    "quality": [
+      "A genuinely informed decision and proof the workflow honors refusal.",
+      "Clear roles, evidence and contrasting outcomes.",
+      "A useful gate with an underdeveloped stop or recovery.",
+      "A control asks for approval without enough context to decide."
+    ],
+    "starter": "Proposed action / owner / scope: ...\nEvidence the reviewer sees: ...\nAllowed case → actual result: ...\nBlocked case → actual result and what did not happen: ...\nReceipt / recovery / next approval condition: ..."
+  },
+  {
+    "week": 10,
+    "purpose": "A test can disagree with you. Separate what a machine can verify from the judgment a person needs to make.",
+    "bring": [
+      "One consequential claim",
+      "A safe positive fixture and a deliberate negative or contrast",
+      "A deterministic check and an approved human reviewer"
+    ],
+    "scope": "Test small, safe, local behavior. Do not let a tool-generated check stand until you have inspected it and tried a plausible negative.",
+    "parts": [
+      {
+        "checks": [
+          "Write the exact claim and its pass/fail condition before you run it.",
+          "Write a separate qualitative task with an observable criterion. Do not tell the reviewer the answer you hope to see.",
+          "Explain what a script checks and what requires human judgment, and link the original evidence."
+        ],
+        "example": "Script: does the exact quote occur? Human: does it actually justify the proposed interpretation?",
+        "deliverable": "Two test cards with setup, checker, and failure condition."
+      },
+      {
+        "checks": [
+          "Create an expected-good fixture and one plausible case that should fail for the reason you named.",
+          "Run the deterministic check and preserve exact instructions, inputs and outcomes. Label deliberately planted errors.",
+          "Confirm that failure is not a setup error. If both cases pass, inspect what the check actually measures before revising it."
+        ],
+        "example": "Quote is absent from an otherwise valid record: the check must fail for quote absence, not invalid format.",
+        "deliverable": "Both fixtures, run steps, and positive and negative results."
+      },
+      {
+        "checks": [
+          "Give a person the same task you wrote, without hints about the correct result.",
+          "Record behavior or words apart from your inference. Distinguish an actual person from a simulated evaluator.",
+          "If automated and qualitative results differ, explain why they can both be accurate."
+        ],
+        "example": "Script found the source line. A reader still judged the line irrelevant to the tone claim.",
+        "deliverable": "A redacted observation and what it does or does not establish."
+      },
+      {
+        "checks": [
+          "Revise an artifact or defend keeping it unchanged using one test result.",
+          "If feasible, rerun on a new or comparable case; distinguish whether the result was replicated or only observed once.",
+          "Organize the decisive evidence so a second reviewer can reproduce it and see the remaining uncertainty."
+        ],
+        "example": "Moved the evidence cue and checked a fresh reviewer could locate it; this is not classifier validation.",
+        "deliverable": "A decision, linked tests and an explicit limitation."
+      }
+    ],
+    "pitfalls": [
+      "A check that cannot fail is not a test of that claim.",
+      "Quote presence is not source support.",
+      "An AI persona is not a human usability participant."
+    ],
+    "next": "Keep the test cards for the Week 11 audit and the Week 12 portfolio proof path.",
+    "quality": [
+      "Evidence could change your mind, and makes the boundary between machine checks and human judgment visible.",
+      "Contrasts discriminate between cases and inform a clear decision.",
+      "Tests run but do not fully challenge the claim or explain the human result.",
+      "Checks merely confirm an output exists or confuse synthetic and observed evidence."
+    ],
+    "starter": "Claim and declared failure condition: ...\nExpected pass / expected fail: ...\nExact steps and actual results: ...\nHuman task / observation / interpretation: ...\nWhat changed and what remains untested: ..."
+  },
+  {
+    "week": 11,
+    "purpose": "A useful failure record is inspectable without making private content public. Build one structured trace and one human explanation.",
+    "bring": [
+      "A safe failure from Week 9 or 10",
+      "A synthetic event or cleared input",
+      "A place to store a redacted trace and a reviewer-facing status"
+    ],
+    "scope": "Choose one failure or uncertain state. Use only the fields necessary to reconstruct the event and review decision.",
+    "parts": [
+      {
+        "checks": [
+          "Identify the event, intended reviewer and question they need answered.",
+          "List what must not enter the trace and who should be allowed to inspect it.",
+          "Specify the minimal fields for event, status, reason, source reference and version."
+        ],
+        "example": "Keep case ID, status and version. Omit raw draft text and identities.",
+        "deliverable": "A short record/omit/access specification."
+      },
+      {
+        "checks": [
+          "Run the safe case and capture a structured event as JSON, CSV or an equivalent exportable table.",
+          "Use a status that separates unknown, failed, blocked or successful where appropriate. Include an evidence reference.",
+          "Make a plain-language view from the same fields and give a next action instead of making a vague apology."
+        ],
+        "example": "Unknown: not enough text to pick a lead. Next action: paste a fuller sample.",
+        "deliverable": "A redacted trace linked to the actual status shown."
+      },
+      {
+        "checks": [
+          "Ask a peer what occurred, what did not occur, and what they would do next.",
+          "Record their answer, then identify a misunderstood state or unnecessary disclosure.",
+          "Show one revision reflecting the observation. If no change is justified, articulate the remaining risk and next check."
+        ],
+        "example": "Reader thought unknown meant negative. Reworded the status to “We couldn’t determine a lead.”",
+        "deliverable": "An observation record and a before/after or evidence-backed decision not to change."
+      },
+      {
+        "checks": [
+          "Name what the redacted trace can and cannot establish, and how a reviewer could look deeper if authorized.",
+          "Design or run one privacy or security check, such as ensuring raw input does not appear in a fixture export.",
+          "Link the failure result, trace, interpretation and next check through one reviewable path."
+        ],
+        "example": "Search exported sample for the original copy; should find case ID only, not the text.",
+        "deliverable": "An audit note with evidence, limitations and follow-up."
+      }
+    ],
+    "pitfalls": [
+      "More logs do not necessarily improve observability.",
+      "‘Nothing happened’ is not the same as unknown.",
+      "Do not claim a privacy or security check was run if it was not."
+    ],
+    "next": "Use this redacted trace and human explanation as a proof pair in Week 12.",
+    "quality": [
+      "The reviewer can reconstruct enough to act without unnecessary disclosure.",
+      "Trace, explanation and revision line up with the evidence.",
+      "Relevant pieces exist but their relationship is difficult to verify.",
+      "The status obscures uncertainty or exposes more information than the reviewer needs."
+    ],
+    "starter": "Case ID and intended reviewer: ...\nRecord / omit / who can inspect: ...\nStructure: status / reason / source reference: ...\nPlain-language message and next action: ...\nPeer interpretation / change / next check: ..."
+  },
+  {
+    "week": 12,
+    "purpose": "It is your job to make the portfolio verifiable. A reviewer should not have to infer what you did, what AI did, or why you made a choice.",
+    "bring": [
+      "Two prior project artifacts",
+      "A decision receipt and an independent or reproducible check",
+      "One cold reviewer who can attempt to find your proof"
+    ],
+    "scope": "Make two consequential claims and make each easy to inspect. Private instructor-only review is fine. Do not publish restricted sources or work you do not have permission to share.",
+    "parts": [
+      {
+        "checks": [
+          "Write a short case introduction naming audience, problem, outcome and scope.",
+          "Make two claims about the actual work. Link each to a precise source, version, artifact or result.",
+          "State what each link supports and what remains unproven. Label simulated, planned and observed behavior separately."
+        ],
+        "example": "“Designed the uncertainty state” links to actual before/after and recovery test. It does not claim validated classification.",
+        "deliverable": "A short introduction and two claim-to-evidence rows."
+      },
+      {
+        "checks": [
+          "Separate what you made or decided from AI assistance, teammate work and external sources.",
+          "Include one consequential decision in your own words, with an alternative, rationale and uncertainty.",
+          "Show a specific revision and identify the observation or check that led to it."
+        ],
+        "example": "Madison drafted labels; I chose the evidence-first prompt after a reviewer missed the source.",
+        "deliverable": "A contribution note, decision receipt and one before/after pair."
+      },
+      {
+        "checks": [
+          "Provide independent evidence or a deterministically repeatable check. For example, use peer evidence, an independently verifiable certification where relevant, or a replayable fixture.",
+          "Explain the scope of the independent evidence. Two summaries of the same trace do not count as independent.",
+          "Write precise steps for a fresh reviewer to reproduce the check or reach the source, including any access limits."
+        ],
+        "example": "Open the fixture, select planted case, check the source quote; expected result is fail. This checks presence, not meaning.",
+        "deliverable": "An independent or repeatable proof route with its limits."
+      },
+      {
+        "checks": [
+          "Give a cold reviewer one minute to find the proof for one claim without coaching.",
+          "Record what they found or could not find, then improve the path and verify access.",
+          "Place the proof near the claim and submit the case study, evidence index and reviewer note."
+        ],
+        "example": "Reviewer saw the screenshot but missed the test. Moved the test link beside the claim and rechecked it.",
+        "deliverable": "A reviewer-ready case study and a record of the proof-path revision."
+      }
+    ],
+    "pitfalls": [
+      "A screenshot does not prove working behavior or authorship.",
+      "More links do not help if the reader cannot tell what they prove.",
+      "Certifications are optional and support only their specific scope."
+    ],
+    "next": "Week 13 turns the case study into a critique-ready demo; Week 14 adds release evidence and sign-off.",
+    "quality": [
+      "A cold reviewer can verify meaningful claims and recognize your judgment without sleuthing.",
+      "Specific claims, honest contributions and a clear independent check.",
+      "Readable case study with an important gap in one proof path.",
+      "It looks polished but the reviewer cannot determine who did what or verify an important claim."
+    ],
+    "starter": "Claim → evidence → limitation (two rows): ...\nMy work / AI work / teammate work: ...\nOwned decision and change after evidence: ...\nIndependent proof or steps to repeat: ...\nCold-review result and revision: ..."
+  },
+  {
+    "week": 13,
+    "purpose": "Useful critique is specific enough to change a project. Everyone practices linking feedback to something a classmate can actually check.",
+    "bring": [
+      "Week 12 evidence index",
+      "A known demo input and fallback",
+      "A peer’s approved artifact or instructor-provided case"
+    ],
+    "scope": "Group 1 presents; Group 2 rehearses and reviews. Everyone submits the same weekly evidence, following Canvas presentation guidance.",
+    "parts": [
+      {
+        "checks": [
+          "Open with the intended audience and critical task; show one path from input to visible behavior.",
+          "Name one claim that the demo actually proves and open the evidence on-screen.",
+          "Prepare a fallback that separates live behavior, recorded results and simulation."
+        ],
+        "example": "A reviewer can find the cited phrase. Show the exact input and link to the resulting card.",
+        "deliverable": "One demo or rehearsal entry point and a claim with evidence."
+      },
+      {
+        "checks": [
+          "Show one failure or uncertain case and the user’s path to recover or stop.",
+          "Name what falls outside the demonstrated scope, and state which actions are actually functional.",
+          "Record a reviewer question or a confusing moment from rehearsal that exposes a limitation."
+        ],
+        "example": "Short sample returns unknown in the fixture; production classification has not been demonstrated.",
+        "deliverable": "One contrasting path with its limitation and feedback."
+      },
+      {
+        "checks": [
+          "Review a peer artifact. Name the task, one observed issue and one thing that worked.",
+          "Point to the moment or artifact and explain the user consequence. Use neutral descriptions, not taste masquerading as fact.",
+          "Suggest a small follow-up test that would tell whether your proposed change helps."
+        ],
+        "example": "The reviewer missed the evidence link. Move it above the label and repeat the same task uncoached.",
+        "deliverable": "One prioritized critique tied to an observation and check."
+      },
+      {
+        "checks": [
+          "Choose an incoming finding to address, or explain with evidence why you are deferring it.",
+          "Name the exact artifact to change and how you will know the revision helps before final hand-in.",
+          "Package the demo, critique, and own response. Note which work remains for the final deadline."
+        ],
+        "example": "Move the source link, then ask a fresh viewer to find it before interpreting the result.",
+        "deliverable": "A revision plan or justified deferral with an explicit next check."
+      }
+    ],
+    "pitfalls": [
+      "Do not substitute performance or slide polish for evidence.",
+      "A long list of minor issues can hide the most consequential one.",
+      "Do not ask AI to invent peer feedback."
+    ],
+    "next": "Carry your prioritized finding and next check into the Week 14 release package.",
+    "quality": [
+      "The critique surfaces an important consequence and leads to a checkable improvement.",
+      "The demo and critique are useful, specific and evidence-linked.",
+      "The main work is present but the finding or remedy is generic.",
+      "The submission mainly gives approval or lists features with no usable critique."
+    ],
+    "starter": "Demo task and evidence link: ...\nFailure or limitation shown: ...\nPeer observed issue → consequence → next check: ...\nIncoming feedback and planned revision or deferral: ..."
+  },
+  {
+    "week": 14,
+    "purpose": "Submission is authorization. You and your teammates own the scope you sign off on, even when AI wrote parts of it.",
+    "bring": [
+      "Working slice and evidence index",
+      "Week 13 review and revision record",
+      "A reliable reviewer link or explicitly labeled fallback"
+    ],
+    "scope": "Group 2 presents this week; both groups submit the final package on the same confirmed deadline. Public posting is optional. Demonstrate a dependable slice rather than implying production readiness.",
+    "parts": [
+      {
+        "checks": [
+          "Give the reviewer a start link, one critical task, exact input, and access/setup instructions.",
+          "Show a successful outcome and a controlled failure or recovery. Label what is live, recorded, or simulated.",
+          "Provide a fallback if a live service or permission is unavailable, including what the fallback cannot verify."
+        ],
+        "example": "Open a long sample and inspect its phrase; open sparse sample and verify that the result asks for more evidence.",
+        "deliverable": "A reviewer-accessible project, named demo cases and reproduction instructions."
+      },
+      {
+        "checks": [
+          "Retest one consequential behavior on the final version. Include both expected-good and negative or boundary cases where applicable.",
+          "Show what changed because of feedback and open the evidence that led to the revision.",
+          "Document any untested behavior and remaining limitations. Do not imply a pass you cannot demonstrate."
+        ],
+        "example": "Recovery moved to a prominent link; a fresh reviewer found it. Production release and classifier accuracy were not tested.",
+        "deliverable": "A final test record, before/after evidence and a limitations note."
+      },
+      {
+        "checks": [
+          "List individual contributions separately from AI and teammates. Record ownership of major decisions in a group project.",
+          "Sign off with name, date, version, scope and evidence checked. Do not convert an AI suggestion into a human approval.",
+          "Select one consequential decision you can defend without AI and link the evidence and alternative."
+        ],
+        "example": "Approved for instructor review of the classroom workflow only. No external publishing or accuracy claims.",
+        "deliverable": "An individual contribution statement and a named release receipt."
+      },
+      {
+        "checks": [
+          "Assemble a case study with claims, proof links, rationale and short reproduction steps. Put each critical check near the corresponding claim.",
+          "Verify reviewer access yourself; use instructor-only sharing if public release is inappropriate.",
+          "Address or explicitly defer the Week 13 finding. State one next experiment or requirement if the project continues."
+        ],
+        "example": "Reviewer opens result, replays the planted failure, and sees why the wording changed after review.",
+        "deliverable": "One final evidence index linking project, tests, revision, portfolio and sign-off."
+      }
+    ],
+    "pitfalls": [
+      "Public posting is optional; verifiability is not.",
+      "Signing your name is not a substitute for showing evidence.",
+      "A local demo does not validate production behavior."
+    ],
+    "next": "Keep this evidence package as a potential portfolio piece after checking permission and removing restricted materials.",
+    "quality": [
+      "A useful, well-revised experience with clear ownership and independent proof.",
+      "Working release, thoughtful rationale and evidence with honest limits.",
+      "Required pieces exist but an important claim or decision is hard to inspect.",
+      "The package looks finished but ownership, verification or working behavior is unclear."
+    ],
+    "starter": "Reviewer entry and exact demo input: ...\nSuccess / boundary checks and version: ...\nFeedback → revision → retest: ...\nContributions, signer, date, scope, and limits: ...\nPortfolio and evidence index links: ..."
+  }
+]
