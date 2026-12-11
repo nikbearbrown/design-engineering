@@ -3,7 +3,7 @@
 **TL;DR:** Turn a useful capability into something people can try, and show where human and AI work meet.
 
 ## Part A: Design theory
-[Audience, positioning, and outcomes](design-theory/01-creative-engineer.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
+[Audience, positioning, and personal branding](design-theory/spring-2027/01-audience-positioning-and-personal-branding.md). Read the textbook chapter based on Nina Harris’s lecture, then use the Week 1 AI lab to apply it.
 
 ## Part B: AI theory
 [Read Part B: AI theory](source/01-creative-engineer.md)

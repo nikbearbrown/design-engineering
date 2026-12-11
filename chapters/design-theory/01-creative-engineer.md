@@ -1,5 +1,7 @@
 # 01A · Audience, positioning, and outcomes
 
+**Current textbook chapter:** [Audience, positioning, and personal branding](spring-2027/01-audience-positioning-and-personal-branding.md). This page is the earlier short reading.
+
 [Chapters](../README.md) · [Chapter overview](../01-creative-engineer.md) · [Continue to Part B: AI theory](../source/01-creative-engineer.md)
 
 *Teaching source: Nina Harris’s *Engineering to Business: Translating Technical Brilliance into Compelling Stories*. Focus: translating features into outcomes, trust, and the audience’s stakes.*
