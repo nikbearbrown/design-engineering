@@ -3,7 +3,7 @@
 **TL;DR:** Compare two ways to frame a real audience need, then choose one based on evidence rather than a tool you want to build.
 
 ## Part A: Design theory
-[Brand architecture and clear choices](design-theory/02-problem-design.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
+[Brand architecture](design-theory/spring-2027/02-brand-architecture.md). Read the textbook chapter based on Nina Harris’s lecture, then use the Week 2 AI lab to apply it.
 
 ## Part B: AI theory
 [Read Part B: AI theory](source/02-problem-design.md)

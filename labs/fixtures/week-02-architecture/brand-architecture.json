@@ -1,0 +1,16 @@
+{
+  "lead_name": "Alex Example",
+  "retired_names": ["alexbuilds"],
+  "offerings": [
+    {
+      "name": "Driftline",
+      "relation": "endorsed",
+      "must_include": "a project by Alex Example"
+    },
+    {
+      "name": "Atlas",
+      "relation": "team",
+      "must_include": "my role"
+    }
+  ]
+}

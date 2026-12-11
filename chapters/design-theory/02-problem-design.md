@@ -1,5 +1,7 @@
 # 02A · Brand architecture and clear choices
 
+**Current textbook chapter:** [Brand architecture](spring-2027/02-brand-architecture.md). This page is the earlier short reading.
+
 [Chapters](../README.md) · [Chapter overview](../02-problem-design.md) · [Continue to Part B: AI theory](../source/02-problem-design.md)
 
 *Teaching source: Nina Harris’s *Brand Architecture*, with the audience lens from *Engineering to Business*.*

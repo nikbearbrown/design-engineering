@@ -1,0 +1,3 @@
+Alex Example
+Driftline — a project by Alex Example
+Atlas — team project; my role: front-end lead.

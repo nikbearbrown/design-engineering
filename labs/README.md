@@ -8,7 +8,7 @@ Use the simplified [Jung AI teaching build](../fixtures/jung-ai/README.md) live,
 | --- | --- | --- |
 | [00 · Read a real input-to-result contract](00-start-here.md) | [Open deck](../lab-decks/week-00-design-starts-with-a-person-and-a-task-neu.html) | An output is not a verdict |
 | [01 · Make the no-intent result actionable](01-creative-engineer.md) | [Open deck](../lab-decks/week-01-audience-positioning-and-outcomes-neu.html) | [Audience, positioning, and personal branding](../chapters/design-theory/spring-2027/01-audience-positioning-and-personal-branding.md) |
-| [02 · Choose the first copy-test audience](02-problem-design.md) | [Open deck](../lab-decks/week-02-brand-architecture-and-clear-choices-neu.html) | Frame for one audience |
+| [02 · Choose the first copy-test audience](02-problem-design.md) | [Open deck](../lab-decks/week-02-brand-architecture-and-clear-choices-neu.html) | [Brand architecture](../chapters/design-theory/spring-2027/02-brand-architecture.md) |
 | [03 · Choose a result hierarchy for unstable readings](03-identity-information-architecture.md) | [Open deck](../lab-decks/week-03-jungian-archetypes-as-a-design-lens-neu.html) | Give your choice a reason |
 | [04 · Fix the short-copy recovery](04-interaction-design.md) | [Open deck](../lab-decks/week-04-visual-hierarchy-layout-and-interaction-cues-neu.html) | Make failure navigable |
 | [05 · Use real first/second cues, not color alone](05-design-systems.md) | [Open deck](../lab-decks/week-05-color-typography-and-a-reusable-identity-neu.html) | Repeat meaning, not only color |
