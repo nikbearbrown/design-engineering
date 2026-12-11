@@ -2,6 +2,8 @@
 
 Faculty review draft · Course adapted from *The Creative Engineer* and Branding & AI.
 
+**Design lecture chapters:** [Read Part A in Spring 2027 teaching order](chapters/design-theory/spring-2027/README.md). Nina Harris’s deck-based design chapters and the Madison labs are separate.
+
 **Current review:** [Spring 2027 live course plan, slides, and handouts](spring-2027/README.md). See that schedule for the reordered live sessions and proposed speakers, subject to change. The live meeting starts with the guest; the chapter map below is a reading reference, not the meeting order.
 
 **Chapter Part A** teaches design theory adapted from Nina Harris’s lectures. **Chapter Part B** is the existing AI theory from The Creative Engineer. The original lecture decks are not included in the public repository. **Application appendix** connects that lecture to The Creative Engineer, Design Engineering, and Madison. **Lab** includes Nik Bear’s animated process deck and the separate run sheet for the live Jung AI demo with Madison. **Assignment** is what students do over the following week on their own project or an approved variant. The classroom lab is not the hand-in.

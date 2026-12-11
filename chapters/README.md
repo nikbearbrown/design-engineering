@@ -1,5 +1,7 @@
 # Chapters
 
+**Looking for the spring design lectures?** [Read the deck-based chapters in spring teaching order](design-theory/spring-2027/README.md). The original topic-based chapter map below keeps the companion AI-theory pairings.
+
 Each chapter is a two-part reading: **Part A teaches design theory** and **Part B teaches AI theory**. The guest-first meeting agenda is separate. These are readings, not the in-class lab or the student assignment. Original lecture decks remain private.
 
 | Chapter | Part A: Design theory | Part B: AI theory |
