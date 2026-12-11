@@ -3,7 +3,7 @@
 **TL;DR:** Compare two design directions and explain which you chose, what supports it, and what would change your mind.
 
 ## Part A: Design theory
-[Jungian archetypes as a design lens](design-theory/03-identity-information-architecture.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
+[Jungian brand archetypes](design-theory/spring-2027/03-jungian-brand-archetypes.md). Read the textbook chapter based on Nina Harris’s lectures, then use the Week 3 AI lab to apply it.
 
 ## Part B: AI theory
 [Read Part B: AI theory](source/03-identity-information-architecture.md)

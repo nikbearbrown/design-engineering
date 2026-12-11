@@ -10,7 +10,7 @@ Each chapter is a two-part reading: **Part A teaches design theory** and **Part 
 | [00 · Start here: Use Madison](00-start-here.md) | [Design starts with a person and a task](design-theory/00-start-here.md) | [Madison orientation](00-start-here.md#part-b-ai-theory) |
 | [01 · The Creative Engineer](01-creative-engineer.md) | [Audience, positioning, and personal branding](design-theory/spring-2027/01-audience-positioning-and-personal-branding.md) | [Read the AI theory](source/01-creative-engineer.md) |
 | [02 · Frame the problem](02-problem-design.md) | [Brand architecture](design-theory/spring-2027/02-brand-architecture.md) | [Read the AI theory](source/02-problem-design.md) |
-| [03 · Defensible Decisions](03-identity-information-architecture.md) | [Jungian archetypes as a design lens](design-theory/03-identity-information-architecture.md) | [Read the AI theory](source/03-identity-information-architecture.md) |
+| [03 · Defensible Decisions](03-identity-information-architecture.md) | [Jungian brand archetypes](design-theory/spring-2027/03-jungian-brand-archetypes.md) | [Read the AI theory](source/03-identity-information-architecture.md) |
 | [04 · Design the interaction](04-interaction-design.md) | [Visual hierarchy, layout, and interaction cues](design-theory/04-interaction-design.md) | [Read the AI theory](source/04-interaction-design.md) |
 | [05 · Design systems you can inspect](05-design-systems.md) | [Color, typography, and a reusable identity](design-theory/05-design-systems.md) | [Read the AI theory](source/05-design-systems.md) |
 | [06 · Context Engineering](06-design-context.md) | [Brand voice and storytelling](design-theory/06-design-context.md) | [Read the AI theory](source/06-design-context.md) |

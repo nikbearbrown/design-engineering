@@ -1,5 +1,7 @@
 # 03A · Jungian archetypes as a design lens
 
+**Current textbook chapter:** [Jungian brand archetypes](spring-2027/03-jungian-brand-archetypes.md). This page is the earlier short reading.
+
 [Chapters](../README.md) · [Chapter overview](../03-identity-information-architecture.md) · [Continue to Part B: AI theory](../source/03-identity-information-architecture.md)
 
 *Teaching source: Nina Harris’s *Introduction to Branding Archetypes*, with a companion idea from *The Creative Unconscious*.*
