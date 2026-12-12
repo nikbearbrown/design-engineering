@@ -3,7 +3,7 @@
 **TL;DR:** Group 1 demos working projects and failure cases; everyone gives evidence-based feedback and identifies a revision.
 
 ## Part A: Design theory
-[Final critique: review the experience](design-theory/13-final-reviews-group-one.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
+[Final critique: review the experience](design-theory/spring-2027/13-final-design-critique-group-one.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
 
 ## Part B: AI theory
 [Read Part B: AI theory](source/13-final-reviews-group-one.md)

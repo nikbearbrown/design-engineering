@@ -50,3 +50,45 @@ Madison, turn the reported 32-pixel spinner concern into a neutral comparison ta
 - [Recorded evidence and scope of verification](workbench/original-evidence.html?week=13)
 - [Instructor verification record](workbench/UPSTREAM.md)
 - **What the original work does not establish:** The log explicitly says no person reviewed this revision. Do not claim class feedback that has not happened.
+
+## 5. Chapter 13 exercises
+
+[Read the Week 13 design chapter](../chapters/design-theory/spring-2027/13-final-design-critique-group-one.md).
+
+### Warm-up
+
+**1.** Write two opening statements for your final project: one that names the artifact and one that names a person and their goal. Make sure the second says nothing about where controls are or what they do.
+*Tests:* audience-and-task framing without explaining in advance. *Difficulty:* ★
+
+**2.** Using the Nielsen–Landauer formula, compute the share of problems three viewers would find if $L = 0.31$ and if $L = 0.15$. In two sentences, explain what the difference means for how you should interpret a three-person review.
+*Tests:* the problem-discovery model and its sensitivity to $L$. *Difficulty:* ★
+
+**3.** Rewrite each of these pieces of advice as an observation a designer could act on: "make the button bigger," "too cluttered," "the colors don't work." You may invent a plausible observation for each, but label it as invented.
+*Tests:* observation before advice. *Difficulty:* ★
+
+### Application
+
+**4.** Run a first-action test on your project with three people outside the class. Use only your opening statement, no explanations. Record each first action in a table like the worked example's, and write the hypothesis suggested by the pattern of misses.
+*Tests:* the full first-action protocol. *Difficulty:* ★★
+
+**5.** Choose a second direction from your earlier work. Write a short comparison stating what it does better, what it costs, and the specific piece of evidence that tipped your choice. Confirm in one sentence that the goal and available information were held constant; if they weren't, say what you would change to make the comparison fair.
+*Tests:* controlled comparison; evidence versus preference. *Difficulty:* ★★
+
+**6.** Trigger one failure state in your project. Evaluate it against WCAG 3.3.1 and 3.3.3: is the error identified and described in text, and is a correction suggested where one is known? Then describe whether a person following the message returns to their task.
+*Tests:* recovery as more than visibility. *Difficulty:* ★★
+
+### Synthesis
+
+**7.** Take one critique note you received (or gave) this week. Turn it into the three-part record: observed behavior, two possible reasons, and a check that distinguishes the repairs. Run the check if you can and report which reason it supported.
+*Tests:* strong inference applied to design critique. *Difficulty:* ★★★
+
+**8.** Write your priority-revision record before revising: the observation, the hypothesis, the repair, and the check you'll run in Week 14. Explain why you chose this revision over at least two others you considered.
+*Tests:* choosing one interpretable change; documenting why. *Difficulty:* ★★★
+
+### Challenge
+
+**9.** This chapter's most contestable claim is that a designer should show the artifact *without* explaining it first. Identify a kind of design for which explaining first would produce a better review, and argue for it. Then design a review protocol for that kind of design that still protects against the curse of knowledge.
+*Tests:* the limits of the first-action protocol. *Difficulty:* ★★★★
+
+**10.** Classmates are a biased sample of viewers. Predict, for your own project, one problem peers are likely to miss that newcomers would hit, and one problem peers might flag that newcomers wouldn't notice. Design a small comparison that would test your predictions.
+*Tests:* reasoning about who the evidence comes from. *Difficulty:* ★★★★

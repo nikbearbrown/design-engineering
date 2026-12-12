@@ -3,7 +3,7 @@
 **TL;DR:** Build a key interaction and a recovery path, then watch someone try both without coaching.
 
 ## Part A: Design theory
-[Visual hierarchy, layout, and interaction cues](design-theory/04-interaction-design.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
+[Visual hierarchy, layout, and interaction cues](design-theory/spring-2027/05-visual-hierarchy-and-composition.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
 
 ## Part B: AI theory
 [Read Part B: AI theory](source/04-interaction-design.md)

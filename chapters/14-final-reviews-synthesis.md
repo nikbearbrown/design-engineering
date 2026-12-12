@@ -3,7 +3,7 @@
 **TL;DR:** Group 2 demos with the same criteria; both groups submit revised work, evidence, and a record of human sign-off.
 
 ## Part A: Design theory
-[Final critique: revision, tradeoffs, and transfer](design-theory/14-final-reviews-synthesis.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
+[Final critique: revision, tradeoffs, and transfer](design-theory/spring-2027/14-final-design-critique-and-synthesis.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
 
 ## Part B: AI theory
 [Read Part B: AI theory](source/14-final-reviews-synthesis.md)

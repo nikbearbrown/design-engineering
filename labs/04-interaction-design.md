@@ -52,3 +52,41 @@ Optional local replay: `python3 labs/workbench/run.py 04` from the course folder
 - [Recorded evidence and scope of verification](workbench/original-evidence.html?week=04)
 - [Instructor verification record](workbench/UPSTREAM.md)
 - **What the original work does not establish:** The course retry surface is a teaching adaptation; the original endpoint’s refusal was independently re-run.
+
+## 5. Chapter 5 exercises
+
+[Read the Week 5 design chapter](../chapters/design-theory/spring-2027/05-visual-hierarchy-and-composition.md).
+
+Each exercise names the objective it tests: (1) rank by task and state; (2) express a ranking with the four levers and calculate contrast; (3) group with proximity, alignment and grids; (4) verify and repair reading order; (5) run and record a hierarchy test; (6) critique composition heuristics.
+
+### Warm-up
+
+**W1.** *(Objective 2 · Easy)* Compute the relative luminance of `#111827` and its contrast ratio against white. Show the channel arithmetic. Does it pass WCAG's minimum for normal-size text?
+
+**W2.** *(Objective 1 · Easy)* Pick a screen you use every day — a bank login, a transit app, a course page. Write its three tiers: what you're there to do, what you need first, what can wait. Circle the largest element on the screen and say which tier it belongs to.
+
+**W3.** *(Objective 3 · Easy)* Find a form where the gap between a label and its own field equals the gap between that field and the next label. Sketch the form with corrected spacing, giving the within-group and between-group gaps in pixels.
+
+### Application
+
+**A1.** *(Objective 2 · Medium)* A design system uses `#F59E0B` (amber) text on white for warnings. Calculate the contrast ratio. Then propose a replacement that keeps a warm, warning-like color, reaches at least 4.5:1, and doesn't rely on hue alone to signal a warning. Show your calculation for the replacement.
+
+**A2.** *(Objectives 1, 3 · Medium)* Rank and regroup a checkout page's payment step: order summary, card fields, billing address, promo-code field, Pay button, a "Back to cart" link, security badges and a newsletter opt-in. Name each group, give its tier, and justify one placement that a stakeholder might argue with.
+
+**A3.** *(Objective 4 · Medium)* Take the broken HTML and CSS from the reading-order example. Without changing what the page looks like, rewrite the markup so the source order matches the visual order. Then list the order in which a keyboard user's focus moves through your version.
+
+**A4.** *(Objective 1 · Medium)* Add a sixth state to the state table: the deadline has passed and no file was submitted. Decide what the person is here to do, what becomes Tier 1, and what gets demoted. Write the message text in the voice you developed in Week 04.
+
+### Synthesis
+
+**S1.** *(Objectives 1, 2, 5 · Harder)* Run the full test protocol on the two submission layouts in at least two states (default and failed), with at least four viewers who haven't seen either. Fill in the recording sheet. Identify one case where a viewer's interpretation contradicted your ranking, and make one change in response.
+
+**S2.** *(Objectives 2, 6 · Harder)* Write a short script — in any language — that takes a list of named hex colors and a background color, computes each one's contrast ratio, and prints them ranked from heaviest to lightest. Run it on a palette from a real product you use. Does the ranking it prints match the hierarchy that product's screens seem to intend? Where it doesn't, what's carrying the rank instead?
+
+**S3.** *(Objectives 3, 4 · Harder)* Build the revised submission page on a twelve-column grid in Figma or in code. Document the grid (columns, gutter, margins) and the spacing values, and demonstrate that the same grid places the five states consistently. Then verify that the built page's source order matches the visual order in every state.
+
+### Challenge
+
+**C1.** *(Objective 6 · Open-ended)* The deck calls the rule of thirds and 60–30–10 "starting points, not success criteria," and this chapter reports that balance has weak experimental support as a source of preference. Make the strongest case *for* teaching these heuristics anyway. Then propose a test — small enough for a class to run — that could show whether one of them helps students produce layouts that perform better on the first-notice and next-action tasks. Say what result would make you stop teaching it.
+
+**C2.** *(Objectives 1, 5 · Open-ended)* This chapter treats the person's task as the source of the ranking. But some pages have several people with different tasks — an instructor and a student see the same submission page. Design a ranking method for a screen with two primary users whose tiers conflict, decide whether the answer is one layout, two layouts or a state-driven compromise, and describe how you'd test it.
