@@ -48,7 +48,7 @@ Madison, use only the draft and the exact-quote rule above. For each proposed qu
 
 [Read the Week 4 design chapter](../chapters/design-theory/spring-2027/04-brand-voice-and-storytelling.md).
 
-### Warm-up
+### Exercises: Warm-up
 
 **1.** In your own words, explain why "hold still" becomes easier to follow inside the scanner story than as a bare instruction. Use the idea of causal connections from Trabasso and van den Broek's research.
 *Tests:* the mechanism by which a story makes an action intelligible. *Difficulty:* ★
@@ -59,7 +59,7 @@ Madison, use only the draft and the exact-quote rule above. For each proposed qu
 **3.** Name the arc (quest, overcoming the obstacle, or transformation) of three product stories you encounter this week, such as an onboarding flow, a case study, or an ad. For each, say what the arc puts in the foreground and what it leaves in the background.
 *Tests:* arcs as choices about salience. *Difficulty:* ★
 
-### Application
+### Exercises: Application
 
 **4.** Write the invitation and the two lost-draft messages (recoverable and unrecoverable) for a product of your own. Keep the voice constant, vary the tone, and annotate where each message sits on the four dimensions.
 *Tests:* tone adapting to the reader's situation within a stable voice. *Difficulty:* ★★
@@ -70,7 +70,7 @@ Madison, use only the draft and the exact-quote rule above. For each proposed qu
 **6.** Find a real brand story that uses a transformation arc. Separate what it shows evidence for from what the arc implies without evidence. Rewrite the ending so it claims only what the evidence supports, while keeping the arc.
 *Tests:* arcs structure evidence; they don't create it. *Difficulty:* ★★
 
-### Synthesis
+### Exercises: Synthesis
 
 **7.** For your own project, write two openings with different arcs, each containing the student's (or user's) situation, the obstacle, what changes, and the next action. Run the retelling test with two readers. Score each retelling on the four elements and choose the arc, or the combination, that the evidence supports.
 *Tests:* the full worked-example method. *Difficulty:* ★★★
@@ -78,7 +78,7 @@ Madison, use only the draft and the exact-quote rule above. For each proposed qu
 **8.** Write a one-page voice-and-tone guide for your project: the voice as a region on the four tone dimensions, three "this but not that" pairs that define it, and three example messages at different points inside the region. Hand the guide to a classmate and ask them to write a fourth message for a moment you didn't cover. Revise the guide wherever their message drifted out of the region.
 *Tests:* voice as a region another writer can apply. *Difficulty:* ★★★
 
-### Challenge
+### Exercises: Challenge
 
 **9.** This chapter's most contestable claim is that framing a required action as a step in a story makes people more likely to take it. Design a small study for adult users of a routine tool that could show this claim is wrong. Specify the two versions, the task, what you'd measure (completion, comprehension, perceived respect), and the result that would make you drop the story version.
 *Tests:* the limits of narrative framing. *Difficulty:* ★★★★
