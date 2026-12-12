@@ -44,6 +44,42 @@ Madison, check these two portfolio claims against the three facts provided. Mark
 
 **Next:** [Open the separate student assignment](../assignments/12-delivery-professional-evidence.md). Students use the same method on their own project. The output of this demonstration is not their submission.
 
+## 5. Chapter 12 exercises
+
+These exercises go with the [design chapter](../chapters/design-theory/spring-2027/12-personal-branding-and-the-portfolio-story.md). Each exercise names the objective it tests. Objectives: (1) write a personal promise and use it to select evidence; (2) structure a case around a decision and its strongest alternative; (3) attribute work across yourself, teammates, borrowed assets and tools; (4) tell an unsuccessful trial so it shows judgment; (5) run the read-aloud test and revise; (6) design a share that gives its audience something usable.
+
+### Warm-up
+
+**W1.** *(Objective 1 · Easy)* Write two candidate promises for yourself. For each, list the three moves it predicts your evidence should show. If you can't name what a promise predicts, rewrite it until you can.
+
+**W2.** *(Objective 5 · Easy)* Rewrite each phrase as a specific action or work sample from your own record: "strong collaborator," "passionate about accessibility," "detail-oriented," "fast learner." If you have no action to put in its place, delete the phrase.
+
+**W3.** *(Objective 3 · Easy)* Write a one-paragraph "who did what" line for one team project: your role, each teammate's role, any tool's role with what you verified, and the clearance status of every borrowed asset in the case.
+
+### Application
+
+**A1.** *(Objective 1 · Medium)* Run your stronger promise from W1 across every entry in your Week 01 evidence record, using the chapter's three-column filter. Choose your headline cases and explain in two sentences what the filter told you about the promise.
+
+**A2.** *(Objective 2 · Medium)* For one case, write the strongest plausible alternative to the approach you chose. Explain why a reasonable person might have chosen it and what tipped your decision. Then show it to a classmate and ask whether they find the alternative genuinely plausible; revise if they don't.
+
+**A3.** *(Objective 4 · Medium)* Write a 150-word account of an unsuccessful trial from your own work: what you tried, how you noticed it wasn't working, what you changed and what you took from it. Then rewrite the same account as an unsupported success claim, and explain in two sentences which version shows more of your judgment.
+
+**A4.** *(Objective 2 · Medium)* Rewrite one existing project description — yours, or a public portfolio case — in STAR format and in the chapter's five-part sequence. Compare the two: which claims grew, which disappeared, and which became checkable?
+
+### Synthesis
+
+**S1.** *(Objectives 2, 3, 4 · Harder)* Write one complete portfolio case for your strongest entry: the five parts, the unsuccessful trial placed inside the case, a proof path beside each key claim and a full attribution line. Keep it under 500 words.
+
+**S2.** *(Objectives 5, 2 · Harder)* Run the read-aloud test on your S1 case with two listeners who don't know the project. Record each answer to the three questions, diagnose which part of the case each weak answer points to, revise, and test the revision with a third listener.
+
+**S3.** *(Objectives 6, 1 · Harder)* Design one share for the case — a ten-minute talk outline, a 600-word article draft, or a public demo script — for a specific audience you name. State what the audience can do afterward that they couldn't do before, and how the share supports your promise without claiming it.
+
+### Challenge
+
+**C1.** *(Objective 4 · Open-ended)* The chapter argues that an unsuccessful trial helps when the case also shows competence, and cites the pratfall effect with a caution. Design a small study that could test whether early-career portfolios that include a failed trial are rated differently from those that don't, at the same level of shown competence. What would you hold constant, what would you measure, and what result would change the chapter's advice?
+
+**C2.** *(Objectives 1, 6 · Open-ended)* Haushofer's CV of Failures received more attention than his research. Write a short argument about when attention to a share helps the work it points to and when it substitutes for it. Propose one measure, other than clicks or reactions, that you could use to tell the difference for your own shares.
+
 ## Optional sources and verification
 
 - [Original Jung AI artifact](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/final-portfolio-presentation/README.md)
