@@ -3,7 +3,7 @@
 **TL;DR:** Write an automated check and a human usability test that can both fail, then use the results to decide what to revise.
 
 ## Part A: Design theory
-[Accessible design and human usability checks](design-theory/10-evaluation-usability.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
+[Accessible design and human usability checks](design-theory/spring-2027/07-accessibility-personal-brand.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
 
 ## Part B: AI theory
 [Read Part B: AI theory](source/10-evaluation-usability.md)

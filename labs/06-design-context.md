@@ -44,6 +44,48 @@ Madison, use only the draft and the exact-quote rule above. For each proposed qu
 
 **Next:** [Open the separate student assignment](../assignments/06-design-context.md). Students use the same method on their own project. The output of this demonstration is not their submission.
 
+## 5. Week 4 design chapter exercises
+
+[Read the Week 4 design chapter](../chapters/design-theory/spring-2027/04-brand-voice-and-storytelling.md).
+
+### Warm-up
+
+**1.** In your own words, explain why "hold still" becomes easier to follow inside the scanner story than as a bare instruction. Use the idea of causal connections from Trabasso and van den Broek's research.
+*Tests:* the mechanism by which a story makes an action intelligible. *Difficulty:* ★
+
+**2.** Rate three real pieces of product copy (for example, a welcome screen, an error message, and a promotional email from the same company) on Meyer's four tone dimensions. Do they sit inside one plausible voice region? Point to the message that strays furthest.
+*Tests:* separating voice from tone. *Difficulty:* ★
+
+**3.** Name the arc (quest, overcoming the obstacle, or transformation) of three product stories you encounter this week, such as an onboarding flow, a case study, or an ad. For each, say what the arc puts in the foreground and what it leaves in the background.
+*Tests:* arcs as choices about salience. *Difficulty:* ★
+
+### Application
+
+**4.** Write the invitation and the two lost-draft messages (recoverable and unrecoverable) for a product of your own. Keep the voice constant, vary the tone, and annotate where each message sits on the four dimensions.
+*Tests:* tone adapting to the reader's situation within a stable voice. *Difficulty:* ★★
+
+**5.** Pick a product moment where a user has to take an action they might resist or forget (for example, backing up files, verifying an email, or reading a warning). Identify what the user is experiencing and design a short story in which the action is a step toward a goal they care about. Then explain how your version differs from a theme that only decorates the moment.
+*Tests:* putting the action on the story's causal spine. *Difficulty:* ★★
+
+**6.** Find a real brand story that uses a transformation arc. Separate what it shows evidence for from what the arc implies without evidence. Rewrite the ending so it claims only what the evidence supports, while keeping the arc.
+*Tests:* arcs structure evidence; they don't create it. *Difficulty:* ★★
+
+### Synthesis
+
+**7.** For your own project, write two openings with different arcs, each containing the student's (or user's) situation, the obstacle, what changes, and the next action. Run the retelling test with two readers. Score each retelling on the four elements and choose the arc, or the combination, that the evidence supports.
+*Tests:* the full worked-example method. *Difficulty:* ★★★
+
+**8.** Write a one-page voice-and-tone guide for your project: the voice as a region on the four tone dimensions, three "this but not that" pairs that define it, and three example messages at different points inside the region. Hand the guide to a classmate and ask them to write a fourth message for a moment you didn't cover. Revise the guide wherever their message drifted out of the region.
+*Tests:* voice as a region another writer can apply. *Difficulty:* ★★★
+
+### Challenge
+
+**9.** This chapter's most contestable claim is that framing a required action as a step in a story makes people more likely to take it. Design a small study for adult users of a routine tool that could show this claim is wrong. Specify the two versions, the task, what you'd measure (completion, comprehension, perceived respect), and the result that would make you drop the story version.
+*Tests:* the limits of narrative framing. *Difficulty:* ★★★★
+
+**10.** Transportation makes stories persuasive whether they're true or not. Write a short policy for a design team on when a brand story may use a hypothetical or composite person, and how such stories must be labeled. Test your policy against two real examples and say whether each would pass.
+*Tests:* the ethics of narrative persuasion; connecting arcs to trust. *Difficulty:* ★★★★
+
 ## Optional sources and verification
 
 - [Original Jung AI artifact](https://github.com/nikbearbrown/jung-ai/blob/cf8cce2680730daed5ee540b20b320ee32a4e286/assignments/04-scale-and-intelligence/pipeline/prompts/_archetypes.md)
