@@ -168,7 +168,7 @@ Then the final instruction: specify the version to use, rather than asking a tea
 
 In a course on branding and AI, there's an extra reason. The teammate who improvises is increasingly an AI tool asked to "make a one-page summary in our brand." It will pick a logo version, a color, and a type size for you, confidently, unless the specification tells it what the rules are. A written spec is the contract that lets a person *or* a model reproduce the identity without guessing.
 
-<!-- → [INFOGRAPHIC: a logo usage spec sheet for a fictional studio — three lockups (full, short, symbol) each shown at its minimum width with a dashed clear-space box; color variants (full color, one-color dark, one-color reversed) shown on light, dark, and photo backgrounds; a "never" row (stretched, recolored, tagline at thumbnail size). Student should see a spec as a set of decisions made before anyone needs them.] -->
+*[Figure 3 brief: Logo usage spec sheet](figures/06-color-typography-and-logos.md#f03).*
 
 ## Worked example: two surfaces for a studio
 
