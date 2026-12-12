@@ -14,7 +14,7 @@ Make Jung AI tell a writer what happened and what to do next without putting the
 
 The original local server records fields like status, run ID and elapsed time. The tested normal and rejected paths did not include the synthetic draft in that log. Jung AI can reject input before scoring, fail to finish scoring, or complete a run with no clear lead. These are different experiences.
 
-**Connection to Nina’s lecture:** [Show what happened without exposing private work](../lectures/week-11-copyright-awareness-and-asset-provenance-neu.html). No prior lab is required.
+**Connection to Nina’s lecture:** [Copyright and asset provenance](../chapters/design-theory/spring-2027/11-copyright-and-asset-provenance.md). The lecture explains what a reviewer needs to reconstruct an asset decision. The lab applies the same principle to a run log: preserve the evidence needed to explain the outcome without exposing private material. No prior lab is required.
 
 ## 3. Methods: how we’ll do it
 
@@ -45,6 +45,51 @@ Optional local replay: `python3 labs/workbench/run.py 11` from the course folder
 - **Worked outcome to compare against:** Example C: ‘There’s no clear lead in this reading. Review the quoted wording before deciding.’ This is not a broad privacy audit.
 
 **Next:** [Open the separate student assignment](../assignments/11-operational-constraints.md). Students use the same method on their own project. The output of this demonstration is not their submission.
+
+## Copyright and provenance exercises
+
+These exercises accompany the design reading. They do not change the live Jung AI walkthrough or the graded assignment.
+
+### Warm-up
+
+**1.** In your own words, explain why "it was publicly visible online" doesn't answer the question "what permits this use?" Your answer should use the idea that copyright attaches automatically and the phrase *the default is that you may not*.
+*Tests:* the default-rights mechanism. *Difficulty:* ★
+
+**2.** Summarize the Warhol case in four sentences: the original permission, the new use, what the Court decided, and what the case teaches about permission and use. Then name one way the 2016 use differed from the 1984 use, and one way it was the same.
+*Tests:* permission as scoped to a use. *Difficulty:* ★
+
+**3.** Take one Creative Commons-licensed image from a real source. Write its correct attribution using title, author, source, and license, and list every condition the license imposes on a public portfolio use.
+*Tests:* reading conditions, not just the license badge. *Difficulty:* ★
+
+### Application
+
+**4.** Choose three assets from one of your own projects. Run the four questions on each and write a provenance record in the format from the worked example. Mark each one cleared for this use, needs review, or replace, with a one-line justification.
+*Tests:* the full four-question practice on real assets. *Difficulty:* ★★
+
+**5.** Find the current terms of use for a generative image or music service you might use. Locate the clauses on output ownership, similarity of outputs, and restrictions on use. Write a short memo separating what the terms say from what they can't settle (copyright existence and third-party rights).
+*Tests:* the three-question split for generated assets. *Difficulty:* ★★
+
+**6.** Find a music track offered as "free" or "royalty-free" on a real site. Determine what the word means on that site, whether the terms address both the musical work and the sound recording, and whether a public portfolio video is covered. Save dated evidence of what you found.
+*Tests:* unpacking "free"; the two music copyrights. *Difficulty:* ★★
+
+**7.** Your team estimates that replacing an uncertain image now costs 3 hours and replacing it after publication would cost 20 hours. Compute the breakeven probability. Then estimate, with reasons, whether the probability of a problem is above or below it for (a) an image traced to a stock library with a saved license and (b) an image found on a social media repost.
+*Tests:* the cost-asymmetry reasoning. *Difficulty:* ★★
+
+### Synthesis
+
+**8.** Take a complete project you plan to publish. Build an asset inventory (every image, clip, font, track, and generated element) with a provenance record for each. For every "needs review" or "replace," produce the alternative version. Then hand the inventory to a classmate and ask them to replay three decisions without asking you anything. Revise wherever they couldn't.
+*Tests:* replayable decisions; making alternatives before the crisis. *Difficulty:* ★★★
+
+**9.** Choose a real logo, icon, or illustration created with a generative tool. Using the three-question split, write a recommendation on whether it's suitable as a brand mark, as opposed to a supporting illustration. Address copyright, terms, and third-party rights separately, and say what evidence would change your recommendation.
+*Tests:* use-specific clearance; the difference between using and owning. *Difficulty:* ★★★
+
+### Challenge
+
+**10.** This chapter's most contestable practical claim is that every asset in a public project deserves a written provenance record. Argue the opposite: design a lighter-weight practice for a student portfolio that captures most of the protection at a fraction of the effort. Specify which questions you would skip for which kinds of assets, and identify the scenario in which your lighter practice fails worst.
+*Tests:* weighing process cost against risk. *Difficulty:* ★★★★
+
+**11.** Provenance standards like C2PA record history but don't establish permission. Design a provenance record for an AI-assisted asset that would let a reviewer answer all three generated-asset questions, then identify which fields could be captured automatically by tools and which require a human judgment. Where should the record live so it survives the file being exported, re-saved, and re-uploaded?
+*Tests:* separating provenance from permission; designing records that survive real workflows. *Difficulty:* ★★★★
 
 ## Optional sources and verification
 
