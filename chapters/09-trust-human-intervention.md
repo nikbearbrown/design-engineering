@@ -3,7 +3,7 @@
 **TL;DR:** Design what happens when an agent must stop, ask permission, or hand off, and show what the reviewer needs to make a decision.
 
 ## Part A: Design theory
-[Designing for trust without borrowing it](design-theory/09-trust-human-intervention.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
+[Brand trust and credible claims](design-theory/spring-2027/09-brand-trust-and-credible-claims.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
 
 ## Part B: AI theory
 [Read Part B: AI theory](source/09-trust-human-intervention.md)
