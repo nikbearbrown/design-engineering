@@ -3,7 +3,7 @@
 **TL;DR:** Make failures understandable: keep private data out of logs, preserve enough evidence to investigate, and explain what the system could not verify.
 
 ## Part A: Design theory
-[Copyright awareness and asset provenance](design-theory/11-operational-constraints.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
+[Copyright and asset provenance](design-theory/spring-2027/11-copyright-and-asset-provenance.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
 
 ## Part B: AI theory
 [Read Part B: AI theory](source/11-operational-constraints.md)
