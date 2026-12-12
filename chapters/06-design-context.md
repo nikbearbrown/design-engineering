@@ -3,7 +3,7 @@
 **TL;DR:** Give an agent a short index to the right rules and verified sources, then test whether focused context improves the result.
 
 ## Part A: Design theory
-[Brand voice and storytelling](design-theory/06-design-context.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
+[Brand voice and storytelling](design-theory/spring-2027/04-brand-voice-and-storytelling.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
 
 ## Part B: AI theory
 [Read Part B: AI theory](source/06-design-context.md)
