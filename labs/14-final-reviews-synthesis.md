@@ -52,3 +52,45 @@ Optional local replay: `python3 labs/workbench/run.py 14` from the course folder
 - [Recorded evidence and scope of verification](workbench/original-evidence.html?week=14)
 - [Instructor verification record](workbench/UPSTREAM.md)
 - **What the original work does not establish:** No deployment, pricing or population-wide accuracy claim is warranted by these tests.
+
+## 5. Chapter 14 exercises
+
+[Read the Week 14 design chapter](../chapters/design-theory/spring-2027/14-final-design-critique-and-synthesis.md).
+
+### Warm-up
+
+**1.** Sort three claims from the $300 million button story into Week 09's bins: known, observed in one context, untested. For the claim you placed in "untested," say what evidence would move it to "observed."
+*Tests:* separating principle from result in someone else's story. *Difficulty:* ★
+
+**2.** Your retest found 3 of 5 new viewers succeeding, up from 1 of 5 before. Compute the 95 percent Wilson interval for each and state in one sentence what you can honestly claim.
+*Tests:* reporting small-sample improvements without overclaiming. *Difficulty:* ★
+
+**3.** List the CRediT-style roles that apply to your final project, using at most six. Assign each to a team member (or to "tool output") and mark lead, equal, or supporting.
+*Tests:* naming contributions by role. *Difficulty:* ★
+
+### Application
+
+**4.** Build a before-and-after table for your priority revision, like the worked example's, with rows for what changed on screen, what the person can now do, evidence, and what's still uncertain. Confirm whether your retest used new viewers and the same task statement; if not, say what that does to your conclusion.
+*Tests:* the revision measured in behavior; retest traps. *Difficulty:* ★★
+
+**5.** Write a transfer table for your project with at least three claims, one in each bin. For each claim, give the *reason* it worked or might work, and use that reason to justify the bin.
+*Tests:* the transfer test (does the reason depend on the context?). *Difficulty:* ★★
+
+**6.** Test your revised design on a phone, or on the narrowest layout it supports. Did your Week 13 fix survive? Report what you observed, and move any claim between bins if the result requires it.
+*Tests:* checking a local result in a new context. *Difficulty:* ★★
+
+### Synthesis
+
+**7.** Write your portfolio account in 200 to 300 words, following the structure of the worked example. Then give it to someone outside the class, ask them to retell it to you in two sentences, and compare. Revise until the retelling keeps the decision, the alternative, the observation, and the retest result.
+*Tests:* a retellable account; Week 10's deletion test applied to your own story. *Difficulty:* ★★★
+
+**8.** Write the "still open" paragraph for your account. It must name one concern and a specific result that would count as evidence either way. Then explain why you chose this concern over others, and what you would do if the evidence came back against you.
+*Tests:* making an open question falsifiable. *Difficulty:* ★★★
+
+### Challenge
+
+**9.** This chapter's most contestable claim is that a portfolio account should keep one unresolved concern visible. Design a small study with hiring reviewers that could show this advice is wrong. Specify the materials, the reviewers, what you'd measure, and which result would make you remove the concern from portfolio pages.
+*Tests:* testing the course's own advice. *Difficulty:* ★★★★
+
+**10.** Choose one practice from this sequence (comparing two readings, roles and constraints, calibrated claims, the deletion test, per-use permission, or observation-before-advice) and argue that it does *not* transfer to a design context you care about. Then propose the smallest change that would make it work there.
+*Tests:* applying the transfer test to the course itself. *Difficulty:* ★★★★

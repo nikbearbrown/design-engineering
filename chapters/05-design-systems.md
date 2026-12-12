@@ -3,7 +3,7 @@
 **TL;DR:** Use reusable components and shared rules to keep a design consistent, and make changes easy for people and agents to inspect.
 
 ## Part A: Design theory
-[Color, typography, and a reusable identity](design-theory/05-design-systems.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
+[Color, typography, and a reusable identity](design-theory/spring-2027/06-color-typography-and-logos.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
 
 ## Part B: AI theory
 [Read Part B: AI theory](source/05-design-systems.md)

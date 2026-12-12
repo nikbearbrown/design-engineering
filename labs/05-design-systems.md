@@ -50,3 +50,48 @@ Madison, build a tiny design-system rule for first and second in a brand-copy re
 - [Recorded evidence and scope of verification](workbench/original-evidence.html?week=05)
 - [Instructor verification record](workbench/UPSTREAM.md)
 - **What the original work does not establish:** The pair ratio and monochrome check are specific evidence, not a claim of comprehensive accessibility compliance.
+
+## 5. Chapter 6 exercises
+
+[Read the Week 6 design chapter](../chapters/design-theory/spring-2027/06-color-typography-and-logos.md).
+
+### Warm-up
+
+**1.** Compute the relative luminance of `#2563EB` and its contrast ratio against white. Show all three steps. Then state which text roles it could serve on a white surface, and whether white text on a `#2563EB` button needs to be large.
+*Tests:* the luminance and contrast machinery; contrast as symmetric. *Difficulty:* ★
+
+**2.** Explain to someone who hasn't read this chapter why red text on a green background is hard to read even though red and green are complements. Your explanation must use the words *hue* and *luminance* and must not use the word *contrast* until its last sentence.
+*Tests:* the distinction between the property the wheel arranges and the property reading depends on. *Difficulty:* ★
+
+**3.** Pick one real web page. Identify which colors on it serve the surface, text, accent, and state roles. Name one place where a single color appears to serve two roles, and say what confusion that could cause.
+*Tests:* reading a palette as roles. *Difficulty:* ★
+
+### Application
+
+**4.** The studio wants an accent that can serve as link text on both its white surface and its dark `#111827` surface. Propose either one value that passes 4.5 to 1 on both, or a pair of values (one per surface), and show the contrast calculations. If you found a single value, explain what it costs in color character compared with the original orange.
+*Tests:* roles versus values; computing contrast on two surfaces. *Difficulty:* ★★
+
+**5.** Choose two type families you're considering for a project. Set the same title, body paragraph, label, and note in each, at the sizes they'll actually appear. Write a short comparison naming at least two specific features (x-height, aperture, spacing, letter distinctness) that decided the result, and one way the result differed from what the families' categories would have predicted.
+*Tests:* testing type at size rather than by category. *Difficulty:* ★★
+
+**6.** Take a real logo (yours or a brand you choose) and run the four tests: page-header size, a 16-by-16-pixel thumbnail, one color, and light and dark backgrounds. Document what fails at each. Sketch or describe a simplified small version, and write the one-line rule that says when to use it.
+*Tests:* logo stress tests; responsive lockups; specifying the version. *Difficulty:* ★★
+
+**7.** Build a modular scale with a 15-pixel base and a ratio of 1.2, five steps up from the base. Assign the title, body, label, and note roles to sizes (you may step below the base). View the result at actual size and decide whether the gap between the label and body sizes is visible. If it isn't, what would you change: the ratio, the assignments, or the weight stops?
+*Tests:* building a controlled hierarchy from a constraint. *Difficulty:* ★★
+
+### Synthesis
+
+**8.** Run the two-version comparison on your own portfolio header or project summary: one version with colored headings everywhere, one with a single accent and neutral body text. Ask at least three readers which heading they noticed first and whether they could identify the source with the banner removed. Report what they said, then write the *system rule* you would change and show it applied to a second surface.
+*Tests:* the full worked-example method; fixing rules rather than files. *Difficulty:* ★★★
+
+**9.** Write a one-page identity specification for a project: color roles with a value per surface and the contrast each achieves, type roles on a named scale with weight stops, and logo versions with minimum widths and permitted color variants. Then hand the specification to a classmate, or to an AI tool, with the instruction "make a one-page summary following this spec." Compare the result with your intent and revise the spec wherever the reader had to guess.
+*Tests:* specification as a contract that prevents improvisation. *Difficulty:* ★★★
+
+### Challenge
+
+**10.** This chapter's most contestable claim is that a single restrained accent serves readers better than colored headings. Design a small study that could prove it wrong. Specify the documents (short or long, linear or navigational), the tasks (find the primary action, find a named section, identify the source), what you'd measure, and which result would overturn the claim. Then argue which result you actually expect, and why.
+*Tests:* the pop-out mechanism and its limits; making a design claim falsifiable. *Difficulty:* ★★★★
+
+**11.** Find one color pair that passes WCAG 2's 4.5 to 1 but that you find hard to read, and one pair that fails but reads comfortably. (Hint: look among dark color pairs and very thin type.) Using the structure of the formula, including the 0.05 flare term and the fact that the ratio ignores which color is in front, propose an explanation for each mismatch. What would a better contrast measure need to account for?
+*Tests:* understanding the formula well enough to see its blind spots. *Difficulty:* ★★★★
