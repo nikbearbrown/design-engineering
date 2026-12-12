@@ -14,7 +14,7 @@ Practice a short midterm defense with one result the tool can demonstrate and on
 
 The original project has a local copy-test prototype and saved runs. It reports which style led and whether repeated readings agreed, but the score values can still move. Its earlier evaluation found that only four of twelve texts kept both top style and category across three readings. This lab makes that limit part of the story.
 
-**Connection to Nina’s lecture:** [Defend a slice, not a roadmap](../lectures/week-08-art-direction-comparison-and-midterm-critique-neu.html). No prior lab is required.
+**Connection to Nina’s lecture:** [The Same 10 Images: Midterm Design Critique](../chapters/design-theory/spring-2027/08-the-same-10-images.md). No prior lab is required. In the lecture, you test what a design communicates. In the Jung AI lab, apply that same check to whether a reviewer can repeat the tool’s claim and its limit.
 
 ## 3. Methods: how we’ll do it
 
@@ -43,6 +43,44 @@ Madison, play the reviewer for this demo. Ask why repeated output does not prove
 - **Worked outcome to compare against:** “One example names the same lead each time but the scores still vary. Another changes category. That is why the result shows the readings.”
 
 **Next:** [Open the separate student assignment](../assignments/08-midterm-defense.md). Students use the same method on their own project. The output of this demonstration is not their submission.
+
+## Design critique exercises
+
+These exercises apply Nina’s design lecture. Keep results separate from the in-class Jung AI rehearsal above; the graded submission is still governed by the assignment.
+
+Each exercise names the objective it tests: (1) explain and calculate convergence; (2) run the covered-logo test and diagnose; (3) separate familiar controls from distinctive messages; (4) set up matched viewing conditions; (5) facilitate a critique and revise; (6) retest against an accessibility check.
+
+### Warm-up
+
+**W1.** *(Objective 1 · Easy)* Search a stock library for "team collaboration" and "student studying." Screenshot the first screen of each. Describe the three most repeated visual ideas — the subject, the crop, the point of view — without naming any specific photo.
+
+**W2.** *(Objective 4 · Easy)* What x-height does a line of text need to reach 0.2° at 5 meters? At 30 cm? Show the calculation for each.
+
+**W3.** *(Objective 3 · Easy)* On a website you use often, list three elements that should stay conventional and one that should be distinctive. Give a one-line reason for each.
+
+### Application
+
+**A1.** *(Objective 1 · Medium)* Rerun the worked example's model with $s = 0.8$ and $s = 1.5$. Report the top-ten share and the expected number of colliding pairs among 30 designers for each. In a sentence, say what behavior each value of $s$ represents.
+
+**A2.** *(Objective 2 · Medium)* Find two real organizations in the same category — two universities, two banks, two coffee chains. Take one comparable piece from each (a homepage hero, an ad, a social post), cover the names and fill in the audit grid. Where does each one's distinctiveness live?
+
+**A3.** *(Objective 5 · Medium)* Rewrite these responses as neutral questions in the Critical Response Process sense: "The photo is too dark." "Nobody will understand the headline." "This looks like every other poster."
+
+**A4.** *(Objective 6 · Medium)* White text sits over a photo whose lightest area behind the letters is `#C8C8C8`. Calculate the contrast ratio. Then find the smallest black-scrim opacity, to the nearest 10%, that brings it to 4.5:1. Assume the blended color is a weighted average of the encoded channel values.
+
+### Synthesis
+
+**S1.** *(Objectives 2, 5 · Harder)* Run the full midterm protocol on your own piece: decision sentence, matched boards, covered-logo audit, a Critical Response Process session with at least three responders, one revision, and a retest with new responders. Submit the completed critique record.
+
+**S2.** *(Objectives 1, 2 · Harder)* Generate eight images from the same underspecified prompt for your project ("a poster for a student design demo"). Run the covered-logo audit across them, as if they came from eight different organizations. Then write a prompt that encodes your decision sentence. Generate eight more and audit again. Report what changed, and which decision dimension the prompt could not fix.
+
+**S3.** *(Objectives 4, 6 · Harder)* Your midterm piece will appear in at least two contexts. Compute the viewing angle of its smallest essential text in each, report the contrast of its weakest text-over-background pair, and fix whichever fails. Show the first result and the retest for both checks.
+
+### Challenge
+
+**C1.** *(Objectives 1, 3 · Open-ended)* This chapter argues that sameness comes from a missing decision, not from the tools. Attack that claim. Jakob's Law says familiarity has real value, and the fashion houses had a real legibility problem to solve. Under what conditions is converging on what everyone else does the *right* decision for the message itself, not just for the controls? Propose a test that would tell you, for a specific piece, whether a familiar message is serving the audience or failing the brand.
+
+**C2.** *(Objectives 1, 5 · Open-ended)* The Hintze study removed people from the loop and watched images converge. Design a loop with a person in it — a generator, a critic and a human with a decision sentence — and specify what the human must do at each round to keep the output from drifting toward the twelve motifs. What would you measure to know whether your loop works?
 
 ## Optional sources and verification
 
