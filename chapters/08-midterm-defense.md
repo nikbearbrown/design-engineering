@@ -3,7 +3,7 @@
 **TL;DR:** Demonstrate a working slice and defend one consequential design choice with evidence you can open on request.
 
 ## Part A: Design theory
-[Art direction, comparison, and midterm critique](design-theory/08-midterm-defense.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
+[The Same 10 Images: Midterm Design Critique](design-theory/spring-2027/08-the-same-10-images.md). Start here for design, branding, or marketing ideas grounded in Nina Harris’s lecture material.
 
 ## Part B: AI theory
 [Read Part B: AI theory](source/08-midterm-defense.md)
