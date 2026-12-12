@@ -1,218 +1,284 @@
 # Week 09 · Brand trust and credible claims
-*Trust is a prediction the reader makes about you. Your job is to make it accurate, not large.*
 
 [Design lecture chapters](README.md) · [Previous](08-the-same-10-images.md) · [Next](10-brand-consistency-across-channels.md)
 
 **Lecture source:** Nina Harris, *Brand Trust*. Chapter adaptation; worked examples are teaching examples unless noted.
 
-## The checkmark that kept its shape
-
-For years, Twitter’s blue checkmark indicated that a notable account had passed the platform’s authenticity checks. It did not verify the facts in the account’s posts. The check went to government bodies, companies, public figures, and journalists, and its whole purpose was to prevent impersonation. People learned what it meant the way people learn most signals, by experience. You saw the check, you relied on it, and it held.
-
-In November 2022, Twitter (now X) began awarding the same blue check through its $8 monthly subscription without requiring the previous verification process. The checkmark looked exactly the same.
-
-On November 10, 2022, an account displaying the name "Eli Lilly and Company," with a handle that swapped a capital *I* in for one of the lowercase *l*s, posted: "We are excited to announce insulin is free now." It carried the blue check. Eli Lilly, which sells insulin, apologized from its real account for the misleading message. The next day, Twitter paused new sign-ups for the subscription while it dealt with impersonation. Eli Lilly's share price fell that Friday, although how much of the drop the tweet actually caused isn't clear.
-
-Look at what happened mechanically. Nothing about the badge changed. What changed was the process behind it. Readers had built up years of experience teaching them that *check means verified identity*, and that learning carried over, automatically, to a symbol whose meaning had been swapped underneath it. The badge kept making a claim that its new process couldn't support.
-
-That's the subject of this chapter. A trust signal is a claim about a process. It borrows its credibility from that process's track record. When the process changes and the signal doesn't, the signal misleads people even if nobody meant it to. A designer's job is to make claims whose processes stand behind them, and to let readers see enough of those processes to know when to rely on them and when to check.
-
 ## Trust is earned in the experience
 
-The lecture distinguishes three signals: **competence**, **consistency**, and **transparency**. Competence means delivering what was promised. Consistency means a person can rely on that behavior across encounters. Transparency means being candid about the process, its limits, and what happened when things went wrong. A page can look polished and still fail all three. A caveat can build confidence when a person can also see a dependable process behind it.
+On the afternoon of November 10, 2022, a Twitter account named "Eli Lilly and Co.," with the drugmaker's logo and a blue checkmark beside its name, posted nine words: "We are excited to announce insulin is free now." It wasn't Eli Lilly. The real company's account was @LillyPad, and it spent the evening apologizing to anyone who had been misled by a fake. The tweet stayed up for about six hours. Reports put the next day's drop in Lilly's share price at somewhere between two and four-plus percent, and nobody can say how much of that move the tweet caused. By Friday morning Twitter had paused sign-ups for the program that had sold the impostor its checkmark.
 
-Before taking those apart, it helps to be precise about what trust is, because the everyday word is mushy. Roger Mayer, James Davis, and David Schoorman's 1995 model of organizational trust, one of the most widely cited in the field, defines trust as a willingness to be vulnerable to another party's actions, based on an expectation that they'll do something important to you, regardless of whether you can monitor them.
+Here's the puzzle. The checkmark on the fake account looked exactly like the checkmark on a real one. Same shape, same blue, same position. For years that mark had meant that Twitter had checked who was behind an account, which is why people trusted it. Days earlier, Twitter had begun selling the same mark to anyone who paid $8 a month. The pixels didn't change. Something invisible behind the pixels did, and the trust people placed in the mark didn't update in time.
 
-The last clause is the one to underline. If you could check everything a brand did, you wouldn't need to trust it; you'd just check. Trust is what you use in place of checking. That makes it a *prediction under uncertainty*: given what I've seen so far, how likely is this thing to come through on what matters to me, in the places I can't see?
+So what was the checkmark, really? Not a picture. **A trust cue is a claim about a process.** The blue mark claimed "someone verified this." When the process behind it changed, the claim became false while the cue stayed the same — and every person who relied on the cue was relying on a process that no longer existed.
 
-Every encounter is a piece of evidence that updates that prediction. And that explains the line about polish. A polished page is evidence, but weak evidence, because polish is cheap to produce and says almost nothing about delivery. A beautiful landing page is compatible with a product that works and with one that doesn't. The evidence that moves the prediction is the evidence that would look different if the brand were unreliable: what happens when you actually use the thing, and especially what happens when it fails.
+That's the subject of this week. Nina's lecture distinguishes three signals a person uses to decide whether to rely on something: **competence**, **consistency** and **transparency**. Competence means delivering what was promised. Consistency means a person can rely on that behavior across encounters. Transparency means being candid about the process, its limits, and what happened when things went wrong. A page can look polished and still fail all three. And a caveat — an honest "here's what this doesn't do" — can *build* confidence, when the person can also see a dependable process behind it.
 
-## Three signals, and what each is evidence of
+Your projects make claims every day: in a README, on a demo page, in a status message, in the word "verified" on a results screen. Each one is a small checkmark. This chapter teaches you to see what process each claim stands for, and to make the claim no bigger than the process can carry.
 
-Each of the three signals answers a different question in the reader's prediction.
+### What you'll be able to do
 
-**Competence** answers: *does it do what it said?* Notice the shape of that question. Competence is measured against the promise, so the promise sets the bar. Two services can produce identical work, and the one that promised less will be judged more competent, because it kept its word. This means the first design decision about competence isn't about the work at all. It's about the claim. An overstated claim turns good work into a broken promise.
+By the end of this chapter, you can:
 
-**Consistency** answers: *will it do that again?* A reader can only rely on what repeats. One excellent experience is an anecdote. And here's a subtlety that matters more than it first appears: the *spread* of experiences matters as much as the average. Imagine a tool that's excellent nine times out of ten and silently wrong the tenth. On average it's very good. But the reader can't tell, in the moment, whether this is one of the nine or the one, so every result needs checking, and the tool's value collapses toward zero. A slightly less impressive tool that is reliably good may be worth far more.
+- **Audit** three surfaces of one project — its homepage, its demo and its failure output — for competence, consistency and transparency, and **locate** where the promise breaks.
+- **Decompose** a trust cue into the claim it makes, the process behind it and what it would cost someone to fake, and **explain** why a cue that's free to copy carries no evidence.
+- **Narrow** a broad claim until the evidence covers it, including the claims a reader infers but you never wrote.
+- **Design** an empty or error state that says what did not happen and how to proceed.
+- **Run** a claim ledger on your own project and **test** it with a second reader.
 
-**Transparency** answers: *can I see why it works, and where it doesn't?* This one is different in kind from the other two. Competence and consistency are about the work; transparency is about the reader's view *into* the work. Its value is that it makes the other two checkable. When a reader can see the process, they can predict when the process will hold and when it won't, without waiting to be burned.
+### What you need coming in
 
-### How this model compares with others
+Week 02's idea that an endorsement is a claim — "[Studio] Workshops" promises the studio delivers. Week 05's habit of ranking each state of a screen separately, including the failure state. Week 07's accessibility checks. And the midterm critique: if you listed what each distinctive element of your piece claims, start from that list.
 
-The three-signal model isn't the only one, and putting it next to two well-known models shows what it optimizes for.
+Week 08 asked whether your work is recognizably yours. This week asks whether what it says is true. Week 10 asks whether it stays true across every channel where people meet it.
 
-Mayer, Davis, and Schoorman separate *trust* (the willingness to be vulnerable) from *trustworthiness* (the qualities of the party being trusted), and they name three qualities: **ability**, **benevolence**, and **integrity**. Benevolence is the trustor's sense that the trustee has their interests at heart; integrity is the sense that the trustee holds to principles the trustor finds acceptable. Work on trust in automation later adapted those three into **performance** (what the system does), **process** (how it operates), and **purpose** (why it was built).
+## Three signals a person can observe
 
-| Three-signal model | Mayer, Davis & Schoorman (1995) | Trust in automation (Lee & See, 2004) |
-|---|---|---|
-| Competence | Ability | Performance |
-| Consistency | Partly integrity; partly ability over time | Performance over time |
-| Transparency | Partly integrity | Process |
-| *(no direct equivalent)* | Benevolence | Purpose |
+### Trust is a bet on behavior you can't watch
 
-The mapping is approximate, and the interesting row is the last one. All three signals are things you can observe on a surface: you can see whether a promise was kept, whether behavior repeats, whether the process is visible. What none of them directly asks is whose interests the design serves. A cancellation flow can be competent (it works), consistent (it always works the same way), and transparent (every step is labeled) while being built to wear you down until you give up. Readers notice that, and it costs trust.
+Start with what trust *is*, because the definition tells you where design can help. In 1995, Roger Mayer, James Davis and David Schoorman published what became one of the most widely cited models of trust in organizations. They defined trust as a willingness to be vulnerable to another party, based on an expectation that the party will perform some action that matters to you — *irrespective of your ability to monitor or control it*. That last clause is the important one. Trust is what you need when you can't check.
 
-So here's an addition of my own to the lecture's three signals. When you audit a surface, ask a fourth question: *whose interest does this choice serve?* It's harder to see on any single screen than the other three, which may be why frameworks built around observable signals tend to leave it out. Readers infer it anyway, from what a design emphasizes, buries, or makes hard.
+They then separated trust from **trustworthiness** — the qualities of the other party that make trust reasonable — and named three: **ability** (the skills to do the thing), **benevolence** (caring about your interests) and **integrity** (sticking to principles you find acceptable).
 
-## Calibrated trust, not maximum trust
+Nina's three signals line up with that model, with one revealing difference. Competence is close to ability. Consistency is the observable form of integrity: a party that behaves the same way across encounters is one whose principles you can infer. Transparency is the interesting substitution. Benevolence — whether someone has your interests at heart — is an inference about intentions, and nobody can design an intention onto a screen. Transparency is something a screen *can* do: show the process, show the limits, show what happened. The pairing of Nina's signals with the Mayer model is my interpretation, not the lecture's, but it explains why these three are the right ones for designers. **Each one is a behavior a person can observe in the experience.** That's what the section title means: trust is earned in the experience, because the experience is the only place the person can watch.
 
-Here's the idea that reorganizes everything else in this chapter. The goal isn't to make people trust you as much as possible. The goal is to make their trust *accurate*.
+### Why looks aren't enough — and why they still matter
 
-John Lee and Katrina See's 2004 review, "Trust in Automation: Designing for Appropriate Reliance," argued that automation often fails not because it's bad but because people rely on it inappropriately. They define trust as the attitude that an agent will help achieve your goals in a situation of uncertainty and vulnerability, and they build their argument around a term every designer of AI products should know: **calibration**, the match between how much people trust a system and what the system can actually do.
+Here's the uncomfortable fact behind the lecture's warning that a page can look polished and still fail all three. Looks matter enormously to first judgments. In 2002, B.J. Fogg's Stanford team asked 2,684 people to compare the credibility of pairs of live websites, drawn from 100 sites across ten categories, and to explain their ratings in comments. The most frequent topic was the site's overall design or look, which came up in 46.1 percent of the comments — more often than the information's structure or focus. Fogg's explanation for the pattern is what he called Prominence-Interpretation Theory: people judge credibility from the features they notice, interpreted in whatever way they happen to interpret them. Polish is prominent.
 
-Miscalibration runs in two directions. **Overtrust** leads to misuse: people rely on the system where it can't deliver, get hurt, and then often swing to the opposite extreme. **Undertrust** leads to disuse: people double-check everything or abandon a tool that would have helped them. Both are failures. A brand that maximizes trust is aiming for overtrust on purpose, and the bill arrives the first time a reader relies on it in a place it can't hold.
+That's exactly why polish is dangerous as a trust strategy. Anything prominent and cheap to produce can be produced by anyone, including people with nothing behind it. Looks get you a first hearing. The three signals are what the person checks once they start relying on you.
 
-<!-- → [CHART: calibration plot — x-axis "what the product can actually do" (capability), y-axis "how much readers rely on it" (trust). Diagonal line labeled "calibrated." Region above the diagonal shaded and labeled "overtrust → misuse"; region below labeled "undertrust → disuse." Plot three hypothetical points: a broad "verified" claim (above the line), a narrowed claim with visible evidence (on the line), an unexplained cautious tool (below). Student should see that "more trust" is not the direction of improvement; "closer to the line" is.] -->
+### Worked example: three surfaces, one promise
 
-### Why a caveat can raise confidence
+**The problem.** The lecture asks you to compare three surfaces from the same project: its homepage, its demo and what it outputs when something fails. Audit a project this way and find where the promise breaks.
 
-This reframing explains the most counterintuitive line in this chapter's opening: a caveat can build confidence when a person can also see a dependable process behind it.
+**What's given (teaching example).** A student team has built a soil-moisture sensor that sends readings to a phone app.
 
-Two lines of research point the same way. In 1966, Elliot Aronson, Ben Willerman, and Joanne Floyd played 48 male college students a recording of a quiz-show candidate. In some versions the candidate was highly capable, answering 92 percent of the questions correctly; in others he was average, at 30 percent. In some recordings he then spilled a cup of coffee on himself. The blunder made the capable candidate *more* attractive to listeners and the average candidate less so. The mistake helped only when competence was already visible.
+- **Homepage:** "Never lose a plant again. Real-time moisture alerts, straight to your phone."
+- **Demo:** The sensor goes into a pot of dry soil; within a few seconds the app shows "Thirsty — water today."
+- **Failure output:** When the sensor loses Wi-Fi, the app keeps showing the last reading it received, "Healthy," with no timestamp.
 
-In 1993, Kipling Williams, Martin Bourgeois, and Robert Croyle tested a courtroom tactic called **stealing thunder**: revealing damaging information about your own side before the opposition does. In two simulated trials, stealing thunder significantly reduced the impact of the negative information, and their analysis suggested it worked by raising the revealer's credibility.
+**Step 1 — Write the promise once.** The homepage promises two things: alerts happen in real time, and you won't lose a plant. Write those down as the claims every other surface has to carry.
 
-Notice that both effects come with conditions, and they're the same conditions that opening line names. The pratfall helped the capable candidate and hurt the average one. Stealing thunder works when you disclose *before* someone else does, as an act of candor rather than an admission under pressure. A caveat with nothing dependable behind it is just a confession.
+**Step 2 — Check competence on each surface.** The demo delivers a real-time alert. The failure output doesn't: it presents a stale reading as a current one. Competence holds in the good case and fails in the bad case.
 
-In calibration terms, the mechanism is straightforward. A caveat draws the boundary of a claim. Before it, the reader has to guess where the claim stops holding, and a careful reader discounts the whole thing to be safe. After it, the reader knows where the edges are, so trust *inside* the boundary can go up. You trade a little apparent scope for a lot of usable reliability.
+**Step 3 — Check consistency.** Would a person get the same behavior on their tenth day as on their first? Only if the Wi-Fi never drops. The behavior is reliable exactly when it matters least.
 
-### When transparency isn't
+**Step 4 — Check transparency.** Does any surface say what the system does when it can't reach the sensor? No. The homepage doesn't mention it, the demo doesn't show it, and the failure output hides it.
 
-There's one trap in the transparency signal worth seeing before you design anything. Disclosure isn't the same as transparency.
+**Step 5 — Locate the break.** The promise is carried by two surfaces and broken by the third. That's the typical pattern, and it's why the lecture insists on the failure output: homepages and demos are designed for the good case.
 
-Jonathan Obar and Anne Oeldorf-Hirsch tested this with 543 university students who were invited to join a fictional social network. Most of them, 74 percent, skipped the privacy policy entirely using a quick-join option. Those who opened it averaged 73 seconds on a document that, at typical adult reading speeds, should have taken around half an hour. And 98 percent missed the "gotcha" clauses the researchers had planted in the terms, including one about sharing data with the NSA and one assigning the user's first-born child to the company as payment.
+**The fix.** Change the failure output first, because that's where the claim is false: "Last reading 3:40 p.m. — sensor offline. Check its Wi-Fi or batteries." Then decide whether to narrow the homepage ("Moisture alerts when your sensor is online") or improve the artifact (send an alert when the sensor goes silent). Either restores the match between promise and behavior.
 
-Every word of that disclosure was available. None of it was transparent, because none of it was placed where the decision happened or sized for a person to read. Transparency is a property of what the reader actually sees, at the moment they rely on it. That's why the worked example later puts the evidence *next to the claim*, not in a linked policy.
+**Sanity check.** Picture the person who trusted the original version. They went away for a weekend, the sensor dropped offline Friday night, and the app said "Healthy" until they came home to a dead plant. Which surface betrayed them? Not the homepage they read once — the status screen they checked every day. ✓
 
-## Compare three surfaces from the same project
+**The general lesson.** Trust is lost on the surface a person relies on most, and that's usually not the one you designed most carefully. Audit the failure output first.
 
-Compare three surfaces from the same project: its homepage, its demo, and what it outputs when something fails. Look for the same promise carried through in words and action.
+*[Figure 1: Three surfaces, one promise](figures/09-brand-trust-and-credible-claims.md#f01). Where does the promise stop being true?*
 
-Each surface is a different kind of evidence. The **homepage** is the promise, the most rehearsed thing the brand says. The **demo** is a performance, and it's worth being precise about what kind: a demo is a sample the brand chose, which is the opposite of a random sample. It shows you what the product does on its best day. The **failure output** is the least rehearsed, which is exactly why it's the most informative. In Week 03 you saw that the recovery moment reveals character because it forces a choice between motives. Here it reveals trustworthiness, because it shows whether the promise still holds when the product can't deliver. Jakob Nielsen's widely used usability heuristics include helping users recognize, diagnose, and recover from errors. Read through the trust lens, that heuristic is a transparency requirement for the moment a reader most needs one.
+### Transparency when things go wrong: a real case
 
-Color and typography can support recognition, but a blue palette is not evidence of competence. Week 06 showed that color associations are partly shared across cultures and partly local, which is reason enough to test how a design cue reads to this audience rather than relying on a universal color-to-emotion rule. But there's a deeper point here. Even if blue reliably read as "calm and dependable" to everyone, that reading would be a *feeling about the cue*, not evidence about the product. A palette that borrows the look of trustworthy institutions works a lot like the post-2022 checkmark: a familiar signal detached from the process that earned it.
+The third signal is hardest to practice because it costs something. On January 31, 2017, an engineer at GitLab, the code-hosting company, accidentally removed data from the primary database behind GitLab.com while trying to fix a replication problem. Then the team discovered that its backup and restore procedures had failed. They lost about six hours of database data — issues, merge requests, comments and more — though the Git repositories themselves weren't affected.
 
-Here's what one promise looks like when it breaks across the three surfaces. The service is hypothetical; it produces records-check reports, and it's the same service the next worked example repairs.
+What made the incident famous was how GitLab handled it. The team posted its working incident document publicly as it went, livestreamed the restoration on YouTube, posted updates on its status account, and ten days later published a detailed postmortem that began with an apology from the CEO and walked through every failed safeguard. Commentators at the time widely praised the transparency, while plenty were also blunt about the failures it revealed.
 
-| Surface | What it says | What a reader learns |
-|---|---|---|
-| Homepage | "Verified reports in minutes." | The promise: complete, confirmed, fast. |
-| Demo | A flawless report on a hand-picked case. | The product can work, on a case the brand chose. |
-| Failure output | One source timed out. The report still shows "Verified" and lists no issues. | The promise doesn't survive contact with failure. Every past "Verified" is now in doubt. |
+Notice what the transparency did and didn't do. It didn't make GitLab competent; the backups had failed regardless. What it did was let users see the process — what broke, what was lost, what wasn't, and what was changing — so they could decide for themselves how much to rely on the service afterward. That's the lecture's point about caveats: candor builds confidence only when a person can also see a dependable process behind it. A postmortem that lists fixes is a process. An apology alone is a press release.
 
-That last row does damage beyond the one report. Once a reader learns that "Verified" can appear when a source wasn't checked, the word stops carrying information on every report, including the good ones. One inconsistent surface spends the trust the other two earned.
+### Where students go wrong
 
-## Worked example: an evidence summary
+Students design trust for the homepage. The homepage is read once; the status screen, the results page and the error message are read every time. Trust is spent where people rely on you, so that's where it has to be earned.
 
-**Worked example (teaching example; the service is hypothetical).**
+Students treat consistency as visual consistency — same colors, same logo. That's next week's topic and it matters, but the consistency that builds trust is *behavioral*: does the thing do the same thing every time, including the bad times?
 
-*The problem.* A service claims its reports are "verified." Visitors see a polished summary, but it offers no source and turns partial coverage into a definitive answer. Repair the claim.
+And students confuse transparency with volume. Ten paragraphs of disclaimers aren't transparency; they're noise that hides the one limit a person needs. Transparency is the right fact, in the right place, when it's needed.
 
-*What's given.* The service checks each subject against four record sources, which I'll call A through D. On the report in question, sources A, B, and C responded; source D was unavailable. The summary displays a large "Verified" badge and the line "No issues found."
+## A cue is a claim about a process
 
-*Step 1: write down what a new reader expects.* Read "Verified" the way a newcomer would. They'll expect that every relevant record was checked, that the result is correct, and probably that someone or something confirmed it. "No issues found" reads as "there are no issues."
+### What makes a cue count as evidence
 
-*Step 2: write down what the work can actually show.* Three of four sources were checked, on a specific date. Source D wasn't checked at all. Nothing in the process involves a second confirmation.
+Go back to the checkmark and ask a sharper question. Why did the mark mean anything in the first place?
 
-*Step 3: name the discrepancy.* "Verified" claims completeness; the work shows three-quarters of the sources. And "No issues found" hides a second, worse problem: it merges two different situations, *we looked and found nothing* and *we couldn't look*. For source D, the absence of findings is not evidence of absence. It's the absence of evidence.
+Economists have a precise answer. In 1973, Michael Spence published a model of job-market signaling to explain why credentials work. An employer can't see a candidate's productivity directly, so they look at signals. A signal carries information only if it's *harder to produce for people who lack the quality it signals*. If anyone could get the credential at the same cost, it would tell the employer nothing.
 
-*Step 4: give the person a narrower claim.* Say which records were checked, as of what date, and which were unavailable.
+Apply that to every trust cue in a design:
 
-| Version | Claim |
-|---|---|
-| Broad (original) | **Verified.** No issues found. |
-| Narrowed | Checked against 3 of 4 record sources on [date]. No issues found in sources A–C. Source D was unavailable, so its records aren't included. |
-| Narrowed, with evidence | As above, plus one traceable item next to the relevant claim: "Business registration found in Source B, record retrieved [date] · View record." |
+1. **What does the cue claim?** "Verified," "secure," "trusted by," "AI-checked."
+2. **What process produces it?** Who checks what, how often, against what standard?
+3. **Who can produce the cue without the process?** And what does it cost them?
 
-*Step 5: put one piece of evidence where the claim is.* Show one traceable piece of evidence near the relevant claim, not in a separate methodology page. That placement is the lesson from the privacy-policy study: evidence counts only if it's in front of the reader when they decide to rely on the claim. One item is enough to establish that the claims are traceable. A reader who can follow one claim to its record can reasonably extend some trust to the claims they didn't check.
+A cue is evidence to the degree that step 3 is hard. Before November 2022, a blue checkmark was hard to get without being who you claimed to be, because Twitter checked. After, it cost $8, so it stopped being evidence of identity — while still *looking* like evidence, which is worse than no cue at all.
 
-*Step 6: design the failure state.* In an empty or error state, say what did not happen and how to proceed. For source D, compare:
+Now apply the same test to the lecture's example: a blue palette. What does a blue palette cost to produce? Nothing. Anyone can choose blue. So a blue palette can't be evidence of competence, whatever associations it carries.
 
-> **Before:** No issues found.
->
-> **After:** We couldn't reach Source D, so nothing in this report was checked against it. You can rerun the check later, or download this report marked as partial.
+And it does carry associations — that's the subtle part. In a 2012 study, Lauren Labrecque and George Milne found that people linked blue with a competent brand personality, and red with an exciting one. The association is real. But an association isn't evidence. It's a cue anyone can borrow, which is why this week's lab slides are titled *Designing for trust without borrowing it*. Borrowed trust is trust taken from a cue whose process you didn't perform.
 
-The "after" message does three things the "before" message can't: it states what didn't happen, it keeps the reader from mistaking a gap for a clean result, and it gives a next step.
+Even the association isn't universal. A 2020 study led by Domicele Jonauskaite asked 4,598 people from 30 nations, speaking 22 languages, to associate 20 emotions with 12 color terms. The patterns were broadly shared across nations — and yet a person's nation still predicted their color–emotion associations beyond the shared pattern, with closer similarity among nations that were linguistically or geographically close. That's why the lecture says to test how a design cue reads to *this* audience rather than relying on a universal color-to-emotion rule. A chart that says "blue = trust" is a claim, and it hasn't been tested on your readers.
 
-*Check.* Ask the second reader's question: what would a reader rely on now, and what would they still want to check? With the narrowed version, they can rely on sources A through C, they know exactly what's missing, and they know how to get it. The claim got smaller and the reader's usable trust got larger. That's calibration.
+### Worked example: decomposing the checkmark
 
-*The general lesson.* Narrow the claim to what the process supports, put one piece of evidence next to it, and never let "we couldn't check" display as "nothing there."
+**The problem.** Use the three questions to explain why the same blue checkmark was evidence before November 2022 and misleading after.
 
-### Worked example: auditing a confidence claim
+**Step 1 — Fill in the table.**
 
-Some claims come with numbers, and numbers are the easiest claims to audit. That's a reason to prefer them.
+| | Before November 2022 | After the paid program launched |
+| --- | --- | --- |
+| What the cue claims (to a reader) | "This account is who it says it is" | Unchanged — the mark looks the same |
+| Process behind it | Twitter checked that the account was authentic, active and notable | A paid subscription |
+| Who can produce it without the process | Hard for an impostor | Anyone with $8 a month |
+| What the reader can check | Little; they rely on the process | Little; the reader can't see the process changed |
 
-*The problem (hypothetical data).* The same service's website states that its reports are "95% accurate." You pull 20 reports at random and check each one against the original records. Sixteen hold up: 80 percent. Is the 95 percent claim still plausible, or did you just get an unlucky batch?
+**Step 2 — Find the mismatch.** The first row didn't change. The second and third did. The cue's claim came loose from its process, and the last row shows why readers couldn't notice: they never saw the process, only the mark.
 
-*What's given.* A claimed accuracy $p = 0.95$, a sample of $n = 20$, and an observed count of $k = 16$ accurate reports.
+**Step 3 — Ask what would have kept the cue honest.** Either keep the process (verify identity), or change the cue so its claim matches the new process — a different mark for "subscriber." Twitter's own fix pointed the same way: within a day it began attaching separate "official" labels to major corporate accounts, a new cue tied to a different process.
 
-*The reasoning.* If the claim were true and each report were independently accurate with probability 0.95, the number of accurate reports in a sample of 20 would follow a binomial distribution. The probability of exactly $i$ accurate reports is
+**Sanity check.** Does the decomposition predict the harm? Yes. The damage landed where the cue was trusted most and checked least — a well-known company, a plausible-sounding announcement, readers scrolling past. ✓
 
-$$P(X = i) = \binom{n}{i}\, p^{\,i}\,(1-p)^{\,n-i}$$
+**The general lesson.** When you change the process behind a cue, change the cue. A cue that outlives its process is borrowing trust from its own past.
 
-where $\binom{n}{i}$ counts the ways to choose which $i$ of the $n$ reports are the accurate ones. You want the probability of a result at least as bad as yours, $P(X \le 16)$. Adding up seventeen terms is tedious, so compute the complement instead, the four results *better* than yours:
+*[Figure 2: A cue is a claim about a process](figures/09-brand-trust-and-credible-claims.md#f02). What changed when the mark stayed the same?*
 
-$$P(X = 20) = 0.95^{20} \approx 0.3585$$
-$$P(X = 19) = 20 \times 0.95^{19} \times 0.05 \approx 0.3774$$
-$$P(X = 18) = 190 \times 0.95^{18} \times 0.05^2 \approx 0.1887$$
-$$P(X = 17) = 1140 \times 0.95^{17} \times 0.05^3 \approx 0.0596$$
+### A warning about showing your work
 
-These sum to about 0.9841. So:
+Transparency about process works so well that it can be faked too. In 2011, Ryan Buell and Michael Norton ran five experiments simulating online travel and dating searches. When a website showed the work it was doing while people waited, they valued the service more, and even preferred a slower site that showed its work to an instant one that returned identical results. They called the effect the **labor illusion**.
 
-$$P(X \le 16) \approx 1 - 0.9841 = 0.0159$$
+Read the name again. An *illusion*. Their result means a progress display can raise trust whether or not it reflects real work. A spinner that says "Checking 1,200 sources…" is a cue, and it passes every test in this chapter only if something actually checks 1,200 sources. So the rule from the checkmark applies to transparency as well: show the process you actually run, and nothing more.
 
-*Interpret.* If the reports really were 95 percent accurate, a random audit of 20 would turn up 16 or fewer accurate reports only about 1.6 percent of the time. That is evidence against the 95% claim under the audit assumptions. It is not the probability that the claim is true.
+### Where students go wrong
 
-*Check the fragility.* Suppose one more report had held up, 17 of 20. Then $P(X \le 17) \approx 0.0159 + 0.0596 = 0.0755$, about 7.5 percent. That's still unusual, but nowhere near as damning. A single report moved the verdict from "very surprising" to "somewhat unusual." Twenty reports is a small audit, and the honest conclusion from a small audit is stated with its uncertainty.
+Students add badges. "Secure," "verified," "AI-powered," a row of client logos. Run each through the three questions. If you can't name the process, or anyone could display the badge without it, the badge is borrowed.
 
-![Probabilities for a 20-report audit if true accuracy is 95%](figures/week-09-accuracy-audit.svg)
+Students cite color psychology as fact. "Blue builds trust" is a cue association, not evidence, and it varies by audience. Test it with your readers or drop the claim.
 
-*Figure 1. One additional accurate report moves the lower-tail probability from 1.6% to 7.5%. This shows how sensitive a 20-report audit can be.*
+And students build theatrical progress. An animation that implies work the system isn't doing is the labor illusion used on purpose. It may raise perceived value in the moment. It also creates a claim that someone, someday, will check.
 
-*Notice the random sample.* The binomial calculation assumes independently drawn reports from the population the claim covers, all scored by the same predefined rule. For a large population, a simple random sample without replacement can approximate that model. Audit the service's demo cases instead and you'd be sampling its best days, which would tell you nothing about the 95 percent claim. This is the demo surface again, seen through statistics.
+## Narrow the claim until the evidence covers it
 
-*The general lesson.* A numerical claim is a promise you can test. Make the claims you'd be willing to have audited, and when you audit someone else's, compute how surprising your result would be if their claim were true.
+### The claim is what the reader takes away
 
-## Your own claim
+How big is a claim? Not as big as the words. As big as what a reasonable reader concludes.
 
-This week ends with a procedure for your own work. Here it is in steps:
+U.S. advertising law has worked with this problem for decades, and its logic is useful even far from advertising. In 1984 the Federal Trade Commission issued a policy statement on advertising substantiation, building on its 1972 *Pfizer* decision. Its core requirement is that advertisers have a **reasonable basis** for objective claims *before* they make them. The FTC's own training materials draw out two consequences: an advertiser is responsible for the reasonable interpretations of a claim, not just the one it intended, and it has to substantiate implied claims as well as express ones. When an ad doesn't say what level of support it has, consumers are assumed to expect that the advertiser has a reasonable basis. (That's the regulatory logic; this chapter isn't legal advice, and student projects aren't usually ads. The logic applies anyway.)
 
-1. Choose a claim in your own project.
-2. Write down what a new reader would expect after seeing it.
-3. Write down what the work can actually show.
-4. Write down the discrepancy between the two.
-5. Replace the broad claim or improve the artifact.
-6. Ask a second reader what they would rely on now and what they would still want to check.
+Put that next to the lecture's instruction for your own project: write down what a new reader would expect after seeing a claim, what the work can actually show, and the discrepancy. That's the same procedure. The "new reader's expectation" is the implied claim, and the discrepancy is the part you can't substantiate.
 
-Step 5 offers two directions, and which one you choose reveals your priorities. Narrowing the claim is fast and honest, and it's usually right when a deadline is close. Improving the artifact, so that the broad claim becomes true, is slower and sometimes impossible, but it's the only direction that makes the product better rather than just the description. A team that always narrows and never improves ends up with an accurate description of a product nobody needs. A team that always plans to improve and never narrows ships claims its product can't support in the meantime. Doing both, in that order, is usually the honest path: narrow now, improve, then widen the claim when the work can carry it.
+There are two honest ways to close a discrepancy, and the lecture names both: **replace the broad claim, or improve the artifact.** Narrow the words to fit the evidence, or build the evidence to fit the words. The dishonest third way — leave the gap and hope nobody checks — is how cues outlive their processes.
+
+### Why the narrow claim isn't a weak claim
+
+Students worry that narrowing a claim makes the work sound smaller. The research on two-sided messages — messages that include some negative or limiting information alongside the positive — says it's more complicated than that. Martin Eisend's 2006 meta-analysis of two-sided advertising found that including limitations tends to raise the credibility of the source. It also found a curvilinear relationship between the amount of negative information and attitude toward the brand: some limiting information helps, and too much starts to hurt. A 2022 study by José Mauro da Costa Hernandez and colleagues added a boundary: two-sided messages increased purchase intentions through higher credibility, but only among consumers who were more skeptical of advertising. Less skeptical people trusted both versions equally.
+
+That's the lecture's claim about caveats with its conditions attached. A caveat builds confidence when it's specific, proportionate and paired with a visible process — and the audience most likely to reward it is the skeptical one. For a technical audience reading your README, that's most of them.
+
+### Worked example: an evidence summary
+
+**The problem.** A service claims its reports are "verified." Visitors see a polished summary, but it offers no source and turns partial coverage into a definitive answer. Redesign the summary so the claim matches what was actually done.
+
+**What's given (teaching example).** The service checks public court records for a name. On the request in question it queried four county record systems on December 1, 2026. Three responded; one, County D, was unavailable. It found no matching records in the three that responded. The current summary reads, in large green type: **"Verified: no records found."**
+
+**Step 1 — What does a new reader expect?** That every relevant source was checked and nothing turned up. "Verified" implies completeness; "no records" implies a clean result. Those are the implied claims.
+
+**Step 2 — What can the work actually show?** Three of four sources were searched on one date, with no matches in those three. That's 75 percent coverage of the sources the service itself considers relevant, and nothing at all about County D.
+
+**Step 3 — Name the discrepancy.** The summary turns "no matches in three of four sources" into "nothing exists." A reader who relies on it is relying on a search that didn't happen.
+
+**Step 4 — Write the narrower claim.** Give the person exactly what was checked, as of when, and what wasn't:
+
+> **No matching records in 3 of 4 county systems** · searched December 1, 2026
+> Counties A, B and C searched. **County D was unavailable** — this report does not cover it.
+> [View the County A search result]   [Retry County D]
+
+**Step 5 — Put the evidence next to the claim.** One traceable piece of evidence — a link to a single search result, with its source and timestamp — sits directly beside the claim it supports, not in a footnote. A person who wants to check can check one thing in one click. That one link does more than a page of methodology, because it turns the claim from "trust us" into "here, look."
+
+**Step 6 — Design the empty and error states.** The lecture's instruction is to say what did not happen and how to proceed:
+
+- *Source unavailable:* "We couldn't reach County D's records. This report doesn't include County D. Retry now, or search County D directly."
+- *Nothing searched at all:* "No search was completed. No result is shown because no records were checked." — never an empty page that looks like a clean result.
+
+**Sanity check.** Ask the question from the opening: what process does each cue stand for? The old green "Verified" stood for a complete search that didn't happen. Every element of the new summary stands for something that did: three searches, one date, one unavailable source, one link to an actual result. The new version is less impressive and entirely true — and a skeptical reader now has something to rely on. ✓
+
+**The general lesson.** "Verified" is a word that claims a process. If you use it, name the process — what was checked, as of when, and what wasn't — and put one piece of evidence beside it.
+
+*[Figure 3: What does "verified" mean here?](figures/09-brand-trust-and-credible-claims.md#f03). Which records were checked, and which weren't?*
+
+### Where students go wrong
+
+Students narrow the claim and hide the narrowing. "Verified*" with the coverage in a footnote is the broad claim with a legal disclaimer. Put the limit in the claim itself.
+
+Students treat an empty state as no state. An empty result screen is a claim — "there's nothing here" — and a blank page makes it whether or not anything was searched. Every empty state has to say whether it's empty because nothing exists or because nothing was checked.
+
+And students forget the implied claim. You wrote "AI-checked"; the reader heard "correct." You're responsible for what the reader reasonably heard, so test it with a reader.
+
+## Putting it together: the claim ledger
+
+Here's the whole method as one tool you can run on any project. It's the lecture's exercise, given columns.
+
+| Column | What goes in it |
+| --- | --- |
+| Claim | The exact words, and where they appear |
+| Implied claim | What a new reader would expect after seeing it |
+| What the work can show | The process and evidence that actually exist |
+| Discrepancy | The gap between the second and third columns |
+| Fix | Narrow the claim, or improve the artifact — say which |
+| Second reader | What they'd rely on now, and what they'd still want to check |
+
+The last column is the test. After you've fixed the claim, ask a second reader — someone who hasn't seen your project — two questions: what would you rely on now, and what would you still want to check? If what they'd rely on matches what your work can show, the claim is calibrated. If they'd still want to check something you can't show, you've found the next row of the ledger.
+
+### Worked example: a status that claims approval
+
+The Week 09 lab uses Jung AI, the course's local prototype for reviewing the apparent brand voice of a piece of writing. Its data-only recipe, replayed on 201 saved records, kept 179 and rejected 22, with zero model calls. The first automated check, Gate 0, passed; Gates 1 and 2 flagged issues for review. No current human approval is recorded. Suppose the run's status screen showed a single green badge: **"Approved ✓."**
+
+Run the ledger:
+
+- **Claim:** "Approved ✓," on the run summary.
+- **Implied claim:** A person reviewed this run and authorized it to proceed.
+- **What the work can show:** One automated gate passed. Two gates raised flags. Nobody has signed anything for this run; the only approval text in the log is an earlier statement from the project owner, not a new signature for this run.
+- **Discrepancy:** An automated pass is being presented as human authorization — the same mistake as the checkmark, a cue whose claim has come loose from its process.
+- **Fix:** Separate the three things the badge was blending: *Automated checks: Gate 0 passed · Gates 1–2 flagged for review · Human approval: pending.* The approval line stays empty until an actual person signs, for this run, with a stated scope.
+- **Second reader:** Shown the new status, they say they'd rely on the automated result and wouldn't treat the run as authorized. That's the right reading.
+
+This is where design meets engineering in this course. The lab builds this exact status and the approval receipt behind it. The chapter's job was to explain *why*: a green badge is a trust cue, and its process has to be visible.
+
+*[Figure 4: Passed is not approved](figures/09-brand-trust-and-credible-claims.md#f04). Which line would a person rely on, and who stands behind it?*
 
 ## What would change my mind
 
-I've argued that calibrated trust beats maximal trust. Here's where that argument is weakest.
+I've argued that narrow, process-backed claims build more durable trust than broad ones. Here's where that could break.
 
-Calibration pays off over repeated encounters, because each accurate claim makes the next one more believable. A brand that gets only one encounter with each reader, such as a one-time purchase in a crowded market, faces a real incentive to overclaim: the broad "Verified" may win the comparison against "Checked 3 of 4 sources," and the reader may never return to discover the difference. Here's the evidence that would change my mind: readers shown narrowed claims relying on the product less, *and* suffering no fewer bad outcomes from misplaced reliance, across repeated use. If narrowing cost reliance without reducing harm, I'd be defending honesty purely as ethics, not as design. I'd still defend it, but I'd have to stop claiming it was also good strategy. `[HYPOTHESIS]`
+**Narrow claims win.** `[contested]` The two-sided-message research supports this for credibility, and especially for skeptical audiences. It doesn't show that narrow claims win attention, sign-ups or funding in every market, and the Hernandez study found no credibility advantage among less skeptical consumers. If you showed me evidence that, for some audiences, broad claims backed by the same work consistently lead to *better long-run outcomes* — not just more clicks — I'd teach the narrow claim as an ethical requirement rather than a strategic one. It would still be required. It would stop being free.
 
-The caveat research also deserves a caution. The original pratfall study involved 48 male students and a single recorded blunder, and later research has found the effect depends on factors such as the severity of the mistake and the observer's own characteristics. Treat "a caveat builds confidence" as conditional on visible competence, not as a rule you can apply to anything. `[contested]`
+**Real process beats theatrical process.** `[HYPOTHESIS]` Buell and Norton showed that displaying effort raises perceived value; their studies don't separate effort that's real from effort that's staged. My claim is that staged process collapses after the first failure, when people find out the spinner meant nothing, while real process survives because it explains the failure. I haven't seen a study that tests this directly. It's the experiment I'd most like a student to run.
 
-And the fourth question, *whose interest does this serve?*, is my addition, not one of the lecture's three signals. I think it belongs there. You should judge whether it earns its place.
+**Color is irrelevant.** I'm not claiming that, and you shouldn't either. Labrecque and Milne found real associations between color and brand personality. The narrower claim is the one I'll defend: an association isn't evidence of the quality it suggests, and the association itself varies by audience.
 
-Next week takes up brand consistency across channels, which is this chapter's second signal at scale: the same promise, kept across every place a reader meets you.
+## Chapter summary
+
+You can now look at any trust cue — a checkmark, a badge, a green status, the word "verified" — and ask what process it stands for, who could produce it without that process, and what a reader would conclude from it. You can audit three surfaces of one project and find where competence, consistency or transparency breaks, starting with the failure output. You can narrow a broad claim to what the evidence covers, put one traceable piece of evidence beside it, and design empty and error states that say what didn't happen. And you can run a claim ledger on your own work and test it with a second reader.
+
+**The one idea that matters most:** a trust cue is a claim about a process. When the process changes, the cue has to change with it.
+
+**The mistake to watch for:** letting a cue outlive its process — "verified" after coverage became partial, "approved" after an automated pass, a progress display for work that isn't happening. It looks like confidence until someone relies on it.
+
+**The Feynman test:** you should be able to explain to a classmate, with the checkmark example, why a mark that looked identical before and after November 2022 meant something different — and then find the equivalent cue in their own project.
+
+## Connections forward
+
+This week tested one claim at a time. Next week, Week 10, tests whether claims hold up across channels: whether the promise on your homepage is the same promise in your README, your demo video, your social posts and your error messages. Consistency was one of this week's three signals, but only within a single experience. Across channels it gets harder, because each channel is written at a different time, often by a different person — or by an agent. Bring your claim ledger forward. Next week you'll add a column for every channel where each claim appears.
 
 ## From lecture to lab
 
-In the [Week 9 Madison lab](../../../labs/09-trust-human-intervention.md), compare two signals that can look alike: an automatic check passed, and a person approved the run. Each signal should lead the reader to a different conclusion. The lecture exercises are in the lab.
+The [Week 9 AI lab](../../../labs/09-trust-human-intervention.md) takes the last worked example and builds it: a review gate that keeps automated checks, flagged findings and named human approval visibly separate, with a receipt that leaves the signer and date blank until a person actually signs. The chapter exercises are in the lab.
 
-## Sources and further reading
+## Sources
 
 - Nina Harris, *Brand Trust*. Course lecture deck.
-- [Contemporaneous reporting on the November 2022 Twitter verification launch](https://www.washingtonpost.com/technology/2022/11/11/twitter-fake-verified-accounts/).
-- Mayer, Davis, and Schoorman (1995), [*An Integrative Model of Organizational Trust*](https://journals.aom.org/doi/10.5465/amr.1995.9508080335).
-- Lee and See (2004), [*Trust in Automation: Designing for Appropriate Reliance*](https://journals.sagepub.com/doi/10.1518/hfes.46.1.50_30392).
-- Aronson, Willerman, and Floyd (1966), [*The Effect of a Pratfall on Increasing Interpersonal Attractiveness*](https://link.springer.com/article/10.3758/BF03342263).
-- Williams, Bourgeois, and Croyle (1993), [*The Effects of Stealing Thunder in Criminal and Civil Trials*](https://scholarscommons.fgcu.edu/esploro/outputs/journalArticle/The-Effects-of-Stealing-Thunder-in/99383431756106570).
-- Obar and Oeldorf-Hirsch (2020), [*The Biggest Lie on the Internet*](https://doi.org/10.1080/1369118X.2018.1486870).
-
-
-## Separate class materials
-
-[Existing lab slides](../../../spring-2027/part-b/week-09-designing-for-trust-without-borrowing-it-neu.html) · [Lab handout](../../../spring-2027/handouts/09.html)
+- Roger C. Mayer, James H. Davis and F. David Schoorman (1995), "An Integrative Model of Organizational Trust," *Academy of Management Review* 20(3): 709–734. [doi:10.2307/258792](https://doi.org/10.2307/258792)
+- B.J. Fogg et al. (2002), *How Do People Evaluate a Web Site's Credibility? Results from a Large Study*, Stanford Persuasive Technology Lab with Consumer WebWatch. [Consumer Reports summary](https://advocacy.consumerreports.org/research/how-do-people-evaluate-a-web-sites-credibility). On Prominence-Interpretation Theory, see [Nielsen Norman Group](https://www.nngroup.com/articles/prominence-interpretation-theory/).
+- GitLab (2017), [Postmortem of database outage of January 31](https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/) and [GitLab.com database incident](https://about.gitlab.com/blog/gitlab-dot-com-database-incident).
+- Michael Spence (1973), "Job Market Signaling," *Quarterly Journal of Economics* 87(3): 355–374.
+- Coverage of the November 2022 impersonation: [Snopes](https://www.snopes.com/fact-check/eli-lilly-free-insulin/); [Fortune](https://fortune.com/2022/11/11/no-free-insulin-eli-lilly-casualty-of-elon-musk-twitter-blue-verification-mess/); [ASIS Security Management](https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2022/november/twitter-verification-impersonation-misinformation-reputational-risk/), which quotes Twitter's own description of the changed checkmark.
+- Lauren I. Labrecque and George R. Milne (2012), "Exciting red and competent blue: the importance of color in marketing," *Journal of the Academy of Marketing Science* 40(5): 711–727. [doi:10.1007/s11747-010-0245-y](https://doi.org/10.1007/s11747-010-0245-y)
+- Domicele Jonauskaite et al. (2020), "Universal Patterns in Color-Emotion Associations Are Further Shaped by Linguistic and Geographic Proximity," *Psychological Science* 31(10): 1245–1260. [doi:10.1177/0956797620948810](https://doi.org/10.1177/0956797620948810)
+- Ryan W. Buell and Michael I. Norton (2011), "The Labor Illusion: How Operational Transparency Increases Perceived Value," *Management Science* 57(9): 1564–1579. [doi:10.1287/mnsc.1110.1376](https://doi.org/10.1287/mnsc.1110.1376)
+- Federal Trade Commission (1984), [Policy Statement Regarding Advertising Substantiation](https://www.ftc.gov/sites/default/files/attachments/training-materials/policy_substantiation.pdf), appended to *Thompson Medical Co.*, 104 F.T.C. 648, 839; FTC [training materials on substantiation](https://www.ftc.gov/sites/default/files/attachments/training-materials/substantiation.pdf).
+- Martin Eisend (2006), "Two-sided advertising: A meta-analysis," *International Journal of Research in Marketing* 23: 187–198.
+- José Mauro da Costa Hernandez, Murilo Carrazedo Marques da Costa Filho and Maria Paula Veronezi Strano (2022), "When transparency pays off: Enticing sceptical consumers with two-sided advertising," *International Journal of Consumer Studies*.
